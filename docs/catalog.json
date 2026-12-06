@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T16:28:32.902Z",
+  "generatedAt": "2026-12-06T19:35:55.299Z",
   "owner": {
     "login": "DALI951",
     "name": "Mohamed Ali Othman",
@@ -12,176 +12,12 @@
   "stats": {
     "publicRepos": 73,
     "releasedApps": 37,
-    "latestBinaryAssets": 61,
-    "totalDownloads": 348,
-    "androidApps": 31,
+    "latestBinaryAssets": 65,
+    "totalDownloads": 353,
+    "androidApps": 32,
     "windowsApps": 7
   },
   "apps": [
-    {
-      "id": 1485962595,
-      "name": "dalihub",
-      "fullName": "DALI951/dalihub",
-      "displayName": "DaliHub",
-      "description": "Cinema-grade portfolio & biometric-locked GitHub release vault for Android and Windows.",
-      "rawDescription": "Cinema-grade portfolio & biometric-locked GitHub release vault for Web, Android (APK) and Windows (x64 EXE).",
-      "isPrivate": false,
-      "isArchived": false,
-      "language": "Dart",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "htmlUrl": "https://github.com/DALI951/dalihub",
-      "homepage": "https://dali951.github.io/dalihub/",
-      "hasPages": true,
-      "pushedAt": "2026-12-06T16:21:53Z",
-      "updatedAt": "2026-12-06T16:14:38Z",
-      "createdAt": "2026-12-06T16:14:27Z",
-      "category": "Utilities",
-      "accent": "#f43f5e",
-      "featured": true,
-      "priority": 100,
-      "platforms": [
-        "android",
-        "windows"
-      ],
-      "totalDownloads": 0,
-      "hasRelease": true,
-      "latestRelease": {
-        "id": 471343926,
-        "tagName": "v1.0.0",
-        "name": "DaliHub v1.0.0 — Android & Windows",
-        "body": "**Full Changelog**: https://github.com/DALI951/dalihub/commits/v1.0.0",
-        "prerelease": false,
-        "publishedAt": "2026-12-06T16:27:43Z",
-        "htmlUrl": "https://github.com/DALI951/dalihub/releases/tag/v1.0.0",
-        "assets": [
-          {
-            "id": 841667618,
-            "name": "dalihub-android.apk",
-            "size": 58741447,
-            "downloadCount": 0,
-            "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-android.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667618",
-            "platform": "android",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 841667625,
-            "name": "dalihub-v1.0.0.apk",
-            "size": 58741447,
-            "downloadCount": 0,
-            "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-v1.0.0.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667625",
-            "platform": "android",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 841667619,
-            "name": "dalihub-windows-v1.0.0.zip",
-            "size": 12616466,
-            "downloadCount": 0,
-            "contentType": "application/zip",
-            "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-windows-v1.0.0.zip",
-            "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667619",
-            "platform": "windows",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 841667624,
-            "name": "dalihub-windows-x64.zip",
-            "size": 12616466,
-            "downloadCount": 0,
-            "contentType": "application/zip",
-            "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-windows-x64.zip",
-            "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667624",
-            "platform": "windows",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 841667617,
-            "name": "SHA256SUMS.txt",
-            "size": 354,
-            "downloadCount": 0,
-            "contentType": "text/plain",
-            "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/SHA256SUMS.txt",
-            "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667617",
-            "platform": "other",
-            "isPrimaryCandidate": true
-          }
-        ]
-      },
-      "releases": [
-        {
-          "id": 471343926,
-          "tagName": "v1.0.0",
-          "name": "DaliHub v1.0.0 — Android & Windows",
-          "body": "**Full Changelog**: https://github.com/DALI951/dalihub/commits/v1.0.0",
-          "prerelease": false,
-          "publishedAt": "2026-12-06T16:27:43Z",
-          "htmlUrl": "https://github.com/DALI951/dalihub/releases/tag/v1.0.0",
-          "assets": [
-            {
-              "id": 841667618,
-              "name": "dalihub-android.apk",
-              "size": 58741447,
-              "downloadCount": 0,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-android.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667618",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 841667625,
-              "name": "dalihub-v1.0.0.apk",
-              "size": 58741447,
-              "downloadCount": 0,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-v1.0.0.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667625",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 841667619,
-              "name": "dalihub-windows-v1.0.0.zip",
-              "size": 12616466,
-              "downloadCount": 0,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-windows-v1.0.0.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667619",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 841667624,
-              "name": "dalihub-windows-x64.zip",
-              "size": 12616466,
-              "downloadCount": 0,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-windows-x64.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667624",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 841667617,
-              "name": "SHA256SUMS.txt",
-              "size": 354,
-              "downloadCount": 0,
-              "contentType": "text/plain",
-              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/SHA256SUMS.txt",
-              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667617",
-              "platform": "other",
-              "isPrimaryCandidate": true
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": 1485963336,
       "name": "lyricstage",
@@ -198,7 +34,7 @@
       "htmlUrl": "https://github.com/DALI951/lyricstage",
       "homepage": "",
       "hasPages": false,
-      "pushedAt": "2026-12-06T16:15:18Z",
+      "pushedAt": "2026-12-06T19:27:35Z",
       "updatedAt": "2026-12-06T16:15:20Z",
       "createdAt": "2026-12-06T16:15:09Z",
       "category": "Music & Media",
@@ -206,44 +42,167 @@
       "featured": true,
       "priority": 99,
       "platforms": [
+        "android",
+        "extension",
         "windows"
       ],
-      "totalDownloads": 0,
+      "totalDownloads": 3,
       "hasRelease": true,
       "latestRelease": {
-        "id": 471335710,
-        "tagName": "v2.0.0",
-        "name": "LyricStage v2.0.0 — Karaoke & Lyric Studio",
-        "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/commits/v2.0.0",
+        "id": 471476040,
+        "tagName": "v2.1.0",
+        "name": "LyricStage v2.1.0 — Karaoke Studio, Extension & Android APK",
+        "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.0.0...v2.1.0",
         "prerelease": false,
-        "publishedAt": "2026-12-06T16:15:59Z",
-        "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.0.0",
+        "publishedAt": "2026-12-06T19:34:10Z",
+        "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.1.0",
         "assets": [
           {
-            "id": 841628486,
-            "name": "lyricstage-windows-portable.zip",
-            "size": 1198090,
+            "id": 842272911,
+            "name": "lyricstage-android-v2.1.0.apk",
+            "size": 67554702,
+            "downloadCount": 0,
+            "contentType": "application/vnd.android.package-archive",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.1.0/lyricstage-android-v2.1.0.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/842272911",
+            "platform": "android",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 842272908,
+            "name": "lyricstage-android.apk",
+            "size": 67554702,
+            "downloadCount": 0,
+            "contentType": "application/vnd.android.package-archive",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.1.0/lyricstage-android.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/842272908",
+            "platform": "android",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 842272910,
+            "name": "lyricstage-extension.zip",
+            "size": 25601,
             "downloadCount": 0,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.0.0/lyricstage-windows-portable.zip",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/841628486",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.1.0/lyricstage-extension.zip",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/842272910",
+            "platform": "extension",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 842272906,
+            "name": "lyricstage-windows-portable.zip",
+            "size": 1256150,
+            "downloadCount": 0,
+            "contentType": "application/zip",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.1.0/lyricstage-windows-portable.zip",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/842272906",
             "platform": "windows",
             "isPrimaryCandidate": true
           },
           {
-            "id": 841628487,
-            "name": "lyricstage-windows-v2.0.0.zip",
-            "size": 1198090,
+            "id": 842272907,
+            "name": "lyricstage-windows-v2.1.0.zip",
+            "size": 1256150,
             "downloadCount": 0,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.0.0/lyricstage-windows-v2.0.0.zip",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/841628487",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.1.0/lyricstage-windows-v2.1.0.zip",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/842272907",
             "platform": "windows",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 842272905,
+            "name": "SHA256SUMS.txt",
+            "size": 470,
+            "downloadCount": 0,
+            "contentType": "text/plain",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.1.0/SHA256SUMS.txt",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/842272905",
+            "platform": "other",
             "isPrimaryCandidate": true
           }
         ]
       },
       "releases": [
+        {
+          "id": 471476040,
+          "tagName": "v2.1.0",
+          "name": "LyricStage v2.1.0 — Karaoke Studio, Extension & Android APK",
+          "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.0.0...v2.1.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-06T19:34:10Z",
+          "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.1.0",
+          "assets": [
+            {
+              "id": 842272911,
+              "name": "lyricstage-android-v2.1.0.apk",
+              "size": 67554702,
+              "downloadCount": 0,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.1.0/lyricstage-android-v2.1.0.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/842272911",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 842272908,
+              "name": "lyricstage-android.apk",
+              "size": 67554702,
+              "downloadCount": 0,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.1.0/lyricstage-android.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/842272908",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 842272910,
+              "name": "lyricstage-extension.zip",
+              "size": 25601,
+              "downloadCount": 0,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.1.0/lyricstage-extension.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/842272910",
+              "platform": "extension",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 842272906,
+              "name": "lyricstage-windows-portable.zip",
+              "size": 1256150,
+              "downloadCount": 0,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.1.0/lyricstage-windows-portable.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/842272906",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 842272907,
+              "name": "lyricstage-windows-v2.1.0.zip",
+              "size": 1256150,
+              "downloadCount": 0,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.1.0/lyricstage-windows-v2.1.0.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/842272907",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 842272905,
+              "name": "SHA256SUMS.txt",
+              "size": 470,
+              "downloadCount": 0,
+              "contentType": "text/plain",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.1.0/SHA256SUMS.txt",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/842272905",
+              "platform": "other",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
         {
           "id": 471335710,
           "tagName": "v2.0.0",
@@ -257,7 +216,7 @@
               "id": 841628486,
               "name": "lyricstage-windows-portable.zip",
               "size": 1198090,
-              "downloadCount": 0,
+              "downloadCount": 3,
               "contentType": "application/zip",
               "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.0.0/lyricstage-windows-portable.zip",
               "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/841628486",
@@ -295,7 +254,7 @@
       "htmlUrl": "https://github.com/DALI951/pinpulse-releases",
       "homepage": "",
       "hasPages": false,
-      "pushedAt": "2026-12-06T14:16:30Z",
+      "pushedAt": "2026-12-06T17:17:03Z",
       "updatedAt": "2026-11-03T18:46:31Z",
       "createdAt": "2026-11-03T18:46:05Z",
       "category": "Social & Mobile",
@@ -306,42 +265,75 @@
         "ios",
         "android"
       ],
-      "totalDownloads": 44,
+      "totalDownloads": 39,
       "hasRelease": true,
       "latestRelease": {
-        "id": 471244811,
-        "tagName": "v4.9",
-        "name": "PinPulse v4.9 (Build #71)",
-        "body": "Official PinPulse v4.9 release for Android (.apk) and iOS (.ipa).",
+        "id": 471380360,
+        "tagName": "v5.0",
+        "name": "PinPulse v5.0 (Build #72)",
+        "body": "Official PinPulse v5.0 release for Android (.apk) and iOS (.ipa).",
         "prerelease": false,
-        "publishedAt": "2026-12-06T14:16:31Z",
-        "htmlUrl": "https://github.com/DALI951/pinpulse-releases/releases/tag/v4.9",
+        "publishedAt": "2026-12-06T17:17:03Z",
+        "htmlUrl": "https://github.com/DALI951/pinpulse-releases/releases/tag/v5.0",
         "assets": [
           {
-            "id": 841204326,
-            "name": "PinPulse-v4.9-iOS.ipa",
+            "id": 841834953,
+            "name": "PinPulse-v5.0-iOS.ipa",
             "size": 43002,
-            "downloadCount": 0,
+            "downloadCount": 1,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v4.9/PinPulse-v4.9-iOS.ipa",
-            "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/841204326",
+            "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v5.0/PinPulse-v5.0-iOS.ipa",
+            "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/841834953",
             "platform": "ios",
             "isPrimaryCandidate": true
           },
           {
-            "id": 841204327,
-            "name": "PinPulse-v4.9.apk",
-            "size": 16349708,
-            "downloadCount": 2,
+            "id": 841834954,
+            "name": "PinPulse-v5.0.apk",
+            "size": 16366099,
+            "downloadCount": 4,
             "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v4.9/PinPulse-v4.9.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/841204327",
+            "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v5.0/PinPulse-v5.0.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/841834954",
             "platform": "android",
             "isPrimaryCandidate": true
           }
         ]
       },
       "releases": [
+        {
+          "id": 471380360,
+          "tagName": "v5.0",
+          "name": "PinPulse v5.0 (Build #72)",
+          "body": "Official PinPulse v5.0 release for Android (.apk) and iOS (.ipa).",
+          "prerelease": false,
+          "publishedAt": "2026-12-06T17:17:03Z",
+          "htmlUrl": "https://github.com/DALI951/pinpulse-releases/releases/tag/v5.0",
+          "assets": [
+            {
+              "id": 841834953,
+              "name": "PinPulse-v5.0-iOS.ipa",
+              "size": 43002,
+              "downloadCount": 1,
+              "contentType": "application/octet-stream",
+              "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v5.0/PinPulse-v5.0-iOS.ipa",
+              "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/841834953",
+              "platform": "ios",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 841834954,
+              "name": "PinPulse-v5.0.apk",
+              "size": 16366099,
+              "downloadCount": 4,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v5.0/PinPulse-v5.0.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/841834954",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
         {
           "id": 471244811,
           "tagName": "v4.9",
@@ -355,7 +347,7 @@
               "id": 841204326,
               "name": "PinPulse-v4.9-iOS.ipa",
               "size": 43002,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "contentType": "application/octet-stream",
               "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v4.9/PinPulse-v4.9-iOS.ipa",
               "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/841204326",
@@ -366,7 +358,7 @@
               "id": 841204327,
               "name": "PinPulse-v4.9.apk",
               "size": 16349708,
-              "downloadCount": 2,
+              "downloadCount": 4,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v4.9/PinPulse-v4.9.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/841204327",
@@ -473,39 +465,6 @@
               "isPrimaryCandidate": true
             }
           ]
-        },
-        {
-          "id": 439512908,
-          "tagName": "v4.5",
-          "name": "PinPulse v4.5 (Build #67)",
-          "body": "Official PinPulse v4.5 release for Android (.apk) and iOS (.ipa).",
-          "prerelease": false,
-          "publishedAt": "2026-11-09T18:57:13Z",
-          "htmlUrl": "https://github.com/DALI951/pinpulse-releases/releases/tag/v4.5",
-          "assets": [
-            {
-              "id": 728594911,
-              "name": "PinPulse-v4.5-iOS.ipa",
-              "size": 42321,
-              "downloadCount": 1,
-              "contentType": "application/octet-stream",
-              "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v4.5/PinPulse-v4.5-iOS.ipa",
-              "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/728594911",
-              "platform": "ios",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 728594920,
-              "name": "PinPulse-v4.5.apk",
-              "size": 13906568,
-              "downloadCount": 12,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v4.5/PinPulse-v4.5.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/728594920",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
         }
       ]
     },
@@ -525,7 +484,7 @@
       "htmlUrl": "https://github.com/DALI951/pinpulse",
       "homepage": "",
       "hasPages": false,
-      "pushedAt": "2026-12-06T14:16:26Z",
+      "pushedAt": "2026-12-06T17:16:59Z",
       "updatedAt": "2026-11-09T19:01:02Z",
       "createdAt": "2026-11-02T16:09:28Z",
       "category": "Social & Mobile",
@@ -536,42 +495,75 @@
         "ios",
         "android"
       ],
-      "totalDownloads": 12,
+      "totalDownloads": 14,
       "hasRelease": true,
       "latestRelease": {
-        "id": 471244753,
-        "tagName": "v4.9",
-        "name": "PinPulse v4.9 (Build #71)",
-        "body": "Official PinPulse v4.9 release for Android (.apk) and iOS (.ipa).",
+        "id": 471380317,
+        "tagName": "v5.0",
+        "name": "PinPulse v5.0 (Build #72)",
+        "body": "Official PinPulse v5.0 release for Android (.apk) and iOS (.ipa).",
         "prerelease": false,
-        "publishedAt": "2026-12-06T14:16:27Z",
-        "htmlUrl": "https://github.com/DALI951/pinpulse/releases/tag/v4.9",
+        "publishedAt": "2026-12-06T17:17:00Z",
+        "htmlUrl": "https://github.com/DALI951/pinpulse/releases/tag/v5.0",
         "assets": [
           {
-            "id": 841204208,
-            "name": "PinPulse-v4.9-iOS.ipa",
+            "id": 841834787,
+            "name": "PinPulse-v5.0-iOS.ipa",
             "size": 43002,
             "downloadCount": 1,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/DALI951/pinpulse/releases/download/v4.9/PinPulse-v4.9-iOS.ipa",
-            "apiUrl": "https://api.github.com/repos/DALI951/pinpulse/releases/assets/841204208",
+            "downloadUrl": "https://github.com/DALI951/pinpulse/releases/download/v5.0/PinPulse-v5.0-iOS.ipa",
+            "apiUrl": "https://api.github.com/repos/DALI951/pinpulse/releases/assets/841834787",
             "platform": "ios",
             "isPrimaryCandidate": true
           },
           {
-            "id": 841204199,
-            "name": "PinPulse-v4.9.apk",
-            "size": 16349708,
+            "id": 841834783,
+            "name": "PinPulse-v5.0.apk",
+            "size": 16366099,
             "downloadCount": 1,
             "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/pinpulse/releases/download/v4.9/PinPulse-v4.9.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/pinpulse/releases/assets/841204199",
+            "downloadUrl": "https://github.com/DALI951/pinpulse/releases/download/v5.0/PinPulse-v5.0.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/pinpulse/releases/assets/841834783",
             "platform": "android",
             "isPrimaryCandidate": true
           }
         ]
       },
       "releases": [
+        {
+          "id": 471380317,
+          "tagName": "v5.0",
+          "name": "PinPulse v5.0 (Build #72)",
+          "body": "Official PinPulse v5.0 release for Android (.apk) and iOS (.ipa).",
+          "prerelease": false,
+          "publishedAt": "2026-12-06T17:17:00Z",
+          "htmlUrl": "https://github.com/DALI951/pinpulse/releases/tag/v5.0",
+          "assets": [
+            {
+              "id": 841834787,
+              "name": "PinPulse-v5.0-iOS.ipa",
+              "size": 43002,
+              "downloadCount": 1,
+              "contentType": "application/octet-stream",
+              "downloadUrl": "https://github.com/DALI951/pinpulse/releases/download/v5.0/PinPulse-v5.0-iOS.ipa",
+              "apiUrl": "https://api.github.com/repos/DALI951/pinpulse/releases/assets/841834787",
+              "platform": "ios",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 841834783,
+              "name": "PinPulse-v5.0.apk",
+              "size": 16366099,
+              "downloadCount": 1,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/pinpulse/releases/download/v5.0/PinPulse-v5.0.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/pinpulse/releases/assets/841834783",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
         {
           "id": 471244753,
           "tagName": "v4.9",
@@ -585,7 +577,7 @@
               "id": 841204208,
               "name": "PinPulse-v4.9-iOS.ipa",
               "size": 43002,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "contentType": "application/octet-stream",
               "downloadUrl": "https://github.com/DALI951/pinpulse/releases/download/v4.9/PinPulse-v4.9-iOS.ipa",
               "apiUrl": "https://api.github.com/repos/DALI951/pinpulse/releases/assets/841204208",
@@ -596,7 +588,7 @@
               "id": 841204199,
               "name": "PinPulse-v4.9.apk",
               "size": 16349708,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/pinpulse/releases/download/v4.9/PinPulse-v4.9.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/pinpulse/releases/assets/841204199",
@@ -703,36 +695,167 @@
               "isPrimaryCandidate": true
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": 1485962595,
+      "name": "dalihub",
+      "fullName": "DALI951/dalihub",
+      "displayName": "DaliHub",
+      "description": "Cinema-grade portfolio & biometric-locked GitHub release vault for Android and Windows.",
+      "rawDescription": "Cinema-grade portfolio & biometric-locked GitHub release vault for Web, Android (APK) and Windows (x64 EXE).",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "Dart",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/dalihub",
+      "homepage": "https://dali951.github.io/dalihub/",
+      "hasPages": true,
+      "pushedAt": "2026-12-06T16:28:34Z",
+      "updatedAt": "2026-12-06T16:14:38Z",
+      "createdAt": "2026-12-06T16:14:27Z",
+      "category": "Utilities",
+      "accent": "#f43f5e",
+      "featured": true,
+      "priority": 100,
+      "platforms": [
+        "android",
+        "windows"
+      ],
+      "totalDownloads": 5,
+      "hasRelease": true,
+      "latestRelease": {
+        "id": 471343926,
+        "tagName": "v1.0.0",
+        "name": "DaliHub v1.0.0 — Android & Windows",
+        "body": "**Full Changelog**: https://github.com/DALI951/dalihub/commits/v1.0.0",
+        "prerelease": false,
+        "publishedAt": "2026-12-06T16:27:43Z",
+        "htmlUrl": "https://github.com/DALI951/dalihub/releases/tag/v1.0.0",
+        "assets": [
+          {
+            "id": 841667618,
+            "name": "dalihub-android.apk",
+            "size": 58741447,
+            "downloadCount": 1,
+            "contentType": "application/vnd.android.package-archive",
+            "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-android.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667618",
+            "platform": "android",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 841667625,
+            "name": "dalihub-v1.0.0.apk",
+            "size": 58741447,
+            "downloadCount": 0,
+            "contentType": "application/vnd.android.package-archive",
+            "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-v1.0.0.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667625",
+            "platform": "android",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 841667619,
+            "name": "dalihub-windows-v1.0.0.zip",
+            "size": 12616466,
+            "downloadCount": 2,
+            "contentType": "application/zip",
+            "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-windows-v1.0.0.zip",
+            "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667619",
+            "platform": "windows",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 841667624,
+            "name": "dalihub-windows-x64.zip",
+            "size": 12616466,
+            "downloadCount": 1,
+            "contentType": "application/zip",
+            "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-windows-x64.zip",
+            "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667624",
+            "platform": "windows",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 841667617,
+            "name": "SHA256SUMS.txt",
+            "size": 354,
+            "downloadCount": 1,
+            "contentType": "text/plain",
+            "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/SHA256SUMS.txt",
+            "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667617",
+            "platform": "other",
+            "isPrimaryCandidate": true
+          }
+        ]
+      },
+      "releases": [
         {
-          "id": 439512821,
-          "tagName": "v4.5",
-          "name": "PinPulse v4.5 (Build #67)",
-          "body": "Official PinPulse v4.5 release for Android (.apk) and iOS (.ipa).",
+          "id": 471343926,
+          "tagName": "v1.0.0",
+          "name": "DaliHub v1.0.0 — Android & Windows",
+          "body": "**Full Changelog**: https://github.com/DALI951/dalihub/commits/v1.0.0",
           "prerelease": false,
-          "publishedAt": "2026-11-09T18:57:10Z",
-          "htmlUrl": "https://github.com/DALI951/pinpulse/releases/tag/v4.5",
+          "publishedAt": "2026-12-06T16:27:43Z",
+          "htmlUrl": "https://github.com/DALI951/dalihub/releases/tag/v1.0.0",
           "assets": [
             {
-              "id": 728594790,
-              "name": "PinPulse-v4.5-iOS.ipa",
-              "size": 42321,
+              "id": 841667618,
+              "name": "dalihub-android.apk",
+              "size": 58741447,
               "downloadCount": 1,
-              "contentType": "application/octet-stream",
-              "downloadUrl": "https://github.com/DALI951/pinpulse/releases/download/v4.5/PinPulse-v4.5-iOS.ipa",
-              "apiUrl": "https://api.github.com/repos/DALI951/pinpulse/releases/assets/728594790",
-              "platform": "ios",
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-android.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667618",
+              "platform": "android",
               "isPrimaryCandidate": true
             },
             {
-              "id": 728594791,
-              "name": "PinPulse-v4.5.apk",
-              "size": 13906568,
-              "downloadCount": 1,
+              "id": 841667625,
+              "name": "dalihub-v1.0.0.apk",
+              "size": 58741447,
+              "downloadCount": 0,
               "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/pinpulse/releases/download/v4.5/PinPulse-v4.5.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/pinpulse/releases/assets/728594791",
+              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-v1.0.0.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667625",
               "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 841667619,
+              "name": "dalihub-windows-v1.0.0.zip",
+              "size": 12616466,
+              "downloadCount": 2,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-windows-v1.0.0.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667619",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 841667624,
+              "name": "dalihub-windows-x64.zip",
+              "size": 12616466,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-windows-x64.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667624",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 841667617,
+              "name": "SHA256SUMS.txt",
+              "size": 354,
+              "downloadCount": 1,
+              "contentType": "text/plain",
+              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/SHA256SUMS.txt",
+              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667617",
+              "platform": "other",
               "isPrimaryCandidate": true
             }
           ]
