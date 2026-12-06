@@ -1,0 +1,17 @@
+{
+  "name": "DaliHub — Portfolio & Release Vault",
+  "short_name": "DaliHub",
+  "description": "Mohamed Ali Othman (DALI951) portfolio and live GitHub Releases hub.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#050508",
+  "theme_color": "#f43f5e",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

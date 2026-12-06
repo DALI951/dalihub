@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#050508" />
+  <meta name="description" content="Mohamed Ali Othman (DALI951) — Cinema portfolio & live auto-detected GitHub release hub. Local-first, privacy-first, BYOK apps for Android, Windows & Web." />
+  <title>DaliHub — Mohamed Ali Othman · Apps &amp; Release Vault</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <canvas id="cinema-canvas" aria-hidden="true"></canvas>
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand" id="brand-link">
+        <span class="brand-mark">
+          <svg viewBox="0 0 32 32" width="22" height="22" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="28" height="28" rx="8" stroke="url(#dg)" stroke-width="2" />
+            <path d="M10 9h6.2c4.2 0 6.8 2.7 6.8 7s-2.6 7-6.8 7H10V9Z" stroke="#fff" stroke-width="2.1" stroke-linejoin="round" />
+            <circle cx="15.5" cy="16" r="2.2" fill="#f43f5e" />
+            <defs>
+              <linearGradient id="dg" x1="2" y1="2" x2="30" y2="30">
+                <stop stop-color="#f43f5e" />
+                <stop offset="1" stop-color="#fbbf24" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>DaliHub</strong>
+          <small>DALI951 · ARCHIVE</small>
+        </span>
+      </a>
+
+      <button type="button" class="search-trigger" id="open-palette-btn" aria-label="Search apps and release files">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span>Search apps, tags, .apk, .exe…</span>
+        <kbd>Ctrl K</kbd>
+      </button>
+
+      <div class="topbar-actions">
+        <button type="button" class="nav-pill" id="radar-btn" title="Auto-detected release radar">
+          <span class="pulse-dot" id="radar-dot"></span>
+          <span class="hide-sm">Radar</span>
+          <span class="badge-count hidden" id="radar-count">0</span>
+        </button>
+
+        <button type="button" class="nav-pill" id="sync-btn" title="Refresh from GitHub">
+          <svg class="icon-sync" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+          <span class="hide-sm" id="sync-label">Live</span>
+        </button>
+
+        <button type="button" class="nav-pill vault-btn" id="vault-btn" title="Unlock personal private release vault">
+          <svg id="vault-icon-lock" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          <span id="vault-btn-label">Vault</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Cinema Hero -->
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          <span>MOHAMED ALI OTHMAN · @DALI951</span>
+          <span class="sep">·</span>
+          <span id="sync-status-text">AUTO-SYNCED RELEASE INDEX</span>
+        </div>
+
+        <h1 class="hero-title">
+          Software built like <span class="serif-italic">cinema</span>.<br />
+          Private. Local-first. Yours.
+        </h1>
+
+        <p class="hero-sub">
+          Every Android APK, Windows desktop app, browser extension, and experimental tool I’ve shipped —
+          auto-detected directly from GitHub Releases with zero middlemen, zero tracking, and direct one-click binaries.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#catalog" class="btn-primary">
+            <span>Explore Releases</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="#get-app" class="btn-glass">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Get Android &amp; PC App</span>
+          </a>
+          <a href="https://github.com/DALI951" target="_blank" rel="noreferrer" class="btn-ghost-link">
+            GitHub ↗
+          </a>
+        </div>
+
+        <div class="hero-stats" id="hero-stats">
+          <div class="stat-cell">
+            <div class="stat-val" data-stat="releasedApps">—</div>
+            <div class="stat-lbl">Shipped Releases</div>
+          </div>
+          <div class="stat-cell">
+            <div class="stat-val" data-stat="publicRepos">—</div>
+            <div class="stat-lbl" id="stat-repos-lbl">Public Repos</div>
+          </div>
+          <div class="stat-cell">
+            <div class="stat-val" data-stat="androidApps">—</div>
+            <div class="stat-lbl">Android APKs</div>
+          </div>
+          <div class="stat-cell">
+            <div class="stat-val" data-stat="latestBinaryAssets">—</div>
+            <div class="stat-lbl">Direct Binaries</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Cinema Spotlight Stage -->
+      <div class="spotlight-wrap" id="spotlight-wrap">
+        <div class="spotlight-card" id="spotlight-card">
+          <div class="spotlight-ambient" id="spotlight-ambient"></div>
+          <div class="spotlight-top">
+            <span class="spotlight-kicker">
+              <span class="kicker-star">✦</span> FEATURED PREMIERE
+            </span>
+            <span class="spotlight-tag mono" id="spotlight-tag">v1.0.0</span>
+          </div>
+
+          <div class="spotlight-body">
+            <div class="spotlight-cat" id="spotlight-cat">AI &amp; Voice</div>
+            <h2 class="spotlight-name" id="spotlight-name">Loading…</h2>
+            <p class="spotlight-desc" id="spotlight-desc"></p>
+            <div class="spotlight-platforms" id="spotlight-platforms"></div>
+          </div>
+
+          <div class="spotlight-foot">
+            <div class="spotlight-actions" id="spotlight-actions"></div>
+            <div class="spotlight-nav">
+              <button type="button" class="spot-arrow" id="spot-prev" aria-label="Previous featured app">‹</button>
+              <div class="spot-dots" id="spot-dots"></div>
+              <button type="button" class="spot-arrow" id="spot-next" aria-label="Next featured app">›</button>
+            </div>
+          </div>
+          <div class="spotlight-progress"><div class="spotlight-progress-bar" id="spotlight-progress-bar"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vault Status Banner (visible when Vault unlocked) -->
+    <section class="vault-banner hidden" id="vault-banner">
+      <div class="vault-banner-inner">
+        <div class="vb-left">
+          <span class="vb-pill">UNLOCKED VAULT</span>
+          <span id="vault-banner-text">Showing public + private repositories for @DALI951</span>
+        </div>
+        <div class="vb-actions">
+          <button type="button" class="btn-xs" id="vault-settings-btn">Settings</button>
+          <button type="button" class="btn-xs btn-danger" id="vault-lock-btn">Lock Vault</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy Strip -->
+    <section class="pillars">
+      <div class="pillar">
+        <span class="pillar-num mono">01</span>
+        <h3>Zero Backend Lock-In</h3>
+        <p>Apps store state on your device, work offline first, and back up to clean portable JSON.</p>
+      </div>
+      <div class="pillar">
+        <span class="pillar-num mono">02</span>
+        <h3>Bring Your Own Key</h3>
+        <p>AI tools connect straight to Google Gemini using your own API key — never proxied, never logged.</p>
+      </div>
+      <div class="pillar">
+        <span class="pillar-num mono">03</span>
+        <h3>Self-Updating Releases</h3>
+        <p>Every binary is built in GitHub Actions, verified with unit tests, and updates itself in-place.</p>
+      </div>
+    </section>
+
+    <!-- Native Apps Download Showcase -->
+    <section class="get-app-section" id="get-app">
+      <div class="section-head">
+        <div>
+          <span class="section-eyebrow mono">NATIVE VAULT APPS</span>
+          <h2 class="section-title">Take <span class="serif-italic">DaliHub</span> everywhere</h2>
+        </div>
+        <p class="section-lead">Fingerprint-locked private release access, direct APK/EXE installation, automatic new-release detection, and built-in self-updates.</p>
+      </div>
+
+      <div class="platform-cards">
+        <article class="plat-card" data-glow="#34d399">
+          <div class="plat-head">
+            <span class="plat-icon android-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="2" width="12" height="20" rx="2.5"/><line x1="12" y1="18" x2="12.01" y2="18" stroke-width="2.6"/></svg>
+            </span>
+            <div>
+              <h3>DaliHub for Android</h3>
+              <span class="mono plat-meta" id="android-release-meta">Signed APK · Android 8+ · Auto-Updater</span>
+            </div>
+          </div>
+          <ul class="plat-list">
+            <li>Hardware <strong>Fingerprint / Face</strong> lock (BiometricPrompt)</li>
+            <li>One-tap <strong>direct APK download &amp; install</strong> via FileProvider</li>
+            <li>Android Keystore encrypted GitHub token for private repos</li>
+            <li>Live radar for new repos, version bumps &amp; self-updates</li>
+          </ul>
+          <a href="https://github.com/DALI951/dalihub/releases/latest/download/dalihub-android.apk" id="dl-android-btn" class="btn-primary plat-btn">
+            <span>Download dalihub-android.apk</span>
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          </a>
+        </article>
+
+        <article class="plat-card" data-glow="#38bdf8">
+          <div class="plat-head">
+            <span class="plat-icon win-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </span>
+            <div>
+              <h3>DaliHub for Windows</h3>
+              <span class="mono plat-meta" id="win-release-meta">Native x64 · Windows 10/11 · Self-Updating</span>
+            </div>
+          </div>
+          <ul class="plat-list">
+            <li>Native <strong>Windows Hello</strong> (Fingerprint / Face / PIN) + fallback PIN</li>
+            <li>One-click <strong>Import token from GitHub CLI</strong> (<code>gh auth token</code>)</li>
+            <li>Downloads directly to <code>Downloads\DaliHub</code> with Run &amp; Reveal</li>
+            <li>Automatic in-place update script &amp; <code>Ctrl+K</code> spotlight search</li>
+          </ul>
+          <a href="https://github.com/DALI951/dalihub/releases/latest/download/dalihub-windows-x64.zip" id="dl-win-btn" class="btn-primary plat-btn win-btn">
+            <span>Download dalihub-windows-x64.zip</span>
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Main Auto-Detected Release Catalog -->
+    <section class="catalog-section" id="catalog">
+      <div class="section-head">
+        <div>
+          <span class="section-eyebrow mono">DIRECT RELEASE INDEX</span>
+          <h2 class="section-title">All <span class="serif-italic">releases</span> &amp; builds</h2>
+        </div>
+        <div class="catalog-count mono" id="catalog-count">0 apps</div>
+      </div>
+
+      <!-- Sticky Filter Bar -->
+      <div class="controls-bar">
+        <div class="inline-search">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="text" id="filter-search" placeholder="Instant filter by name, repo, tag, language, or filename…" autocomplete="off" />
+          <button type="button" class="clear-btn hidden" id="clear-search" aria-label="Clear search">×</button>
+        </div>
+
+        <div class="controls-row">
+          <div class="chip-group" id="category-chips" role="tablist" aria-label="Categories"></div>
+
+          <div class="right-controls">
+            <div class="chip-group compact hidden" id="visibility-chips">
+              <button type="button" class="chip active" data-vis="all">All</button>
+              <button type="button" class="chip" data-vis="public">Public</button>
+              <button type="button" class="chip" data-vis="private">Private</button>
+            </div>
+
+            <select id="platform-select" class="select-pill" aria-label="Filter by platform">
+              <option value="all">All Platforms</option>
+              <option value="android">Android (.apk)</option>
+              <option value="windows">Windows (.exe)</option>
+              <option value="extension">Extension / Zip</option>
+              <option value="ios">iOS (.ipa)</option>
+            </select>
+
+            <select id="sort-select" class="select-pill" aria-label="Sort apps">
+              <option value="recent">Latest Release</option>
+              <option value="featured">Featured First</option>
+              <option value="downloads">Most Downloaded</option>
+              <option value="name">Name (A–Z)</option>
+            </select>
+
+            <label class="toggle-pill" title="Show repositories that don't have a GitHub Release yet">
+              <input type="checkbox" id="show-unreleased" />
+              <span>Unreleased</span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grid -->
+      <div class="apps-grid" id="apps-grid"></div>
+      <div class="empty-state hidden" id="empty-state">
+        <p class="empty-title">No matching releases found</p>
+        <p class="empty-sub">Try clearing a filter or enabling "Unreleased" repositories.</p>
+        <button type="button" class="btn-glass" id="reset-filters-btn">Reset Filters</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <strong>DaliHub</strong> · Built by Mohamed Ali Othman (<a href="https://github.com/DALI951" target="_blank" rel="noreferrer">@DALI951</a>)
+      </div>
+      <div class="mono footer-meta" id="footer-meta">
+        Auto-updated via GitHub Actions · Zero tracking
+      </div>
+    </div>
+  </footer>
+
+  <!-- App Detail Modal -->
+  <div class="modal-backdrop hidden" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="dm-title">
+    <div class="modal-sheet detail-sheet">
+      <div class="dm-glow" id="dm-glow"></div>
+      <button type="button" class="modal-close" id="dm-close" aria-label="Close">×</button>
+      <div class="dm-header">
+        <div class="dm-badges" id="dm-badges"></div>
+        <h2 id="dm-title"></h2>
+        <p id="dm-desc"></p>
+        <div class="dm-links" id="dm-links"></div>
+      </div>
+      <div class="dm-body">
+        <div class="dm-tabs" id="dm-release-tabs"></div>
+        <div class="dm-section">
+          <div class="dm-section-head">
+            <span>DIRECT RELEASE FILES</span>
+            <span class="mono" id="dm-rel-date"></span>
+          </div>
+          <div class="asset-list" id="dm-assets"></div>
+        </div>
+        <div class="dm-section">
+          <div class="dm-section-head">
+            <span>RELEASE NOTES</span>
+            <span class="mono" id="dm-rel-tag"></span>
+          </div>
+          <div class="release-notes" id="dm-notes"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Command Palette (Ctrl+K) -->
+  <div class="modal-backdrop hidden" id="palette-modal" role="dialog" aria-modal="true" aria-label="Quick search">
+    <div class="modal-sheet palette-sheet">
+      <div class="palette-input-wrap">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="text" id="palette-input" placeholder="Jump to any app or release file (.apk, .exe, .zip)…" autocomplete="off" />
+        <kbd>ESC</kbd>
+      </div>
+      <div class="palette-results" id="palette-results"></div>
+      <div class="palette-foot mono">
+        <span>↑↓ Navigate</span>
+        <span>↵ Open release</span>
+        <span>Ctrl+Shift+V Vault</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Vault Lock / Unlock & Setup Modal -->
+  <div class="modal-backdrop hidden" id="vault-modal" role="dialog" aria-modal="true" aria-label="Personal Release Vault">
+    <div class="modal-sheet vault-sheet">
+      <button type="button" class="modal-close" id="vm-close" aria-label="Close">×</button>
+
+      <!-- State A: Setup PAT + Lock -->
+      <div id="vault-view-setup" class="vault-view hidden">
+        <div class="vault-iris">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4"/><path d="M14 13.12c0 2.38 0 6.38-1 8.88"/><path d="M17.29 21.02c.12-.6.43-2.3.5-3.02"/><path d="M2 12a10 10 0 0 1 18-6"/><path d="M2 16h.01"/><path d="M21.8 16c.2-2 .131-5.354 0-6"/><path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2"/><path d="M8.65 22c.21-.66.45-1.32.57-2"/><path d="M9 6.8a6 6 0 0 1 9 5.2v2"/></svg>
+        </div>
+        <h2>Personal Release Vault</h2>
+        <p class="vm-sub">Connect your own GitHub token locally to auto-detect and download <strong>private + public</strong> releases in one place. Your token never leaves this browser.</p>
+
+        <label class="field-lbl" for="vm-token">GitHub Personal Access Token (<code>repo</code> scope)</label>
+        <div class="input-row">
+          <input type="password" id="vm-token" placeholder="ghp_… or github_pat_…" autocomplete="off" />
+          <button type="button" class="btn-xs" id="vm-paste-token">Paste</button>
+        </div>
+        <a href="https://github.com/settings/tokens/new?description=DaliHub+Vault&scopes=repo" target="_blank" rel="noreferrer" class="tiny-link">Create classic token on GitHub ↗</a>
+
+        <label class="field-lbl" for="vm-pin">Vault Master PIN (4–8 digits)</label>
+        <input type="password" id="vm-pin" inputmode="numeric" maxlength="8" placeholder="Used to encrypt &amp; lock your vault" autocomplete="new-password" />
+
+        <div class="vm-bio-row hidden" id="vm-bio-setup-row">
+          <label class="toggle-check">
+            <input type="checkbox" id="vm-enable-webauthn" checked />
+            <span>Also enable device Fingerprint / Windows Hello unlock</span>
+          </label>
+        </div>
+
+        <div class="vm-status hidden" id="vm-setup-status"></div>
+
+        <div class="vm-actions">
+          <button type="button" class="btn-primary full" id="vm-save-btn">Test Token &amp; Unlock Vault</button>
+          <button type="button" class="btn-xs btn-danger hidden" id="vm-wipe-btn">Forget Saved Vault</button>
+        </div>
+      </div>
+
+      <!-- State B: Locked Gate -->
+      <div id="vault-view-locked" class="vault-view hidden">
+        <div class="vault-iris pulsing" id="vm-bio-trigger" role="button" tabindex="0" title="Unlock with biometrics">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4"/><path d="M14 13.12c0 2.38 0 6.38-1 8.88"/><path d="M17.29 21.02c.12-.6.43-2.3.5-3.02"/><path d="M2 12a10 10 0 0 1 18-6"/><path d="M2 16h.01"/><path d="M21.8 16c.2-2 .131-5.354 0-6"/><path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2"/><path d="M8.65 22c.21-.66.45-1.32.57-2"/><path d="M9 6.8a6 6 0 0 1 9 5.2v2"/></svg>
+        </div>
+        <h2>Vault Locked</h2>
+        <p class="vm-sub">Verify with your fingerprint or enter your Master PIN to reveal private repositories and direct release downloads.</p>
+
+        <button type="button" class="btn-primary full hidden" id="vm-bio-btn">Unlock with Fingerprint / Hello</button>
+
+        <div class="pin-unlock-row">
+          <input type="password" id="vm-unlock-pin" inputmode="numeric" maxlength="8" placeholder="Enter PIN…" />
+          <button type="button" class="btn-glass" id="vm-unlock-pin-btn">Unlock</button>
+        </div>
+
+        <div class="vm-status hidden" id="vm-lock-status"></div>
+
+        <button type="button" class="tiny-link danger-link" id="vm-reset-link">Reset &amp; remove stored token</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Radar / Activity Drawer -->
+  <div class="modal-backdrop hidden" id="radar-modal" role="dialog" aria-modal="true" aria-label="Release Radar">
+    <div class="modal-sheet radar-sheet">
+      <button type="button" class="modal-close" id="rm-close" aria-label="Close">×</button>
+      <div class="rm-head">
+        <span class="section-eyebrow mono">AUTO-DETECTION RADAR</span>
+        <h2>Recent Release Activity</h2>
+      </div>
+      <div class="radar-list" id="radar-list"></div>
+      <div class="rm-foot">
+        <button type="button" class="btn-xs" id="rm-mark-read">Mark all seen</button>
+        <button type="button" class="btn-xs" id="rm-sync-now">Scan GitHub Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js" type="module"></script>
+</body>
+</html>

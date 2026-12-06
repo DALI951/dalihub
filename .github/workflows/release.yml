@@ -1,0 +1,147 @@
+name: Build & Release DaliHub
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  verify:
+    name: Analyze & Test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.47.5'
+          cache: true
+
+      - run: flutter pub get
+      - run: flutter analyze
+      - run: flutter test
+
+  build-android:
+    name: Build Android APK
+    needs: verify
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.47.5'
+          cache: true
+
+      - run: flutter pub get
+
+      - name: Configure deterministic release keystore
+        run: |
+          if [ ! -f android/app/dalihub-release.jks ]; then
+            echo "::error::android/app/dalihub-release.jks is missing"
+            exit 1
+          fi
+          cat > android/key.properties <<'EOF'
+          storeFile=dalihub-release.jks
+          storePassword=dalihub2026
+          keyAlias=dalihub
+          keyPassword=dalihub2026
+          EOF
+
+      - name: Build signed release APK
+        run: flutter build apk --release
+
+      - name: Stage APK artifacts
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          mkdir -p dist-android
+          cp build/app/outputs/flutter-apk/app-release.apk dist-android/dalihub-android.apk
+          if [[ "$TAG" == v* ]]; then
+            cp build/app/outputs/flutter-apk/app-release.apk "dist-android/dalihub-${TAG}.apk"
+          fi
+
+      - name: Cleanup temporary key.properties
+        if: always()
+        run: rm -f android/key.properties
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dalihub-android
+          path: dist-android/*
+          retention-days: 14
+
+  build-windows:
+    name: Build Windows x64 App
+    needs: verify
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.47.5'
+          cache: true
+
+      - run: flutter pub get
+      - run: flutter build windows --release
+
+      - name: Package portable Windows ZIP
+        shell: pwsh
+        run: |
+          $tag = $env:GITHUB_REF_NAME
+          New-Item -ItemType Directory -Force -Path dist-windows | Out-Null
+          $releaseDir = "build\windows\x64\runner\Release"
+          Compress-Archive -Path "$releaseDir\*" -DestinationPath "dist-windows\dalihub-windows-x64.zip" -Force
+          if ($tag -like "v*") {
+            Copy-Item "dist-windows\dalihub-windows-x64.zip" "dist-windows\dalihub-windows-$tag.zip" -Force
+          }
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dalihub-windows
+          path: dist-windows/*
+          retention-days: 14
+
+  publish-release:
+    name: Publish GitHub Release
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [build-android, build-windows]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dalihub-android
+          path: release-files
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: dalihub-windows
+          path: release-files
+
+      - name: Generate SHA256SUMS
+        run: |
+          cd release-files
+          sha256sum * > SHA256SUMS.txt
+          ls -lh
+
+      - name: Publish Release
+        uses: softprops/action-gh-release@v2
+        with:
+          name: "DaliHub ${{ github.ref_name }} — Android & Windows"
+          files: release-files/*
+          generate_release_notes: true
+          fail_on_unmatched_files: true
