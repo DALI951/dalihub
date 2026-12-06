@@ -1,23 +1,120 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:42:43.865Z",
+  "generatedAt": "2026-12-06T16:21:17.244Z",
   "owner": {
     "login": "DALI951",
     "name": "Mohamed Ali Othman",
     "bio": "Builder of local-first, privacy-respecting, BYOK AI apps, mobile tools, karaoke engines & focused software.",
     "avatarUrl": "https://avatars.githubusercontent.com/u/111344274?v=4",
     "htmlUrl": "https://github.com/DALI951",
-    "publicRepos": 71
+    "publicRepos": 73
   },
   "stats": {
-    "publicRepos": 71,
-    "releasedApps": 35,
-    "latestBinaryAssets": 54,
+    "publicRepos": 73,
+    "releasedApps": 36,
+    "latestBinaryAssets": 56,
     "totalDownloads": 328,
     "androidApps": 30,
-    "windowsApps": 5
+    "windowsApps": 6
   },
   "apps": [
+    {
+      "id": 1485963336,
+      "name": "lyricstage",
+      "fullName": "DALI951/lyricstage",
+      "displayName": "LyricStage",
+      "description": "Mood-adaptive karaoke & lyric studio for Suno AI, YouTube & local audio with phonetic sing-along.",
+      "rawDescription": "Mood-adaptive BYOK karaoke & lyric studio for Suno AI, YouTube & local audio — vocal remover, 5-band EQ, phonetic sing-along, HD lyric posters & AI insights.",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/lyricstage",
+      "homepage": "",
+      "hasPages": false,
+      "pushedAt": "2026-12-06T16:15:18Z",
+      "updatedAt": "2026-12-06T16:15:20Z",
+      "createdAt": "2026-12-06T16:15:09Z",
+      "category": "Music & Media",
+      "accent": "#ff7ac6",
+      "featured": true,
+      "priority": 99,
+      "platforms": [
+        "windows"
+      ],
+      "totalDownloads": 0,
+      "hasRelease": true,
+      "latestRelease": {
+        "id": 471335710,
+        "tagName": "v2.0.0",
+        "name": "LyricStage v2.0.0 — Karaoke & Lyric Studio",
+        "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/commits/v2.0.0",
+        "prerelease": false,
+        "publishedAt": "2026-12-06T16:15:59Z",
+        "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.0.0",
+        "assets": [
+          {
+            "id": 841628486,
+            "name": "lyricstage-windows-portable.zip",
+            "size": 1198090,
+            "downloadCount": 0,
+            "contentType": "application/zip",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.0.0/lyricstage-windows-portable.zip",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/841628486",
+            "platform": "windows",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 841628487,
+            "name": "lyricstage-windows-v2.0.0.zip",
+            "size": 1198090,
+            "downloadCount": 0,
+            "contentType": "application/zip",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.0.0/lyricstage-windows-v2.0.0.zip",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/841628487",
+            "platform": "windows",
+            "isPrimaryCandidate": true
+          }
+        ]
+      },
+      "releases": [
+        {
+          "id": 471335710,
+          "tagName": "v2.0.0",
+          "name": "LyricStage v2.0.0 — Karaoke & Lyric Studio",
+          "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/commits/v2.0.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-06T16:15:59Z",
+          "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.0.0",
+          "assets": [
+            {
+              "id": 841628486,
+              "name": "lyricstage-windows-portable.zip",
+              "size": 1198090,
+              "downloadCount": 0,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.0.0/lyricstage-windows-portable.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/841628486",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 841628487,
+              "name": "lyricstage-windows-v2.0.0.zip",
+              "size": 1198090,
+              "downloadCount": 0,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.0.0/lyricstage-windows-v2.0.0.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/841628487",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": 1444699017,
       "name": "pinpulse-releases",
@@ -5354,6 +5451,35 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1485962595,
+      "name": "dalihub",
+      "fullName": "DALI951/dalihub",
+      "displayName": "DaliHub",
+      "description": "Cinema-grade portfolio & biometric-locked GitHub release vault for Android and Windows.",
+      "rawDescription": "Cinema-grade portfolio & biometric-locked GitHub release vault for Web, Android (APK) and Windows (x64 EXE).",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "Dart",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/dalihub",
+      "homepage": "https://dali951.github.io/dalihub/",
+      "hasPages": true,
+      "pushedAt": "2026-12-06T16:14:50Z",
+      "updatedAt": "2026-12-06T16:14:38Z",
+      "createdAt": "2026-12-06T16:14:27Z",
+      "category": "Utilities",
+      "accent": "#f43f5e",
+      "featured": false,
+      "priority": 100,
+      "platforms": [],
+      "totalDownloads": 0,
+      "hasRelease": false,
+      "latestRelease": null,
+      "releases": []
     },
     {
       "id": 1454445033,

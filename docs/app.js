@@ -145,6 +145,40 @@ function escHtml(s) {
     .replace(/"/g, '&quot;');
 }
 
+function renderMarkdownLite(md) {
+  const raw = String(md || '').trim();
+  if (!raw) return '<p>No release notes written for this tag.</p>';
+  const fmtInline = (line) =>
+    escHtml(line)
+      .replace(/`([^`]+)`/g, '<code>$1</code>')
+      .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+      .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noreferrer">$1</a>')
+      .replace(/(^|[\s(])(https?:\/\/[^\s<)]+)/g, '$1<a href="$2" target="_blank" rel="noreferrer">$2</a>');
+
+  const lines = raw.replace(/\r\n?/g, '\n').split('\n');
+  const out = [];
+  let inList = false;
+  for (const line of lines) {
+    const t = line.trim();
+    if (!t) {
+      if (inList) { out.push('</ul>'); inList = false; }
+      continue;
+    }
+    if (/^#{1,4}\s+/.test(t)) {
+      if (inList) { out.push('</ul>'); inList = false; }
+      out.push(`<h4>${fmtInline(t.replace(/^#{1,4}\s+/, ''))}</h4>`);
+    } else if (/^[-*•]\s+/.test(t)) {
+      if (!inList) { out.push('<ul>'); inList = true; }
+      out.push(`<li>${fmtInline(t.replace(/^[-*•]\s+/, ''))}</li>`);
+    } else {
+      if (inList) { out.push('</ul>'); inList = false; }
+      out.push(`<p>${fmtInline(t)}</p>`);
+    }
+  }
+  if (inList) out.push('</ul>');
+  return out.join('');
+}
+
 function detectPlatform(name) {
   const n = String(name || '').toLowerCase();
   if (n.endsWith('.apk') || n.endsWith('.aab')) return 'android';
@@ -853,7 +887,7 @@ function renderDetailRelease() {
       row.innerHTML = `
         <div class="asset-info">
           <div class="asset-name">${escHtml(a.name)}</div>
-          <div class="asset-meta">${fmtBytes(a.size)} · ${a.downloadCount} downloads · ${escHtml(a.platform.toUpperCase())}</div>
+          <div class="asset-meta">${fmtBytes(a.size)} · ${a.downloadCount} ${a.downloadCount === 1 ? 'download' : 'downloads'} · ${escHtml(a.platform.toUpperCase())}</div>
         </div>
         <div class="asset-actions">
           <button type="button" class="btn-xs" data-copy="1">Copy URL</button>
@@ -870,7 +904,7 @@ function renderDetailRelease() {
       list.appendChild(row);
     }
   }
-  $('dm-notes').textContent = rel.body?.trim() || 'No release notes written for this tag.';
+  $('dm-notes').innerHTML = renderMarkdownLite(rel.body);
 }
 
 // ---------- Command Palette ----------
