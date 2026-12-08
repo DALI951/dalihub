@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T05:51:21.024Z",
+  "generatedAt": "2026-12-08T17:21:00.194Z",
   "owner": {
     "login": "DALI951",
     "name": "Mohamed Ali Othman",
@@ -13,108 +13,11 @@
     "publicRepos": 74,
     "releasedApps": 38,
     "latestBinaryAssets": 66,
-    "totalDownloads": 391,
+    "totalDownloads": 416,
     "androidApps": 33,
     "windowsApps": 7
   },
   "apps": [
-    {
-      "id": 1487066573,
-      "name": "chargeflow",
-      "fullName": "DALI951/chargeflow",
-      "displayName": "Chargeflow",
-      "description": "Free, open-source, ad-free Android battery monitor, OLED Always-On Display charging screen, health analyzer, and 13-widget suite.",
-      "rawDescription": "Free, open-source, ad-free Android battery monitor, OLED Always-On Display charging screen, health analyzer, and 13-widget suite.",
-      "isPrivate": false,
-      "isArchived": false,
-      "language": "Kotlin",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "htmlUrl": "https://github.com/DALI951/chargeflow",
-      "homepage": "",
-      "hasPages": false,
-      "pushedAt": "2026-12-07T16:06:51Z",
-      "updatedAt": "2026-12-07T13:13:48Z",
-      "createdAt": "2026-12-07T13:13:36Z",
-      "category": "Utilities",
-      "accent": "#f43f5e",
-      "featured": false,
-      "priority": 0,
-      "platforms": [
-        "android"
-      ],
-      "totalDownloads": 5,
-      "hasRelease": true,
-      "latestRelease": {
-        "id": 472320398,
-        "tagName": "v1.0.0",
-        "name": "ChargeFlow v1.0.0",
-        "body": "## ChargeFlow v1.0.0\n\nFirst public open-source release — **100% free, ad-free, and unlocked**.\n\n### Highlights\n- **Live Battery Telemetry (`Details`)**: Radial gauge, real-time Voltage, Current (OEM µA/mA & polarity normalized), Wattage, Temperature with sparklines, interactive full-screen live metric graphs, battery life estimator, Battery Care guide, and device profile.\n- **Coulomb-Counted Battery Health**: Tracks capacity degradation from real charging sessions (`+15%` min) with an API 35-safe 4-tier design capacity resolver and manual override.\n- **Unlocked Charging Analytics**: Full **Charging Power by Level** (AC / Wireless / USB 0–100% Avg & Peak W bars) and interactive scrubbable **Charging Profile** (charging speed & temperature curve).\n- **OLED Always-On Display (`Design` & AOD)**: **12 Clock styles** (bundled offline OFL fonts + custom LED dot-matrix), **34 animated Speedometer styles**, **11 Battery Details layouts**, **10 Color swatches** (including dynamic gradient) + brightness slider, live **Media Player Controls**, **AOD Notification Icons**, tap-and-hold **Torch & Camera**, burn-in shift, power-saving/dim/hide timers, quiet schedule, double-tap exit, and responsive two-column **landscape charging stand mode**.\n- **13 Home Screen Widgets**: Battery Quick (2×1), Battery Stats (2×2), Battery Full (4×2), 5 single-stat widgets (2×1), and 5 live history / dual-axis graph widgets (4×2 & 4×3) with one-tap pinning.\n- **History & Usage**: Weekly/monthly charge cycle summaries, interactive 7D/1M bar charts, proportional session range bars, CSV export, and midnight-clamped 7-day screen time & app drain breakdown.\n- **Smart Alerts, Localization & In-App Updates**: Charge limit, low battery, and high-temperature alerts (custom system alarm tone, 30s safety cap), dual-cell series battery mode, dark/light/system theme, 6 languages (`en`, `ar`, `fr`, `es`, `de`, `tr`), and built-in GitHub Releases self-updater with SHA-256 verification.\n\n### Verification\n- **Signing certificate SHA-256:** `d12b622f1908d315dd14800300cb608d20563847d2ce717ce8e7d74064330b2b`\n- **APK SHA-256:** included in `ChargeFlow-v1.0.0.apk.sha256` (all future releases are signed with the same persistent key for seamless in-place updates).",
-        "prerelease": false,
-        "publishedAt": "2026-12-07T13:13:58Z",
-        "htmlUrl": "https://github.com/DALI951/chargeflow/releases/tag/v1.0.0",
-        "assets": [
-          {
-            "id": 845645748,
-            "name": "ChargeFlow-v1.0.0.apk",
-            "size": 2600531,
-            "downloadCount": 3,
-            "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.0/ChargeFlow-v1.0.0.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/845645748",
-            "platform": "android",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 845645750,
-            "name": "ChargeFlow-v1.0.0.apk.sha256",
-            "size": 88,
-            "downloadCount": 2,
-            "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.0/ChargeFlow-v1.0.0.apk.sha256",
-            "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/845645750",
-            "platform": "other",
-            "isPrimaryCandidate": false
-          }
-        ]
-      },
-      "releases": [
-        {
-          "id": 472320398,
-          "tagName": "v1.0.0",
-          "name": "ChargeFlow v1.0.0",
-          "body": "## ChargeFlow v1.0.0\n\nFirst public open-source release — **100% free, ad-free, and unlocked**.\n\n### Highlights\n- **Live Battery Telemetry (`Details`)**: Radial gauge, real-time Voltage, Current (OEM µA/mA & polarity normalized), Wattage, Temperature with sparklines, interactive full-screen live metric graphs, battery life estimator, Battery Care guide, and device profile.\n- **Coulomb-Counted Battery Health**: Tracks capacity degradation from real charging sessions (`+15%` min) with an API 35-safe 4-tier design capacity resolver and manual override.\n- **Unlocked Charging Analytics**: Full **Charging Power by Level** (AC / Wireless / USB 0–100% Avg & Peak W bars) and interactive scrubbable **Charging Profile** (charging speed & temperature curve).\n- **OLED Always-On Display (`Design` & AOD)**: **12 Clock styles** (bundled offline OFL fonts + custom LED dot-matrix), **34 animated Speedometer styles**, **11 Battery Details layouts**, **10 Color swatches** (including dynamic gradient) + brightness slider, live **Media Player Controls**, **AOD Notification Icons**, tap-and-hold **Torch & Camera**, burn-in shift, power-saving/dim/hide timers, quiet schedule, double-tap exit, and responsive two-column **landscape charging stand mode**.\n- **13 Home Screen Widgets**: Battery Quick (2×1), Battery Stats (2×2), Battery Full (4×2), 5 single-stat widgets (2×1), and 5 live history / dual-axis graph widgets (4×2 & 4×3) with one-tap pinning.\n- **History & Usage**: Weekly/monthly charge cycle summaries, interactive 7D/1M bar charts, proportional session range bars, CSV export, and midnight-clamped 7-day screen time & app drain breakdown.\n- **Smart Alerts, Localization & In-App Updates**: Charge limit, low battery, and high-temperature alerts (custom system alarm tone, 30s safety cap), dual-cell series battery mode, dark/light/system theme, 6 languages (`en`, `ar`, `fr`, `es`, `de`, `tr`), and built-in GitHub Releases self-updater with SHA-256 verification.\n\n### Verification\n- **Signing certificate SHA-256:** `d12b622f1908d315dd14800300cb608d20563847d2ce717ce8e7d74064330b2b`\n- **APK SHA-256:** included in `ChargeFlow-v1.0.0.apk.sha256` (all future releases are signed with the same persistent key for seamless in-place updates).",
-          "prerelease": false,
-          "publishedAt": "2026-12-07T13:13:58Z",
-          "htmlUrl": "https://github.com/DALI951/chargeflow/releases/tag/v1.0.0",
-          "assets": [
-            {
-              "id": 845645748,
-              "name": "ChargeFlow-v1.0.0.apk",
-              "size": 2600531,
-              "downloadCount": 3,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.0/ChargeFlow-v1.0.0.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/845645748",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 845645750,
-              "name": "ChargeFlow-v1.0.0.apk.sha256",
-              "size": 88,
-              "downloadCount": 2,
-              "contentType": "application/octet-stream",
-              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.0/ChargeFlow-v1.0.0.apk.sha256",
-              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/845645750",
-              "platform": "other",
-              "isPrimaryCandidate": false
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": 1485963336,
       "name": "lyricstage",
@@ -131,7 +34,7 @@
       "htmlUrl": "https://github.com/DALI951/lyricstage",
       "homepage": "",
       "hasPages": false,
-      "pushedAt": "2026-12-07T12:14:39Z",
+      "pushedAt": "2026-12-08T11:36:07Z",
       "updatedAt": "2026-12-06T16:15:20Z",
       "createdAt": "2026-12-06T16:15:09Z",
       "category": "Music & Media",
@@ -143,86 +46,317 @@
         "extension",
         "windows"
       ],
-      "totalDownloads": 24,
+      "totalDownloads": 44,
       "hasRelease": true,
       "latestRelease": {
-        "id": 472258263,
-        "tagName": "v2.3.0",
-        "name": "LyricStage v2.3.0 — Karaoke Studio, Extension & Android APK",
-        "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.2.0...v2.3.0",
+        "id": 473636338,
+        "tagName": "v2.4.2",
+        "name": "LyricStage v2.4.2 — Karaoke Studio, Extension & Android APK",
+        "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.4.1...v2.4.2",
         "prerelease": false,
-        "publishedAt": "2026-12-07T12:21:58Z",
-        "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.3.0",
+        "publishedAt": "2026-12-08T11:30:57Z",
+        "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.4.2",
         "assets": [
           {
-            "id": 845438410,
-            "name": "lyricstage-android-v2.3.0.apk",
+            "id": 850156832,
+            "name": "lyricstage-android-v2.4.2.apk",
             "size": 66508010,
             "downloadCount": 1,
             "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.3.0/lyricstage-android-v2.3.0.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/845438410",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.2/lyricstage-android-v2.4.2.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850156832",
             "platform": "android",
             "isPrimaryCandidate": true
           },
           {
-            "id": 845438408,
+            "id": 850156830,
             "name": "lyricstage-android.apk",
             "size": 66508010,
-            "downloadCount": 2,
+            "downloadCount": 3,
             "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.3.0/lyricstage-android.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/845438408",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.2/lyricstage-android.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850156830",
             "platform": "android",
             "isPrimaryCandidate": true
           },
           {
-            "id": 845438411,
+            "id": 850156824,
             "name": "lyricstage-extension.zip",
-            "size": 25601,
+            "size": 25606,
             "downloadCount": 1,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.3.0/lyricstage-extension.zip",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/845438411",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.2/lyricstage-extension.zip",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850156824",
             "platform": "extension",
             "isPrimaryCandidate": true
           },
           {
-            "id": 845438407,
-            "name": "lyricstage-windows-portable.zip",
-            "size": 1306914,
-            "downloadCount": 0,
-            "contentType": "application/zip",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.3.0/lyricstage-windows-portable.zip",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/845438407",
-            "platform": "windows",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 845438406,
-            "name": "lyricstage-windows-v2.3.0.zip",
-            "size": 1306914,
+            "id": 850156835,
+            "name": "LyricStage-Portable-2.4.2.exe",
+            "size": 132462680,
             "downloadCount": 1,
-            "contentType": "application/zip",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.3.0/lyricstage-windows-v2.3.0.zip",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/845438406",
+            "contentType": "application/x-msdos-program",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.2/LyricStage-Portable-2.4.2.exe",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850156835",
             "platform": "windows",
             "isPrimaryCandidate": true
           },
           {
-            "id": 845438409,
+            "id": 850156831,
+            "name": "LyricStage-Setup-2.4.2.exe",
+            "size": 144699514,
+            "downloadCount": 2,
+            "contentType": "application/x-msdos-program",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.2/LyricStage-Setup-2.4.2.exe",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850156831",
+            "platform": "windows",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 850156827,
             "name": "SHA256SUMS.txt",
-            "size": 470,
-            "downloadCount": 1,
+            "size": 465,
+            "downloadCount": 3,
             "contentType": "text/plain",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.3.0/SHA256SUMS.txt",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/845438409",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.2/SHA256SUMS.txt",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850156827",
             "platform": "other",
             "isPrimaryCandidate": true
           }
         ]
       },
       "releases": [
+        {
+          "id": 473636338,
+          "tagName": "v2.4.2",
+          "name": "LyricStage v2.4.2 — Karaoke Studio, Extension & Android APK",
+          "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.4.1...v2.4.2",
+          "prerelease": false,
+          "publishedAt": "2026-12-08T11:30:57Z",
+          "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.4.2",
+          "assets": [
+            {
+              "id": 850156832,
+              "name": "lyricstage-android-v2.4.2.apk",
+              "size": 66508010,
+              "downloadCount": 1,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.2/lyricstage-android-v2.4.2.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850156832",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 850156830,
+              "name": "lyricstage-android.apk",
+              "size": 66508010,
+              "downloadCount": 3,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.2/lyricstage-android.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850156830",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 850156824,
+              "name": "lyricstage-extension.zip",
+              "size": 25606,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.2/lyricstage-extension.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850156824",
+              "platform": "extension",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 850156835,
+              "name": "LyricStage-Portable-2.4.2.exe",
+              "size": 132462680,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.2/LyricStage-Portable-2.4.2.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850156835",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 850156831,
+              "name": "LyricStage-Setup-2.4.2.exe",
+              "size": 144699514,
+              "downloadCount": 2,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.2/LyricStage-Setup-2.4.2.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850156831",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 850156827,
+              "name": "SHA256SUMS.txt",
+              "size": 465,
+              "downloadCount": 3,
+              "contentType": "text/plain",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.2/SHA256SUMS.txt",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850156827",
+              "platform": "other",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 473610882,
+          "tagName": "v2.4.1",
+          "name": "LyricStage v2.4.1 — Karaoke Studio, Extension & Android APK",
+          "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.4.0...v2.4.1",
+          "prerelease": false,
+          "publishedAt": "2026-12-08T11:08:05Z",
+          "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.4.1",
+          "assets": [
+            {
+              "id": 850074913,
+              "name": "lyricstage-android-v2.4.1.apk",
+              "size": 66508010,
+              "downloadCount": 1,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.1/lyricstage-android-v2.4.1.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850074913",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 850074904,
+              "name": "lyricstage-android.apk",
+              "size": 66508010,
+              "downloadCount": 1,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.1/lyricstage-android.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850074904",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 850074905,
+              "name": "lyricstage-extension.zip",
+              "size": 25601,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.1/lyricstage-extension.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850074905",
+              "platform": "extension",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 850074916,
+              "name": "LyricStage-Portable-2.4.1.exe",
+              "size": 132461574,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.1/LyricStage-Portable-2.4.1.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850074916",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 850074912,
+              "name": "LyricStage-Setup-2.4.1.exe",
+              "size": 144699555,
+              "downloadCount": 2,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.1/LyricStage-Setup-2.4.1.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850074912",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 850074910,
+              "name": "SHA256SUMS.txt",
+              "size": 465,
+              "downloadCount": 2,
+              "contentType": "text/plain",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.1/SHA256SUMS.txt",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850074910",
+              "platform": "other",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 473586775,
+          "tagName": "v2.4.0",
+          "name": "LyricStage v2.4.0 — Karaoke Studio, Extension & Android APK",
+          "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.3.0...v2.4.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-08T10:46:44Z",
+          "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.4.0",
+          "assets": [
+            {
+              "id": 850000500,
+              "name": "lyricstage-android-v2.4.0.apk",
+              "size": 66508014,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.0/lyricstage-android-v2.4.0.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850000500",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 850000502,
+              "name": "lyricstage-android.apk",
+              "size": 66508014,
+              "downloadCount": 1,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.0/lyricstage-android.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850000502",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 850000501,
+              "name": "lyricstage-extension.zip",
+              "size": 25601,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.0/lyricstage-extension.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850000501",
+              "platform": "extension",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 850000495,
+              "name": "LyricStage-Portable-2.4.0.exe",
+              "size": 132458508,
+              "downloadCount": 2,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.0/LyricStage-Portable-2.4.0.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850000495",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 850000499,
+              "name": "LyricStage-Setup-2.4.0.exe",
+              "size": 144699366,
+              "downloadCount": 2,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.0/LyricStage-Setup-2.4.0.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850000499",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 850000494,
+              "name": "SHA256SUMS.txt",
+              "size": 465,
+              "downloadCount": 3,
+              "contentType": "text/plain",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.0/SHA256SUMS.txt",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850000494",
+              "platform": "other",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
         {
           "id": 472258263,
           "tagName": "v2.3.0",
@@ -376,114 +510,101 @@
               "isPrimaryCandidate": true
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": 1487066573,
+      "name": "chargeflow",
+      "fullName": "DALI951/chargeflow",
+      "displayName": "Chargeflow",
+      "description": "Free, open-source, ad-free Android battery monitor, OLED Always-On Display charging screen, health analyzer, and 13-widget suite.",
+      "rawDescription": "Free, open-source, ad-free Android battery monitor, OLED Always-On Display charging screen, health analyzer, and 13-widget suite.",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/chargeflow",
+      "homepage": "",
+      "hasPages": false,
+      "pushedAt": "2026-12-07T16:06:51Z",
+      "updatedAt": "2026-12-07T13:13:48Z",
+      "createdAt": "2026-12-07T13:13:36Z",
+      "category": "Utilities",
+      "accent": "#f43f5e",
+      "featured": false,
+      "priority": 0,
+      "platforms": [
+        "android"
+      ],
+      "totalDownloads": 5,
+      "hasRelease": true,
+      "latestRelease": {
+        "id": 472320398,
+        "tagName": "v1.0.0",
+        "name": "ChargeFlow v1.0.0",
+        "body": "## ChargeFlow v1.0.0\n\nFirst public open-source release — **100% free, ad-free, and unlocked**.\n\n### Highlights\n- **Live Battery Telemetry (`Details`)**: Radial gauge, real-time Voltage, Current (OEM µA/mA & polarity normalized), Wattage, Temperature with sparklines, interactive full-screen live metric graphs, battery life estimator, Battery Care guide, and device profile.\n- **Coulomb-Counted Battery Health**: Tracks capacity degradation from real charging sessions (`+15%` min) with an API 35-safe 4-tier design capacity resolver and manual override.\n- **Unlocked Charging Analytics**: Full **Charging Power by Level** (AC / Wireless / USB 0–100% Avg & Peak W bars) and interactive scrubbable **Charging Profile** (charging speed & temperature curve).\n- **OLED Always-On Display (`Design` & AOD)**: **12 Clock styles** (bundled offline OFL fonts + custom LED dot-matrix), **34 animated Speedometer styles**, **11 Battery Details layouts**, **10 Color swatches** (including dynamic gradient) + brightness slider, live **Media Player Controls**, **AOD Notification Icons**, tap-and-hold **Torch & Camera**, burn-in shift, power-saving/dim/hide timers, quiet schedule, double-tap exit, and responsive two-column **landscape charging stand mode**.\n- **13 Home Screen Widgets**: Battery Quick (2×1), Battery Stats (2×2), Battery Full (4×2), 5 single-stat widgets (2×1), and 5 live history / dual-axis graph widgets (4×2 & 4×3) with one-tap pinning.\n- **History & Usage**: Weekly/monthly charge cycle summaries, interactive 7D/1M bar charts, proportional session range bars, CSV export, and midnight-clamped 7-day screen time & app drain breakdown.\n- **Smart Alerts, Localization & In-App Updates**: Charge limit, low battery, and high-temperature alerts (custom system alarm tone, 30s safety cap), dual-cell series battery mode, dark/light/system theme, 6 languages (`en`, `ar`, `fr`, `es`, `de`, `tr`), and built-in GitHub Releases self-updater with SHA-256 verification.\n\n### Verification\n- **Signing certificate SHA-256:** `d12b622f1908d315dd14800300cb608d20563847d2ce717ce8e7d74064330b2b`\n- **APK SHA-256:** included in `ChargeFlow-v1.0.0.apk.sha256` (all future releases are signed with the same persistent key for seamless in-place updates).",
+        "prerelease": false,
+        "publishedAt": "2026-12-07T13:13:58Z",
+        "htmlUrl": "https://github.com/DALI951/chargeflow/releases/tag/v1.0.0",
+        "assets": [
+          {
+            "id": 845645748,
+            "name": "ChargeFlow-v1.0.0.apk",
+            "size": 2600531,
+            "downloadCount": 3,
+            "contentType": "application/vnd.android.package-archive",
+            "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.0/ChargeFlow-v1.0.0.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/845645748",
+            "platform": "android",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 845645750,
+            "name": "ChargeFlow-v1.0.0.apk.sha256",
+            "size": 88,
+            "downloadCount": 2,
+            "contentType": "application/octet-stream",
+            "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.0/ChargeFlow-v1.0.0.apk.sha256",
+            "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/845645750",
+            "platform": "other",
+            "isPrimaryCandidate": false
+          }
+        ]
+      },
+      "releases": [
         {
-          "id": 471476040,
-          "tagName": "v2.1.0",
-          "name": "LyricStage v2.1.0 — Karaoke Studio, Extension & Android APK",
-          "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.0.0...v2.1.0",
+          "id": 472320398,
+          "tagName": "v1.0.0",
+          "name": "ChargeFlow v1.0.0",
+          "body": "## ChargeFlow v1.0.0\n\nFirst public open-source release — **100% free, ad-free, and unlocked**.\n\n### Highlights\n- **Live Battery Telemetry (`Details`)**: Radial gauge, real-time Voltage, Current (OEM µA/mA & polarity normalized), Wattage, Temperature with sparklines, interactive full-screen live metric graphs, battery life estimator, Battery Care guide, and device profile.\n- **Coulomb-Counted Battery Health**: Tracks capacity degradation from real charging sessions (`+15%` min) with an API 35-safe 4-tier design capacity resolver and manual override.\n- **Unlocked Charging Analytics**: Full **Charging Power by Level** (AC / Wireless / USB 0–100% Avg & Peak W bars) and interactive scrubbable **Charging Profile** (charging speed & temperature curve).\n- **OLED Always-On Display (`Design` & AOD)**: **12 Clock styles** (bundled offline OFL fonts + custom LED dot-matrix), **34 animated Speedometer styles**, **11 Battery Details layouts**, **10 Color swatches** (including dynamic gradient) + brightness slider, live **Media Player Controls**, **AOD Notification Icons**, tap-and-hold **Torch & Camera**, burn-in shift, power-saving/dim/hide timers, quiet schedule, double-tap exit, and responsive two-column **landscape charging stand mode**.\n- **13 Home Screen Widgets**: Battery Quick (2×1), Battery Stats (2×2), Battery Full (4×2), 5 single-stat widgets (2×1), and 5 live history / dual-axis graph widgets (4×2 & 4×3) with one-tap pinning.\n- **History & Usage**: Weekly/monthly charge cycle summaries, interactive 7D/1M bar charts, proportional session range bars, CSV export, and midnight-clamped 7-day screen time & app drain breakdown.\n- **Smart Alerts, Localization & In-App Updates**: Charge limit, low battery, and high-temperature alerts (custom system alarm tone, 30s safety cap), dual-cell series battery mode, dark/light/system theme, 6 languages (`en`, `ar`, `fr`, `es`, `de`, `tr`), and built-in GitHub Releases self-updater with SHA-256 verification.\n\n### Verification\n- **Signing certificate SHA-256:** `d12b622f1908d315dd14800300cb608d20563847d2ce717ce8e7d74064330b2b`\n- **APK SHA-256:** included in `ChargeFlow-v1.0.0.apk.sha256` (all future releases are signed with the same persistent key for seamless in-place updates).",
           "prerelease": false,
-          "publishedAt": "2026-12-06T19:34:10Z",
-          "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.1.0",
+          "publishedAt": "2026-12-07T13:13:58Z",
+          "htmlUrl": "https://github.com/DALI951/chargeflow/releases/tag/v1.0.0",
           "assets": [
             {
-              "id": 842272911,
-              "name": "lyricstage-android-v2.1.0.apk",
-              "size": 67554702,
-              "downloadCount": 2,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.1.0/lyricstage-android-v2.1.0.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/842272911",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 842272908,
-              "name": "lyricstage-android.apk",
-              "size": 67554702,
-              "downloadCount": 2,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.1.0/lyricstage-android.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/842272908",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 842272910,
-              "name": "lyricstage-extension.zip",
-              "size": 25601,
-              "downloadCount": 1,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.1.0/lyricstage-extension.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/842272910",
-              "platform": "extension",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 842272906,
-              "name": "lyricstage-windows-portable.zip",
-              "size": 1256150,
-              "downloadCount": 1,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.1.0/lyricstage-windows-portable.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/842272906",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 842272907,
-              "name": "lyricstage-windows-v2.1.0.zip",
-              "size": 1256150,
-              "downloadCount": 0,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.1.0/lyricstage-windows-v2.1.0.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/842272907",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 842272905,
-              "name": "SHA256SUMS.txt",
-              "size": 470,
-              "downloadCount": 1,
-              "contentType": "text/plain",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.1.0/SHA256SUMS.txt",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/842272905",
-              "platform": "other",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 471335710,
-          "tagName": "v2.0.0",
-          "name": "LyricStage v2.0.0 — Karaoke & Lyric Studio",
-          "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/commits/v2.0.0",
-          "prerelease": false,
-          "publishedAt": "2026-12-06T16:15:59Z",
-          "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.0.0",
-          "assets": [
-            {
-              "id": 841628486,
-              "name": "lyricstage-windows-portable.zip",
-              "size": 1198090,
+              "id": 845645748,
+              "name": "ChargeFlow-v1.0.0.apk",
+              "size": 2600531,
               "downloadCount": 3,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.0.0/lyricstage-windows-portable.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/841628486",
-              "platform": "windows",
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.0/ChargeFlow-v1.0.0.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/845645748",
+              "platform": "android",
               "isPrimaryCandidate": true
             },
             {
-              "id": 841628487,
-              "name": "lyricstage-windows-v2.0.0.zip",
-              "size": 1198090,
-              "downloadCount": 0,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.0.0/lyricstage-windows-v2.0.0.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/841628487",
-              "platform": "windows",
-              "isPrimaryCandidate": true
+              "id": 845645750,
+              "name": "ChargeFlow-v1.0.0.apk.sha256",
+              "size": 88,
+              "downloadCount": 2,
+              "contentType": "application/octet-stream",
+              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.0/ChargeFlow-v1.0.0.apk.sha256",
+              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/845645750",
+              "platform": "other",
+              "isPrimaryCandidate": false
             }
           ]
         }
@@ -516,7 +637,7 @@
         "ios",
         "android"
       ],
-      "totalDownloads": 43,
+      "totalDownloads": 44,
       "hasRelease": true,
       "latestRelease": {
         "id": 471380360,
@@ -542,7 +663,7 @@
             "id": 841834954,
             "name": "PinPulse-v5.0.apk",
             "size": 16366099,
-            "downloadCount": 8,
+            "downloadCount": 9,
             "contentType": "application/vnd.android.package-archive",
             "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v5.0/PinPulse-v5.0.apk",
             "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/841834954",
@@ -576,7 +697,7 @@
               "id": 841834954,
               "name": "PinPulse-v5.0.apk",
               "size": 16366099,
-              "downloadCount": 8,
+              "downloadCount": 9,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v5.0/PinPulse-v5.0.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/841834954",
@@ -965,7 +1086,7 @@
       "htmlUrl": "https://github.com/DALI951/dalihub",
       "homepage": "https://dali951.github.io/dalihub/",
       "hasPages": true,
-      "pushedAt": "2026-12-07T17:44:16Z",
+      "pushedAt": "2026-12-08T05:51:22Z",
       "updatedAt": "2026-12-06T16:14:38Z",
       "createdAt": "2026-12-06T16:14:27Z",
       "category": "Utilities",
@@ -1726,7 +1847,7 @@
         "android",
         "windows"
       ],
-      "totalDownloads": 56,
+      "totalDownloads": 60,
       "hasRelease": true,
       "latestRelease": {
         "id": 470284311,
@@ -1774,7 +1895,7 @@
             "id": 836515573,
             "name": "version.json",
             "size": 1552,
-            "downloadCount": 6,
+            "downloadCount": 10,
             "contentType": "application/json",
             "downloadUrl": "https://github.com/DALI951/aoe3-assistant/releases/download/v2.1.1/version.json",
             "apiUrl": "https://api.github.com/repos/DALI951/aoe3-assistant/releases/assets/836515573",
@@ -1830,7 +1951,7 @@
               "id": 836515573,
               "name": "version.json",
               "size": 1552,
-              "downloadCount": 6,
+              "downloadCount": 10,
               "contentType": "application/json",
               "downloadUrl": "https://github.com/DALI951/aoe3-assistant/releases/download/v2.1.1/version.json",
               "apiUrl": "https://api.github.com/repos/DALI951/aoe3-assistant/releases/assets/836515573",
