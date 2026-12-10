@@ -1,23 +1,143 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T19:33:15.026Z",
+  "generatedAt": "2026-12-10T11:50:05.886Z",
   "owner": {
     "login": "DALI951",
     "name": "Mohamed Ali Othman",
     "bio": "Builder of local-first, privacy-respecting, BYOK AI apps, mobile tools, karaoke engines & focused software.",
     "avatarUrl": "https://avatars.githubusercontent.com/u/111344274?v=4",
     "htmlUrl": "https://github.com/DALI951",
-    "publicRepos": 74
+    "publicRepos": 75
   },
   "stats": {
-    "publicRepos": 74,
-    "releasedApps": 38,
-    "latestBinaryAssets": 66,
-    "totalDownloads": 420,
-    "androidApps": 33,
-    "windowsApps": 7
+    "publicRepos": 75,
+    "releasedApps": 39,
+    "latestBinaryAssets": 69,
+    "totalDownloads": 426,
+    "androidApps": 34,
+    "windowsApps": 8
   },
   "apps": [
+    {
+      "id": 1490477423,
+      "name": "pc-remote",
+      "fullName": "DALI951/pc-remote",
+      "displayName": "Pc Remote",
+      "description": "Control your PC from your phone: touchpad, media keys, keyboard. Android app + Windows exe + web UI.",
+      "rawDescription": "Control your PC from your phone: touchpad, media keys, keyboard. Android app + Windows exe + web UI.",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/pc-remote",
+      "homepage": "",
+      "hasPages": false,
+      "pushedAt": "2026-12-09T21:45:15Z",
+      "updatedAt": "2026-12-09T21:35:56Z",
+      "createdAt": "2026-12-09T21:35:41Z",
+      "category": "Music & Media",
+      "accent": "#fb7185",
+      "featured": false,
+      "priority": 0,
+      "platforms": [
+        "android",
+        "windows"
+      ],
+      "totalDownloads": 3,
+      "hasRelease": true,
+      "latestRelease": {
+        "id": 475860305,
+        "tagName": "v1.0.0",
+        "name": "PC Remote v1.0.0",
+        "body": "First release.\n\n## What's included\n- **PCRemote-windows.exe** - run on your PC (Windows). Shows IP + PIN, serves the control page.\n- **PCRemote-android.apk** - install on your phone.\n\n## How to use\n1. Run PCRemote.exe on the PC.\n2. Install the APK on the phone.\n3. Same Wi-Fi. Enter the PC IP + PIN shown on the PC, tap Connect.\n4. Control mouse, media (play/pause/next/prev/volume), and keyboard.\n\nBrowser option: open http://<PC-IP>:8765 on your phone.",
+        "prerelease": false,
+        "publishedAt": "2026-12-09T21:41:19Z",
+        "htmlUrl": "https://github.com/DALI951/pc-remote/releases/tag/v1.0.0",
+        "assets": [
+          {
+            "id": 857377314,
+            "name": "PCRemote.apk",
+            "size": 6914777,
+            "downloadCount": 1,
+            "contentType": "application/vnd.android.package-archive",
+            "downloadUrl": "https://github.com/DALI951/pc-remote/releases/download/v1.0.0/PCRemote.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/pc-remote/releases/assets/857377314",
+            "platform": "android",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 857377317,
+            "name": "PCRemote.exe",
+            "size": 42196204,
+            "downloadCount": 1,
+            "contentType": "application/octet-stream",
+            "downloadUrl": "https://github.com/DALI951/pc-remote/releases/download/v1.0.0/PCRemote.exe",
+            "apiUrl": "https://api.github.com/repos/DALI951/pc-remote/releases/assets/857377317",
+            "platform": "windows",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 857385759,
+            "name": "SHA256SUMS.txt",
+            "size": 174,
+            "downloadCount": 1,
+            "contentType": "text/plain; charset=utf-8",
+            "downloadUrl": "https://github.com/DALI951/pc-remote/releases/download/v1.0.0/SHA256SUMS.txt",
+            "apiUrl": "https://api.github.com/repos/DALI951/pc-remote/releases/assets/857385759",
+            "platform": "other",
+            "isPrimaryCandidate": true
+          }
+        ]
+      },
+      "releases": [
+        {
+          "id": 475860305,
+          "tagName": "v1.0.0",
+          "name": "PC Remote v1.0.0",
+          "body": "First release.\n\n## What's included\n- **PCRemote-windows.exe** - run on your PC (Windows). Shows IP + PIN, serves the control page.\n- **PCRemote-android.apk** - install on your phone.\n\n## How to use\n1. Run PCRemote.exe on the PC.\n2. Install the APK on the phone.\n3. Same Wi-Fi. Enter the PC IP + PIN shown on the PC, tap Connect.\n4. Control mouse, media (play/pause/next/prev/volume), and keyboard.\n\nBrowser option: open http://<PC-IP>:8765 on your phone.",
+          "prerelease": false,
+          "publishedAt": "2026-12-09T21:41:19Z",
+          "htmlUrl": "https://github.com/DALI951/pc-remote/releases/tag/v1.0.0",
+          "assets": [
+            {
+              "id": 857377314,
+              "name": "PCRemote.apk",
+              "size": 6914777,
+              "downloadCount": 1,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/pc-remote/releases/download/v1.0.0/PCRemote.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/pc-remote/releases/assets/857377314",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 857377317,
+              "name": "PCRemote.exe",
+              "size": 42196204,
+              "downloadCount": 1,
+              "contentType": "application/octet-stream",
+              "downloadUrl": "https://github.com/DALI951/pc-remote/releases/download/v1.0.0/PCRemote.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/pc-remote/releases/assets/857377317",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 857385759,
+              "name": "SHA256SUMS.txt",
+              "size": 174,
+              "downloadCount": 1,
+              "contentType": "text/plain; charset=utf-8",
+              "downloadUrl": "https://github.com/DALI951/pc-remote/releases/download/v1.0.0/SHA256SUMS.txt",
+              "apiUrl": "https://api.github.com/repos/DALI951/pc-remote/releases/assets/857385759",
+              "platform": "other",
+              "isPrimaryCandidate": true
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": 1485963336,
       "name": "lyricstage",
@@ -637,7 +757,7 @@
         "ios",
         "android"
       ],
-      "totalDownloads": 46,
+      "totalDownloads": 47,
       "hasRelease": true,
       "latestRelease": {
         "id": 471380360,
@@ -663,7 +783,7 @@
             "id": 841834954,
             "name": "PinPulse-v5.0.apk",
             "size": 16366099,
-            "downloadCount": 11,
+            "downloadCount": 12,
             "contentType": "application/vnd.android.package-archive",
             "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v5.0/PinPulse-v5.0.apk",
             "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/841834954",
@@ -697,7 +817,7 @@
               "id": 841834954,
               "name": "PinPulse-v5.0.apk",
               "size": 16366099,
-              "downloadCount": 11,
+              "downloadCount": 12,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v5.0/PinPulse-v5.0.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/841834954",
@@ -1086,7 +1206,7 @@
       "htmlUrl": "https://github.com/DALI951/dalihub",
       "homepage": "https://dali951.github.io/dalihub/",
       "hasPages": true,
-      "pushedAt": "2026-12-09T02:58:20Z",
+      "pushedAt": "2026-12-09T19:33:16Z",
       "updatedAt": "2026-12-06T16:14:38Z",
       "createdAt": "2026-12-06T16:14:27Z",
       "category": "Utilities",
@@ -1586,7 +1706,7 @@
       "platforms": [
         "android"
       ],
-      "totalDownloads": 6,
+      "totalDownloads": 7,
       "hasRelease": true,
       "latestRelease": {
         "id": 471088060,
@@ -1601,7 +1721,7 @@
             "id": 840457264,
             "name": "antigravity-debug.apk",
             "size": 18163066,
-            "downloadCount": 3,
+            "downloadCount": 4,
             "contentType": "application/vnd.android.package-archive",
             "downloadUrl": "https://github.com/DALI951/antigravity-android/releases/download/v2.32.2/antigravity-debug.apk",
             "apiUrl": "https://api.github.com/repos/DALI951/antigravity-android/releases/assets/840457264",
@@ -1635,7 +1755,7 @@
               "id": 840457264,
               "name": "antigravity-debug.apk",
               "size": 18163066,
-              "downloadCount": 3,
+              "downloadCount": 4,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/antigravity-android/releases/download/v2.32.2/antigravity-debug.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/antigravity-android/releases/assets/840457264",
@@ -3173,7 +3293,7 @@
       "platforms": [
         "android"
       ],
-      "totalDownloads": 12,
+      "totalDownloads": 13,
       "hasRelease": true,
       "latestRelease": {
         "id": 451712990,
@@ -3188,7 +3308,7 @@
             "id": 768673875,
             "name": "quran-grandma-v2.0.0.apk",
             "size": 474627,
-            "downloadCount": 4,
+            "downloadCount": 5,
             "contentType": "application/vnd.android.package-archive",
             "downloadUrl": "https://github.com/DALI951/quran-grandma/releases/download/v2.0.0/quran-grandma-v2.0.0.apk",
             "apiUrl": "https://api.github.com/repos/DALI951/quran-grandma/releases/assets/768673875",
@@ -3211,7 +3331,7 @@
               "id": 768673875,
               "name": "quran-grandma-v2.0.0.apk",
               "size": 474627,
-              "downloadCount": 4,
+              "downloadCount": 5,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/quran-grandma/releases/download/v2.0.0/quran-grandma-v2.0.0.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/quran-grandma/releases/assets/768673875",
