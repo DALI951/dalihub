@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T11:50:05.886Z",
+  "generatedAt": "2026-12-11T04:55:45.181Z",
   "owner": {
     "login": "DALI951",
     "name": "Mohamed Ali Othman",
@@ -13,131 +13,11 @@
     "publicRepos": 75,
     "releasedApps": 39,
     "latestBinaryAssets": 69,
-    "totalDownloads": 426,
+    "totalDownloads": 431,
     "androidApps": 34,
     "windowsApps": 8
   },
   "apps": [
-    {
-      "id": 1490477423,
-      "name": "pc-remote",
-      "fullName": "DALI951/pc-remote",
-      "displayName": "Pc Remote",
-      "description": "Control your PC from your phone: touchpad, media keys, keyboard. Android app + Windows exe + web UI.",
-      "rawDescription": "Control your PC from your phone: touchpad, media keys, keyboard. Android app + Windows exe + web UI.",
-      "isPrivate": false,
-      "isArchived": false,
-      "language": "Kotlin",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "htmlUrl": "https://github.com/DALI951/pc-remote",
-      "homepage": "",
-      "hasPages": false,
-      "pushedAt": "2026-12-09T21:45:15Z",
-      "updatedAt": "2026-12-09T21:35:56Z",
-      "createdAt": "2026-12-09T21:35:41Z",
-      "category": "Music & Media",
-      "accent": "#fb7185",
-      "featured": false,
-      "priority": 0,
-      "platforms": [
-        "android",
-        "windows"
-      ],
-      "totalDownloads": 3,
-      "hasRelease": true,
-      "latestRelease": {
-        "id": 475860305,
-        "tagName": "v1.0.0",
-        "name": "PC Remote v1.0.0",
-        "body": "First release.\n\n## What's included\n- **PCRemote-windows.exe** - run on your PC (Windows). Shows IP + PIN, serves the control page.\n- **PCRemote-android.apk** - install on your phone.\n\n## How to use\n1. Run PCRemote.exe on the PC.\n2. Install the APK on the phone.\n3. Same Wi-Fi. Enter the PC IP + PIN shown on the PC, tap Connect.\n4. Control mouse, media (play/pause/next/prev/volume), and keyboard.\n\nBrowser option: open http://<PC-IP>:8765 on your phone.",
-        "prerelease": false,
-        "publishedAt": "2026-12-09T21:41:19Z",
-        "htmlUrl": "https://github.com/DALI951/pc-remote/releases/tag/v1.0.0",
-        "assets": [
-          {
-            "id": 857377314,
-            "name": "PCRemote.apk",
-            "size": 6914777,
-            "downloadCount": 1,
-            "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/pc-remote/releases/download/v1.0.0/PCRemote.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/pc-remote/releases/assets/857377314",
-            "platform": "android",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 857377317,
-            "name": "PCRemote.exe",
-            "size": 42196204,
-            "downloadCount": 1,
-            "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/DALI951/pc-remote/releases/download/v1.0.0/PCRemote.exe",
-            "apiUrl": "https://api.github.com/repos/DALI951/pc-remote/releases/assets/857377317",
-            "platform": "windows",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 857385759,
-            "name": "SHA256SUMS.txt",
-            "size": 174,
-            "downloadCount": 1,
-            "contentType": "text/plain; charset=utf-8",
-            "downloadUrl": "https://github.com/DALI951/pc-remote/releases/download/v1.0.0/SHA256SUMS.txt",
-            "apiUrl": "https://api.github.com/repos/DALI951/pc-remote/releases/assets/857385759",
-            "platform": "other",
-            "isPrimaryCandidate": true
-          }
-        ]
-      },
-      "releases": [
-        {
-          "id": 475860305,
-          "tagName": "v1.0.0",
-          "name": "PC Remote v1.0.0",
-          "body": "First release.\n\n## What's included\n- **PCRemote-windows.exe** - run on your PC (Windows). Shows IP + PIN, serves the control page.\n- **PCRemote-android.apk** - install on your phone.\n\n## How to use\n1. Run PCRemote.exe on the PC.\n2. Install the APK on the phone.\n3. Same Wi-Fi. Enter the PC IP + PIN shown on the PC, tap Connect.\n4. Control mouse, media (play/pause/next/prev/volume), and keyboard.\n\nBrowser option: open http://<PC-IP>:8765 on your phone.",
-          "prerelease": false,
-          "publishedAt": "2026-12-09T21:41:19Z",
-          "htmlUrl": "https://github.com/DALI951/pc-remote/releases/tag/v1.0.0",
-          "assets": [
-            {
-              "id": 857377314,
-              "name": "PCRemote.apk",
-              "size": 6914777,
-              "downloadCount": 1,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/pc-remote/releases/download/v1.0.0/PCRemote.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/pc-remote/releases/assets/857377314",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 857377317,
-              "name": "PCRemote.exe",
-              "size": 42196204,
-              "downloadCount": 1,
-              "contentType": "application/octet-stream",
-              "downloadUrl": "https://github.com/DALI951/pc-remote/releases/download/v1.0.0/PCRemote.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/pc-remote/releases/assets/857377317",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 857385759,
-              "name": "SHA256SUMS.txt",
-              "size": 174,
-              "downloadCount": 1,
-              "contentType": "text/plain; charset=utf-8",
-              "downloadUrl": "https://github.com/DALI951/pc-remote/releases/download/v1.0.0/SHA256SUMS.txt",
-              "apiUrl": "https://api.github.com/repos/DALI951/pc-remote/releases/assets/857385759",
-              "platform": "other",
-              "isPrimaryCandidate": true
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": 1485963336,
       "name": "lyricstage",
@@ -154,7 +34,7 @@
       "htmlUrl": "https://github.com/DALI951/lyricstage",
       "homepage": "",
       "hasPages": false,
-      "pushedAt": "2026-12-08T11:36:07Z",
+      "pushedAt": "2026-12-10T22:08:11Z",
       "updatedAt": "2026-12-06T16:15:20Z",
       "createdAt": "2026-12-06T16:15:09Z",
       "category": "Music & Media",
@@ -166,86 +46,240 @@
         "extension",
         "windows"
       ],
-      "totalDownloads": 44,
+      "totalDownloads": 45,
       "hasRelease": true,
       "latestRelease": {
-        "id": 473636338,
-        "tagName": "v2.4.2",
-        "name": "LyricStage v2.4.2 — Karaoke Studio, Extension & Android APK",
-        "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.4.1...v2.4.2",
+        "id": 477395395,
+        "tagName": "v2.4.5",
+        "name": "LyricStage v2.4.5 — Karaoke Studio, Extension & Android APK",
+        "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.4.4...v2.4.5",
         "prerelease": false,
-        "publishedAt": "2026-12-08T11:30:57Z",
-        "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.4.2",
+        "publishedAt": "2026-12-10T22:14:25Z",
+        "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.4.5",
         "assets": [
           {
-            "id": 850156832,
-            "name": "lyricstage-android-v2.4.2.apk",
-            "size": 66508010,
+            "id": 862572155,
+            "name": "lyricstage-android-v2.4.5.apk",
+            "size": 66721118,
             "downloadCount": 1,
             "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.2/lyricstage-android-v2.4.2.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850156832",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.5/lyricstage-android-v2.4.5.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/862572155",
             "platform": "android",
             "isPrimaryCandidate": true
           },
           {
-            "id": 850156830,
+            "id": 862572161,
             "name": "lyricstage-android.apk",
-            "size": 66508010,
-            "downloadCount": 3,
+            "size": 66721118,
+            "downloadCount": 1,
             "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.2/lyricstage-android.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850156830",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.5/lyricstage-android.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/862572161",
             "platform": "android",
             "isPrimaryCandidate": true
           },
           {
-            "id": 850156824,
+            "id": 862572150,
             "name": "lyricstage-extension.zip",
             "size": 25606,
             "downloadCount": 1,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.2/lyricstage-extension.zip",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850156824",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.5/lyricstage-extension.zip",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/862572150",
             "platform": "extension",
             "isPrimaryCandidate": true
           },
           {
-            "id": 850156835,
-            "name": "LyricStage-Portable-2.4.2.exe",
-            "size": 132462680,
-            "downloadCount": 1,
-            "contentType": "application/x-msdos-program",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.2/LyricStage-Portable-2.4.2.exe",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850156835",
-            "platform": "windows",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 850156831,
-            "name": "LyricStage-Setup-2.4.2.exe",
-            "size": 144699514,
+            "id": 862572152,
+            "name": "LyricStage-Portable-2.4.5.exe",
+            "size": 132460129,
             "downloadCount": 2,
             "contentType": "application/x-msdos-program",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.2/LyricStage-Setup-2.4.2.exe",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850156831",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.5/LyricStage-Portable-2.4.5.exe",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/862572152",
             "platform": "windows",
             "isPrimaryCandidate": true
           },
           {
-            "id": 850156827,
+            "id": 862572156,
+            "name": "LyricStage-Setup-2.4.5.exe",
+            "size": 144699412,
+            "downloadCount": 1,
+            "contentType": "application/x-msdos-program",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.5/LyricStage-Setup-2.4.5.exe",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/862572156",
+            "platform": "windows",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 862572148,
             "name": "SHA256SUMS.txt",
             "size": 465,
-            "downloadCount": 3,
+            "downloadCount": 2,
             "contentType": "text/plain",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.2/SHA256SUMS.txt",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/850156827",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.5/SHA256SUMS.txt",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/862572148",
             "platform": "other",
             "isPrimaryCandidate": true
           }
         ]
       },
       "releases": [
+        {
+          "id": 477395395,
+          "tagName": "v2.4.5",
+          "name": "LyricStage v2.4.5 — Karaoke Studio, Extension & Android APK",
+          "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.4.4...v2.4.5",
+          "prerelease": false,
+          "publishedAt": "2026-12-10T22:14:25Z",
+          "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.4.5",
+          "assets": [
+            {
+              "id": 862572155,
+              "name": "lyricstage-android-v2.4.5.apk",
+              "size": 66721118,
+              "downloadCount": 1,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.5/lyricstage-android-v2.4.5.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/862572155",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 862572161,
+              "name": "lyricstage-android.apk",
+              "size": 66721118,
+              "downloadCount": 1,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.5/lyricstage-android.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/862572161",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 862572150,
+              "name": "lyricstage-extension.zip",
+              "size": 25606,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.5/lyricstage-extension.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/862572150",
+              "platform": "extension",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 862572152,
+              "name": "LyricStage-Portable-2.4.5.exe",
+              "size": 132460129,
+              "downloadCount": 2,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.5/LyricStage-Portable-2.4.5.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/862572152",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 862572156,
+              "name": "LyricStage-Setup-2.4.5.exe",
+              "size": 144699412,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.5/LyricStage-Setup-2.4.5.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/862572156",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 862572148,
+              "name": "SHA256SUMS.txt",
+              "size": 465,
+              "downloadCount": 2,
+              "contentType": "text/plain",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.5/SHA256SUMS.txt",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/862572148",
+              "platform": "other",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 477380893,
+          "tagName": "v2.4.4",
+          "name": "LyricStage v2.4.4 — Karaoke Studio, Extension & Android APK",
+          "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.4.2...v2.4.4",
+          "prerelease": false,
+          "publishedAt": "2026-12-10T21:59:47Z",
+          "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.4.4",
+          "assets": [
+            {
+              "id": 862517328,
+              "name": "lyricstage-android-v2.4.4.apk",
+              "size": 66704618,
+              "downloadCount": 0,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.4/lyricstage-android-v2.4.4.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/862517328",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 862517327,
+              "name": "lyricstage-android.apk",
+              "size": 66704618,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.4/lyricstage-android.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/862517327",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 862517331,
+              "name": "lyricstage-extension.zip",
+              "size": 25606,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.4/lyricstage-extension.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/862517331",
+              "platform": "extension",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 862517326,
+              "name": "LyricStage-Portable-2.4.4.exe",
+              "size": 132458787,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.4/LyricStage-Portable-2.4.4.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/862517326",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 862517332,
+              "name": "LyricStage-Setup-2.4.4.exe",
+              "size": 144699455,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.4/LyricStage-Setup-2.4.4.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/862517332",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 862517329,
+              "name": "SHA256SUMS.txt",
+              "size": 465,
+              "downloadCount": 2,
+              "contentType": "text/plain",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.4.4/SHA256SUMS.txt",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/862517329",
+              "platform": "other",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
         {
           "id": 473636338,
           "tagName": "v2.4.2",
@@ -476,156 +510,122 @@
               "isPrimaryCandidate": true
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": 1490477423,
+      "name": "pc-remote",
+      "fullName": "DALI951/pc-remote",
+      "displayName": "Pc Remote",
+      "description": "Control your PC from your phone: touchpad, media keys, keyboard. Android app + Windows exe + web UI.",
+      "rawDescription": "Control your PC from your phone: touchpad, media keys, keyboard. Android app + Windows exe + web UI.",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/pc-remote",
+      "homepage": "",
+      "hasPages": false,
+      "pushedAt": "2026-12-09T21:45:15Z",
+      "updatedAt": "2026-12-09T21:35:56Z",
+      "createdAt": "2026-12-09T21:35:41Z",
+      "category": "Music & Media",
+      "accent": "#fb7185",
+      "featured": false,
+      "priority": 0,
+      "platforms": [
+        "android",
+        "windows"
+      ],
+      "totalDownloads": 3,
+      "hasRelease": true,
+      "latestRelease": {
+        "id": 475860305,
+        "tagName": "v1.0.0",
+        "name": "PC Remote v1.0.0",
+        "body": "First release.\n\n## What's included\n- **PCRemote-windows.exe** - run on your PC (Windows). Shows IP + PIN, serves the control page.\n- **PCRemote-android.apk** - install on your phone.\n\n## How to use\n1. Run PCRemote.exe on the PC.\n2. Install the APK on the phone.\n3. Same Wi-Fi. Enter the PC IP + PIN shown on the PC, tap Connect.\n4. Control mouse, media (play/pause/next/prev/volume), and keyboard.\n\nBrowser option: open http://<PC-IP>:8765 on your phone.",
+        "prerelease": false,
+        "publishedAt": "2026-12-09T21:41:19Z",
+        "htmlUrl": "https://github.com/DALI951/pc-remote/releases/tag/v1.0.0",
+        "assets": [
+          {
+            "id": 857377314,
+            "name": "PCRemote.apk",
+            "size": 6914777,
+            "downloadCount": 1,
+            "contentType": "application/vnd.android.package-archive",
+            "downloadUrl": "https://github.com/DALI951/pc-remote/releases/download/v1.0.0/PCRemote.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/pc-remote/releases/assets/857377314",
+            "platform": "android",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 857377317,
+            "name": "PCRemote.exe",
+            "size": 42196204,
+            "downloadCount": 1,
+            "contentType": "application/octet-stream",
+            "downloadUrl": "https://github.com/DALI951/pc-remote/releases/download/v1.0.0/PCRemote.exe",
+            "apiUrl": "https://api.github.com/repos/DALI951/pc-remote/releases/assets/857377317",
+            "platform": "windows",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 857385759,
+            "name": "SHA256SUMS.txt",
+            "size": 174,
+            "downloadCount": 1,
+            "contentType": "text/plain; charset=utf-8",
+            "downloadUrl": "https://github.com/DALI951/pc-remote/releases/download/v1.0.0/SHA256SUMS.txt",
+            "apiUrl": "https://api.github.com/repos/DALI951/pc-remote/releases/assets/857385759",
+            "platform": "other",
+            "isPrimaryCandidate": true
+          }
+        ]
+      },
+      "releases": [
         {
-          "id": 472258263,
-          "tagName": "v2.3.0",
-          "name": "LyricStage v2.3.0 — Karaoke Studio, Extension & Android APK",
-          "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.2.0...v2.3.0",
+          "id": 475860305,
+          "tagName": "v1.0.0",
+          "name": "PC Remote v1.0.0",
+          "body": "First release.\n\n## What's included\n- **PCRemote-windows.exe** - run on your PC (Windows). Shows IP + PIN, serves the control page.\n- **PCRemote-android.apk** - install on your phone.\n\n## How to use\n1. Run PCRemote.exe on the PC.\n2. Install the APK on the phone.\n3. Same Wi-Fi. Enter the PC IP + PIN shown on the PC, tap Connect.\n4. Control mouse, media (play/pause/next/prev/volume), and keyboard.\n\nBrowser option: open http://<PC-IP>:8765 on your phone.",
           "prerelease": false,
-          "publishedAt": "2026-12-07T12:21:58Z",
-          "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.3.0",
+          "publishedAt": "2026-12-09T21:41:19Z",
+          "htmlUrl": "https://github.com/DALI951/pc-remote/releases/tag/v1.0.0",
           "assets": [
             {
-              "id": 845438410,
-              "name": "lyricstage-android-v2.3.0.apk",
-              "size": 66508010,
+              "id": 857377314,
+              "name": "PCRemote.apk",
+              "size": 6914777,
               "downloadCount": 1,
               "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.3.0/lyricstage-android-v2.3.0.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/845438410",
+              "downloadUrl": "https://github.com/DALI951/pc-remote/releases/download/v1.0.0/PCRemote.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/pc-remote/releases/assets/857377314",
               "platform": "android",
               "isPrimaryCandidate": true
             },
             {
-              "id": 845438408,
-              "name": "lyricstage-android.apk",
-              "size": 66508010,
-              "downloadCount": 2,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.3.0/lyricstage-android.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/845438408",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 845438411,
-              "name": "lyricstage-extension.zip",
-              "size": 25601,
+              "id": 857377317,
+              "name": "PCRemote.exe",
+              "size": 42196204,
               "downloadCount": 1,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.3.0/lyricstage-extension.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/845438411",
-              "platform": "extension",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 845438407,
-              "name": "lyricstage-windows-portable.zip",
-              "size": 1306914,
-              "downloadCount": 0,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.3.0/lyricstage-windows-portable.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/845438407",
+              "contentType": "application/octet-stream",
+              "downloadUrl": "https://github.com/DALI951/pc-remote/releases/download/v1.0.0/PCRemote.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/pc-remote/releases/assets/857377317",
               "platform": "windows",
               "isPrimaryCandidate": true
             },
             {
-              "id": 845438406,
-              "name": "lyricstage-windows-v2.3.0.zip",
-              "size": 1306914,
-              "downloadCount": 1,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.3.0/lyricstage-windows-v2.3.0.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/845438406",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 845438409,
+              "id": 857385759,
               "name": "SHA256SUMS.txt",
-              "size": 470,
+              "size": 174,
               "downloadCount": 1,
-              "contentType": "text/plain",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.3.0/SHA256SUMS.txt",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/845438409",
-              "platform": "other",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 471548665,
-          "tagName": "v2.2.0",
-          "name": "LyricStage v2.2.0 — Karaoke Studio, Extension & Android APK",
-          "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.1.0...v2.2.0",
-          "prerelease": false,
-          "publishedAt": "2026-12-06T21:22:19Z",
-          "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.2.0",
-          "assets": [
-            {
-              "id": 842611787,
-              "name": "lyricstage-android-v2.2.0.apk",
-              "size": 66129890,
-              "downloadCount": 4,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.2.0/lyricstage-android-v2.2.0.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/842611787",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 842611786,
-              "name": "lyricstage-android.apk",
-              "size": 66129890,
-              "downloadCount": 1,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.2.0/lyricstage-android.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/842611786",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 842611794,
-              "name": "lyricstage-extension.zip",
-              "size": 25601,
-              "downloadCount": 1,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.2.0/lyricstage-extension.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/842611794",
-              "platform": "extension",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 842611792,
-              "name": "lyricstage-windows-portable.zip",
-              "size": 1265096,
-              "downloadCount": 0,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.2.0/lyricstage-windows-portable.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/842611792",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 842611788,
-              "name": "lyricstage-windows-v2.2.0.zip",
-              "size": 1265096,
-              "downloadCount": 1,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.2.0/lyricstage-windows-v2.2.0.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/842611788",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 842611785,
-              "name": "SHA256SUMS.txt",
-              "size": 470,
-              "downloadCount": 1,
-              "contentType": "text/plain",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.2.0/SHA256SUMS.txt",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/842611785",
+              "contentType": "text/plain; charset=utf-8",
+              "downloadUrl": "https://github.com/DALI951/pc-remote/releases/download/v1.0.0/SHA256SUMS.txt",
+              "apiUrl": "https://api.github.com/repos/DALI951/pc-remote/releases/assets/857385759",
               "platform": "other",
               "isPrimaryCandidate": true
             }
@@ -757,7 +757,7 @@
         "ios",
         "android"
       ],
-      "totalDownloads": 47,
+      "totalDownloads": 49,
       "hasRelease": true,
       "latestRelease": {
         "id": 471380360,
@@ -783,7 +783,7 @@
             "id": 841834954,
             "name": "PinPulse-v5.0.apk",
             "size": 16366099,
-            "downloadCount": 12,
+            "downloadCount": 14,
             "contentType": "application/vnd.android.package-archive",
             "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v5.0/PinPulse-v5.0.apk",
             "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/841834954",
@@ -817,7 +817,7 @@
               "id": 841834954,
               "name": "PinPulse-v5.0.apk",
               "size": 16366099,
-              "downloadCount": 12,
+              "downloadCount": 14,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v5.0/PinPulse-v5.0.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/841834954",
@@ -1206,7 +1206,7 @@
       "htmlUrl": "https://github.com/DALI951/dalihub",
       "homepage": "https://dali951.github.io/dalihub/",
       "hasPages": true,
-      "pushedAt": "2026-12-09T19:33:16Z",
+      "pushedAt": "2026-12-10T11:50:06Z",
       "updatedAt": "2026-12-06T16:14:38Z",
       "createdAt": "2026-12-06T16:14:27Z",
       "category": "Utilities",
@@ -1609,7 +1609,7 @@
       "platforms": [
         "android"
       ],
-      "totalDownloads": 8,
+      "totalDownloads": 9,
       "hasRelease": true,
       "latestRelease": {
         "id": 471088282,
@@ -1624,7 +1624,7 @@
             "id": 840458113,
             "name": "futureself-open.apk",
             "size": 56205583,
-            "downloadCount": 6,
+            "downloadCount": 7,
             "contentType": "application/vnd.android.package-archive",
             "downloadUrl": "https://github.com/DALI951/futureself-open/releases/download/v1.0.1/futureself-open.apk",
             "apiUrl": "https://api.github.com/repos/DALI951/futureself-open/releases/assets/840458113",
@@ -1647,7 +1647,7 @@
               "id": 840458113,
               "name": "futureself-open.apk",
               "size": 56205583,
-              "downloadCount": 6,
+              "downloadCount": 7,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/futureself-open/releases/download/v1.0.1/futureself-open.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/futureself-open/releases/assets/840458113",
@@ -1967,7 +1967,7 @@
         "android",
         "windows"
       ],
-      "totalDownloads": 61,
+      "totalDownloads": 62,
       "hasRelease": true,
       "latestRelease": {
         "id": 470284311,
@@ -2015,7 +2015,7 @@
             "id": 836515573,
             "name": "version.json",
             "size": 1552,
-            "downloadCount": 11,
+            "downloadCount": 12,
             "contentType": "application/json",
             "downloadUrl": "https://github.com/DALI951/aoe3-assistant/releases/download/v2.1.1/version.json",
             "apiUrl": "https://api.github.com/repos/DALI951/aoe3-assistant/releases/assets/836515573",
@@ -2071,7 +2071,7 @@
               "id": 836515573,
               "name": "version.json",
               "size": 1552,
-              "downloadCount": 11,
+              "downloadCount": 12,
               "contentType": "application/json",
               "downloadUrl": "https://github.com/DALI951/aoe3-assistant/releases/download/v2.1.1/version.json",
               "apiUrl": "https://api.github.com/repos/DALI951/aoe3-assistant/releases/assets/836515573",
