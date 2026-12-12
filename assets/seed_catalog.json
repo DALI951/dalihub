@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T22:34:37.423Z",
+  "generatedAt": "2026-12-12T12:43:55.105Z",
   "owner": {
     "login": "DALI951",
     "name": "Mohamed Ali Othman",
@@ -13,7 +13,7 @@
     "publicRepos": 75,
     "releasedApps": 39,
     "latestBinaryAssets": 70,
-    "totalDownloads": 439,
+    "totalDownloads": 441,
     "androidApps": 34,
     "windowsApps": 8
   },
@@ -1228,7 +1228,7 @@
       "htmlUrl": "https://github.com/DALI951/dalihub",
       "homepage": "https://dali951.github.io/dalihub/",
       "hasPages": true,
-      "pushedAt": "2026-12-11T04:55:46Z",
+      "pushedAt": "2026-12-11T22:34:38Z",
       "updatedAt": "2026-12-06T16:14:38Z",
       "createdAt": "2026-12-06T16:14:27Z",
       "category": "Utilities",
@@ -1239,7 +1239,7 @@
         "android",
         "windows"
       ],
-      "totalDownloads": 5,
+      "totalDownloads": 6,
       "hasRelease": true,
       "latestRelease": {
         "id": 471343926,
@@ -1254,7 +1254,7 @@
             "id": 841667618,
             "name": "dalihub-android.apk",
             "size": 58741447,
-            "downloadCount": 1,
+            "downloadCount": 2,
             "contentType": "application/vnd.android.package-archive",
             "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-android.apk",
             "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667618",
@@ -1321,7 +1321,7 @@
               "id": 841667618,
               "name": "dalihub-android.apk",
               "size": 58741447,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-android.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667618",
@@ -1989,7 +1989,7 @@
         "android",
         "windows"
       ],
-      "totalDownloads": 63,
+      "totalDownloads": 64,
       "hasRelease": true,
       "latestRelease": {
         "id": 470284311,
@@ -2037,7 +2037,7 @@
             "id": 836515573,
             "name": "version.json",
             "size": 1552,
-            "downloadCount": 13,
+            "downloadCount": 14,
             "contentType": "application/json",
             "downloadUrl": "https://github.com/DALI951/aoe3-assistant/releases/download/v2.1.1/version.json",
             "apiUrl": "https://api.github.com/repos/DALI951/aoe3-assistant/releases/assets/836515573",
@@ -2093,7 +2093,7 @@
               "id": 836515573,
               "name": "version.json",
               "size": 1552,
-              "downloadCount": 13,
+              "downloadCount": 14,
               "contentType": "application/json",
               "downloadUrl": "https://github.com/DALI951/aoe3-assistant/releases/download/v2.1.1/version.json",
               "apiUrl": "https://api.github.com/repos/DALI951/aoe3-assistant/releases/assets/836515573",
