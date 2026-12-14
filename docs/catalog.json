@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T02:47:35.243Z",
+  "generatedAt": "2026-12-14T23:43:39.293Z",
   "owner": {
     "login": "DALI951",
     "name": "Mohamed Ali Othman",
@@ -13,278 +13,169 @@
     "publicRepos": 77,
     "releasedApps": 41,
     "latestBinaryAssets": 83,
-    "totalDownloads": 474,
+    "totalDownloads": 488,
     "androidApps": 35,
     "windowsApps": 10
   },
   "apps": [
     {
-      "id": 1495451992,
-      "name": "witanime-queue",
-      "fullName": "DALI951/witanime-queue",
-      "displayName": "Witanime Queue",
-      "description": "Batch downloader for Witanime/Blkom: MV3 scraper extension + Electron sequential queue app (IDM/aria2c/native), one file at a time",
-      "rawDescription": "Batch downloader for Witanime/Blkom: MV3 scraper extension + Electron sequential queue app (IDM/aria2c/native), one file at a time",
-      "isPrivate": false,
-      "isArchived": false,
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "htmlUrl": "https://github.com/DALI951/witanime-queue",
-      "homepage": "",
-      "hasPages": false,
-      "pushedAt": "2026-12-13T20:18:25Z",
-      "updatedAt": "2026-12-13T20:10:47Z",
-      "createdAt": "2026-12-13T20:10:25Z",
-      "category": "Music & Media",
-      "accent": "#fb7185",
-      "featured": false,
-      "priority": 0,
-      "platforms": [
-        "extension",
-        "windows"
-      ],
-      "totalDownloads": 6,
-      "hasRelease": true,
-      "latestRelease": {
-        "id": 480772011,
-        "tagName": "v1.0.0",
-        "name": "v1.0.0",
-        "body": "**Full Changelog**: https://github.com/DALI951/witanime-queue/commits/v1.0.0",
-        "prerelease": false,
-        "publishedAt": "2026-12-13T20:17:48Z",
-        "htmlUrl": "https://github.com/DALI951/witanime-queue/releases/tag/v1.0.0",
-        "assets": [
-          {
-            "id": 876233654,
-            "name": "SHA256SUMS.txt",
-            "size": 362,
-            "downloadCount": 1,
-            "contentType": "text/plain",
-            "downloadUrl": "https://github.com/DALI951/witanime-queue/releases/download/v1.0.0/SHA256SUMS.txt",
-            "apiUrl": "https://api.github.com/repos/DALI951/witanime-queue/releases/assets/876233654",
-            "platform": "other",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 876233653,
-            "name": "WitanimeQueue-Extension-1.0.0.zip",
-            "size": 8625,
-            "downloadCount": 2,
-            "contentType": "application/zip",
-            "downloadUrl": "https://github.com/DALI951/witanime-queue/releases/download/v1.0.0/WitanimeQueue-Extension-1.0.0.zip",
-            "apiUrl": "https://api.github.com/repos/DALI951/witanime-queue/releases/assets/876233653",
-            "platform": "extension",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 876233656,
-            "name": "WitanimeQueue-Portable-1.0.0.exe",
-            "size": 81504854,
-            "downloadCount": 1,
-            "contentType": "application/x-msdos-program",
-            "downloadUrl": "https://github.com/DALI951/witanime-queue/releases/download/v1.0.0/WitanimeQueue-Portable-1.0.0.exe",
-            "apiUrl": "https://api.github.com/repos/DALI951/witanime-queue/releases/assets/876233656",
-            "platform": "windows",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 876233657,
-            "name": "WitanimeQueue-Setup-1.0.0.exe",
-            "size": 81732772,
-            "downloadCount": 2,
-            "contentType": "application/x-msdos-program",
-            "downloadUrl": "https://github.com/DALI951/witanime-queue/releases/download/v1.0.0/WitanimeQueue-Setup-1.0.0.exe",
-            "apiUrl": "https://api.github.com/repos/DALI951/witanime-queue/releases/assets/876233657",
-            "platform": "windows",
-            "isPrimaryCandidate": true
-          }
-        ]
-      },
-      "releases": [
-        {
-          "id": 480772011,
-          "tagName": "v1.0.0",
-          "name": "v1.0.0",
-          "body": "**Full Changelog**: https://github.com/DALI951/witanime-queue/commits/v1.0.0",
-          "prerelease": false,
-          "publishedAt": "2026-12-13T20:17:48Z",
-          "htmlUrl": "https://github.com/DALI951/witanime-queue/releases/tag/v1.0.0",
-          "assets": [
-            {
-              "id": 876233654,
-              "name": "SHA256SUMS.txt",
-              "size": 362,
-              "downloadCount": 1,
-              "contentType": "text/plain",
-              "downloadUrl": "https://github.com/DALI951/witanime-queue/releases/download/v1.0.0/SHA256SUMS.txt",
-              "apiUrl": "https://api.github.com/repos/DALI951/witanime-queue/releases/assets/876233654",
-              "platform": "other",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 876233653,
-              "name": "WitanimeQueue-Extension-1.0.0.zip",
-              "size": 8625,
-              "downloadCount": 2,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/witanime-queue/releases/download/v1.0.0/WitanimeQueue-Extension-1.0.0.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/witanime-queue/releases/assets/876233653",
-              "platform": "extension",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 876233656,
-              "name": "WitanimeQueue-Portable-1.0.0.exe",
-              "size": 81504854,
-              "downloadCount": 1,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/witanime-queue/releases/download/v1.0.0/WitanimeQueue-Portable-1.0.0.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/witanime-queue/releases/assets/876233656",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 876233657,
-              "name": "WitanimeQueue-Setup-1.0.0.exe",
-              "size": 81732772,
-              "downloadCount": 2,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/witanime-queue/releases/download/v1.0.0/WitanimeQueue-Setup-1.0.0.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/witanime-queue/releases/assets/876233657",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1487066573,
-      "name": "chargeflow",
-      "fullName": "DALI951/chargeflow",
-      "displayName": "Chargeflow",
-      "description": "Free, open-source, ad-free Android battery monitor, OLED Always-On Display charging screen, health analyzer, and 13-widget suite.",
-      "rawDescription": "Free, open-source, ad-free Android battery monitor, OLED Always-On Display charging screen, health analyzer, and 13-widget suite.",
+      "id": 1479873646,
+      "name": "daymark",
+      "fullName": "DALI951/daymark",
+      "displayName": "DayMark",
+      "description": "Offline-first native Android habit tracker with Jetpack Compose, Room, biometrics & Glance widgets.",
+      "rawDescription": "DayMark - 100% offline-first native Android Habit Tracker built with Jetpack Compose, Room, Biometrics & Glance Widgets",
       "isPrivate": false,
       "isArchived": false,
       "language": "Kotlin",
       "stars": 0,
       "forks": 0,
       "topics": [],
-      "htmlUrl": "https://github.com/DALI951/chargeflow",
+      "htmlUrl": "https://github.com/DALI951/daymark",
       "homepage": "",
       "hasPages": false,
-      "pushedAt": "2026-12-13T19:46:58Z",
-      "updatedAt": "2026-12-07T13:13:48Z",
-      "createdAt": "2026-12-07T13:13:36Z",
-      "category": "Utilities",
-      "accent": "#f43f5e",
-      "featured": false,
-      "priority": 0,
+      "pushedAt": "2026-12-14T21:00:16Z",
+      "updatedAt": "2026-12-01T21:03:45Z",
+      "createdAt": "2026-12-01T20:57:16Z",
+      "category": "Focus & Habits",
+      "accent": "#34d399",
+      "featured": true,
+      "priority": 86,
       "platforms": [
         "android"
       ],
-      "totalDownloads": 9,
+      "totalDownloads": 13,
       "hasRelease": true,
       "latestRelease": {
-        "id": 480753233,
-        "tagName": "v1.0.1",
-        "name": "ChargeFlow v1.0.1",
-        "body": "**Full Changelog**: https://github.com/DALI951/chargeflow/compare/v1.0.0...v1.0.1",
+        "id": 482296569,
+        "tagName": "v1.1.1",
+        "name": "DayMark v1.1.1",
+        "body": "## New Features\n- Rebuilt notifications with exact AlarmManager scheduling (with boot, update, and timezone recovery) and automatic Android 13-16 notification permission requests so reminders fire reliably even in Doze mode\n- Added Smart Escalating Reminders: get reminded -60m, -45m, -30m, -15m, and -5m before your set time, right on time, and every 15 minutes after until you check off the habit\n- Added one-tap \"Mark Done\" and \"Snooze 30m\" action buttons directly inside notifications — checking off a habit immediately dismisses the alert and stops remaining nudges for the day\n- Upgraded notification channel to high-priority heads-up banners with sound, vibration, and a sharp status-bar checkmark icon\n- Added exact minute Time Picker, Notification Health checks (Permission, Exact Alarms, Background Battery), and an instant \"Send Test Notification\" button in General Settings and Add Habit\n",
         "prerelease": false,
-        "publishedAt": "2026-12-13T19:52:31Z",
-        "htmlUrl": "https://github.com/DALI951/chargeflow/releases/tag/v1.0.1",
+        "publishedAt": "2026-12-14T21:05:24Z",
+        "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.1.1",
         "assets": [
           {
-            "id": 876142462,
-            "name": "ChargeFlow-v1.0.1.apk",
-            "size": 2600531,
+            "id": 881741833,
+            "name": "DayMark-v1.1.1.apk",
+            "size": 14709581,
             "downloadCount": 2,
             "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.1/ChargeFlow-v1.0.1.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/876142462",
+            "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.1.1/DayMark-v1.1.1.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/881741833",
             "platform": "android",
             "isPrimaryCandidate": true
-          },
-          {
-            "id": 876142454,
-            "name": "ChargeFlow-v1.0.1.apk.sha256",
-            "size": 88,
-            "downloadCount": 2,
-            "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.1/ChargeFlow-v1.0.1.apk.sha256",
-            "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/876142454",
-            "platform": "other",
-            "isPrimaryCandidate": false
           }
         ]
       },
       "releases": [
         {
-          "id": 480753233,
-          "tagName": "v1.0.1",
-          "name": "ChargeFlow v1.0.1",
-          "body": "**Full Changelog**: https://github.com/DALI951/chargeflow/compare/v1.0.0...v1.0.1",
+          "id": 482296569,
+          "tagName": "v1.1.1",
+          "name": "DayMark v1.1.1",
+          "body": "## New Features\n- Rebuilt notifications with exact AlarmManager scheduling (with boot, update, and timezone recovery) and automatic Android 13-16 notification permission requests so reminders fire reliably even in Doze mode\n- Added Smart Escalating Reminders: get reminded -60m, -45m, -30m, -15m, and -5m before your set time, right on time, and every 15 minutes after until you check off the habit\n- Added one-tap \"Mark Done\" and \"Snooze 30m\" action buttons directly inside notifications — checking off a habit immediately dismisses the alert and stops remaining nudges for the day\n- Upgraded notification channel to high-priority heads-up banners with sound, vibration, and a sharp status-bar checkmark icon\n- Added exact minute Time Picker, Notification Health checks (Permission, Exact Alarms, Background Battery), and an instant \"Send Test Notification\" button in General Settings and Add Habit\n",
           "prerelease": false,
-          "publishedAt": "2026-12-13T19:52:31Z",
-          "htmlUrl": "https://github.com/DALI951/chargeflow/releases/tag/v1.0.1",
+          "publishedAt": "2026-12-14T21:05:24Z",
+          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.1.1",
           "assets": [
             {
-              "id": 876142462,
-              "name": "ChargeFlow-v1.0.1.apk",
-              "size": 2600531,
+              "id": 881741833,
+              "name": "DayMark-v1.1.1.apk",
+              "size": 14709581,
               "downloadCount": 2,
               "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.1/ChargeFlow-v1.0.1.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/876142462",
+              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.1.1/DayMark-v1.1.1.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/881741833",
               "platform": "android",
               "isPrimaryCandidate": true
-            },
-            {
-              "id": 876142454,
-              "name": "ChargeFlow-v1.0.1.apk.sha256",
-              "size": 88,
-              "downloadCount": 2,
-              "contentType": "application/octet-stream",
-              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.1/ChargeFlow-v1.0.1.apk.sha256",
-              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/876142454",
-              "platform": "other",
-              "isPrimaryCandidate": false
             }
           ]
         },
         {
-          "id": 472320398,
-          "tagName": "v1.0.0",
-          "name": "ChargeFlow v1.0.0",
-          "body": "## ChargeFlow v1.0.0\n\nFirst public open-source release — **100% free, ad-free, and unlocked**.\n\n### Highlights\n- **Live Battery Telemetry (`Details`)**: Radial gauge, real-time Voltage, Current (OEM µA/mA & polarity normalized), Wattage, Temperature with sparklines, interactive full-screen live metric graphs, battery life estimator, Battery Care guide, and device profile.\n- **Coulomb-Counted Battery Health**: Tracks capacity degradation from real charging sessions (`+15%` min) with an API 35-safe 4-tier design capacity resolver and manual override.\n- **Unlocked Charging Analytics**: Full **Charging Power by Level** (AC / Wireless / USB 0–100% Avg & Peak W bars) and interactive scrubbable **Charging Profile** (charging speed & temperature curve).\n- **OLED Always-On Display (`Design` & AOD)**: **12 Clock styles** (bundled offline OFL fonts + custom LED dot-matrix), **34 animated Speedometer styles**, **11 Battery Details layouts**, **10 Color swatches** (including dynamic gradient) + brightness slider, live **Media Player Controls**, **AOD Notification Icons**, tap-and-hold **Torch & Camera**, burn-in shift, power-saving/dim/hide timers, quiet schedule, double-tap exit, and responsive two-column **landscape charging stand mode**.\n- **13 Home Screen Widgets**: Battery Quick (2×1), Battery Stats (2×2), Battery Full (4×2), 5 single-stat widgets (2×1), and 5 live history / dual-axis graph widgets (4×2 & 4×3) with one-tap pinning.\n- **History & Usage**: Weekly/monthly charge cycle summaries, interactive 7D/1M bar charts, proportional session range bars, CSV export, and midnight-clamped 7-day screen time & app drain breakdown.\n- **Smart Alerts, Localization & In-App Updates**: Charge limit, low battery, and high-temperature alerts (custom system alarm tone, 30s safety cap), dual-cell series battery mode, dark/light/system theme, 6 languages (`en`, `ar`, `fr`, `es`, `de`, `tr`), and built-in GitHub Releases self-updater with SHA-256 verification.\n\n### Verification\n- **Signing certificate SHA-256:** `d12b622f1908d315dd14800300cb608d20563847d2ce717ce8e7d74064330b2b`\n- **APK SHA-256:** included in `ChargeFlow-v1.0.0.apk.sha256` (all future releases are signed with the same persistent key for seamless in-place updates).",
+          "id": 480509181,
+          "tagName": "v1.1.0",
+          "name": "DayMark v1.1.0",
+          "body": "## New Features\n- Fixed weekly, monthly, and flexible-period habits so they only appear on their scheduled days across Home, progress rings, and the Today widget (with an optional All tab to browse resting habits)\n- Added full-screen AMOLED Focus Timer (Countdown & Stopwatch) with breathing glow, duration presets, screen-awake lock, and automatic session logging\n- Added Streak Freeze shields (earn +1 every 7 check-ins) to protect streaks and Habit Score on sick or rest days\n- Upgraded Habit Score with Smart Insights: Perfect Day counter, 7-Day Momentum delta, Weekly Rhythm breakdown, and automatic Habit Power Pair correlation discovery\n- Added Live Clean-Time Counter and Relapse Reflection logger for Quit Habits\n- Added Full 365-Day Year-in-Pixels heatmap in Habit Analytics, opt-in Habit Templates library, Routine time-of-day filters, Atomic Habits Cue triggers, long-press Quick Action sheet, haptic feedback, and evening Streak Saver alerts\n",
           "prerelease": false,
-          "publishedAt": "2026-12-07T13:13:58Z",
-          "htmlUrl": "https://github.com/DALI951/chargeflow/releases/tag/v1.0.0",
+          "publishedAt": "2026-12-13T14:46:14Z",
+          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.1.0",
           "assets": [
             {
-              "id": 845645748,
-              "name": "ChargeFlow-v1.0.0.apk",
-              "size": 2600531,
-              "downloadCount": 3,
+              "id": 875012366,
+              "name": "DayMark-v1.1.0.apk",
+              "size": 14641061,
+              "downloadCount": 5,
               "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.0/ChargeFlow-v1.0.0.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/845645748",
+              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.1.0/DayMark-v1.1.0.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/875012366",
               "platform": "android",
               "isPrimaryCandidate": true
-            },
+            }
+          ]
+        },
+        {
+          "id": 465553063,
+          "tagName": "v1.0.3",
+          "name": "DayMark v1.0.3",
+          "body": "## New Features\n- 1:1 visual redesign of Home across Grid View (23x7 heatmap + scrollable circular progress day ribbon), List View (pinned Habits matrix with scrollable day columns), and Agenda View (compact single-row cards)\n- Added Filter (All / Due) and Habit Score screen with 3-segment Overall Score speedometer gauge and per-habit mini gauges\n- Rebuilt Habit Detail with collapsible tinted hero header, per-habit vertical timeline, Achievements sheet (9 streak badges), interactive Monthly Calendar sheet, and full unlocked per-habit Analytics (6 KPI tiles, Score trend chart, Completion chart)\n- Added sleek Count check-in bottom sheet and full-screen habit-tinted Note editor\n- Upgraded Add Habit with inline 2-row 74-color picker and full-height searchable categorized Icon Picker\n- Disabled Android Auto-Backup so fresh installs always start 100% clean with zero predefined data\n",
+          "prerelease": false,
+          "publishedAt": "2026-12-01T22:40:55Z",
+          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.0.3",
+          "assets": [
             {
-              "id": 845645750,
-              "name": "ChargeFlow-v1.0.0.apk.sha256",
-              "size": 88,
+              "id": 819559325,
+              "name": "DayMark-v1.0.3.apk",
+              "size": 14524251,
               "downloadCount": 2,
-              "contentType": "application/octet-stream",
-              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.0/ChargeFlow-v1.0.0.apk.sha256",
-              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/845645750",
-              "platform": "other",
-              "isPrimaryCandidate": false
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.0.3/DayMark-v1.0.3.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/819559325",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 465509570,
+          "tagName": "v1.0.2",
+          "name": "DayMark v1.0.2",
+          "body": "## New Features\n- Exact visual match to reference screens with pure AMOLED black borderless cards, custom switches, Timeline medal/flame/flag milestones, and custom bottom nav icons\n- Added interactive 7-day top calendar strip with per-day circular progress rings and Daily Progress bar on Home\n- Removed predefined starter data so fresh installs start completely clean\n- Added native `.isar` backup import (supports importing `.isar` and `.json` backups) plus reliable Share & Save export for JSON, CSV, and PDF\n- Improved in-app auto-updater with full redirect handling, APK integrity validation, live download progress, and automatic check on every app open\n- Added quick Count stepper dialog for count-based habits\n",
+          "prerelease": false,
+          "publishedAt": "2026-12-01T22:08:18Z",
+          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.0.2",
+          "assets": [
+            {
+              "id": 819446095,
+              "name": "DayMark-v1.0.2.apk",
+              "size": 14472738,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.0.2/DayMark-v1.0.2.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/819446095",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 465465600,
+          "tagName": "v1.0.1",
+          "name": "DayMark v1.0.1",
+          "body": "**Full Changelog**: https://github.com/DALI951/daymark/compare/v1.0.0...v1.0.1",
+          "prerelease": false,
+          "publishedAt": "2026-12-01T21:35:18Z",
+          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.0.1",
+          "assets": [
+            {
+              "id": 819332919,
+              "name": "DayMark-v1.0.1.apk",
+              "size": 14445333,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.0.1/DayMark-v1.0.1.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/819332919",
+              "platform": "android",
+              "isPrimaryCandidate": true
             }
           ]
         }
@@ -299,15 +190,15 @@
       "rawDescription": "Mood-adaptive BYOK karaoke & lyric studio for Suno AI, YouTube & local audio — vocal remover, 5-band EQ, phonetic sing-along, HD lyric posters & AI insights.",
       "isPrivate": false,
       "isArchived": false,
-      "language": "JavaScript",
+      "language": "HTML",
       "stars": 0,
       "forks": 0,
       "topics": [],
       "htmlUrl": "https://github.com/DALI951/lyricstage",
       "homepage": "",
       "hasPages": false,
-      "pushedAt": "2026-12-13T19:04:49Z",
-      "updatedAt": "2026-12-06T16:15:20Z",
+      "pushedAt": "2026-12-14T17:33:11Z",
+      "updatedAt": "2026-12-14T13:02:25Z",
       "createdAt": "2026-12-06T16:15:09Z",
       "category": "Music & Media",
       "accent": "#ff7ac6",
@@ -318,108 +209,306 @@
         "extension",
         "windows"
       ],
-      "totalDownloads": 56,
+      "totalDownloads": 53,
       "hasRelease": true,
       "latestRelease": {
-        "id": 480738008,
-        "tagName": "v2.6.3",
-        "name": "LyricStage v2.6.3 — Karaoke Studio, Extension & Android APK",
-        "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.6.2...v2.6.3",
+        "id": 482048770,
+        "tagName": "v2.6.5",
+        "name": "LyricStage v2.6.5 — Karaoke Studio, Extension & Android APK",
+        "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.6.4...v2.6.5",
         "prerelease": false,
-        "publishedAt": "2026-12-13T19:32:01Z",
-        "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.6.3",
+        "publishedAt": "2026-12-14T17:41:21Z",
+        "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.6.5",
         "assets": [
           {
-            "id": 876067866,
-            "name": "lyricstage-android-v2.6.3.apk",
-            "size": 94597927,
-            "downloadCount": 1,
+            "id": 880916079,
+            "name": "lyricstage-android-v2.6.5.apk",
+            "size": 94603923,
+            "downloadCount": 0,
             "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.3/lyricstage-android-v2.6.3.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/876067866",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/lyricstage-android-v2.6.5.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916079",
             "platform": "android",
             "isPrimaryCandidate": true
           },
           {
-            "id": 876067871,
+            "id": 880916078,
             "name": "lyricstage-android.apk",
-            "size": 94597927,
+            "size": 94603923,
             "downloadCount": 2,
             "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.3/lyricstage-android.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/876067871",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/lyricstage-android.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916078",
             "platform": "android",
             "isPrimaryCandidate": true
           },
           {
-            "id": 876067867,
+            "id": 880916080,
             "name": "lyricstage-extension.crx",
             "size": 27219,
             "downloadCount": 1,
             "contentType": "application/x-chrome-extension",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.3/lyricstage-extension.crx",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/876067867",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/lyricstage-extension.crx",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916080",
             "platform": "extension",
             "isPrimaryCandidate": true
           },
           {
-            "id": 876067869,
+            "id": 880916073,
             "name": "lyricstage-extension.zip",
             "size": 26803,
             "downloadCount": 1,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.3/lyricstage-extension.zip",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/876067869",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/lyricstage-extension.zip",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916073",
             "platform": "extension",
             "isPrimaryCandidate": true
           },
           {
-            "id": 876067868,
-            "name": "LyricStage-Portable-2.6.3.exe",
-            "size": 132573328,
+            "id": 880916083,
+            "name": "LyricStage-Portable-2.6.5.exe",
+            "size": 132572021,
             "downloadCount": 1,
             "contentType": "application/x-msdos-program",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.3/LyricStage-Portable-2.6.3.exe",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/876067868",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/LyricStage-Portable-2.6.5.exe",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916083",
             "platform": "windows",
             "isPrimaryCandidate": true
           },
           {
-            "id": 876067873,
-            "name": "LyricStage-Setup-2.6.3.exe",
-            "size": 144819073,
-            "downloadCount": 6,
+            "id": 880916081,
+            "name": "LyricStage-Setup-2.6.5.exe",
+            "size": 144819008,
+            "downloadCount": 2,
             "contentType": "application/x-msdos-program",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.3/LyricStage-Setup-2.6.3.exe",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/876067873",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/LyricStage-Setup-2.6.5.exe",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916081",
             "platform": "windows",
             "isPrimaryCandidate": true
           },
           {
-            "id": 876067865,
+            "id": 880916075,
             "name": "lyricstage-windows-portable.zip",
-            "size": 479623,
+            "size": 479620,
             "downloadCount": 1,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.3/lyricstage-windows-portable.zip",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/876067865",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/lyricstage-windows-portable.zip",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916075",
             "platform": "windows",
             "isPrimaryCandidate": true
           },
           {
-            "id": 876067870,
+            "id": 880916074,
             "name": "SHA256SUMS.txt",
             "size": 654,
-            "downloadCount": 3,
+            "downloadCount": 2,
             "contentType": "text/plain",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.3/SHA256SUMS.txt",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/876067870",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/SHA256SUMS.txt",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916074",
             "platform": "other",
             "isPrimaryCandidate": true
           }
         ]
       },
       "releases": [
+        {
+          "id": 482048770,
+          "tagName": "v2.6.5",
+          "name": "LyricStage v2.6.5 — Karaoke Studio, Extension & Android APK",
+          "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.6.4...v2.6.5",
+          "prerelease": false,
+          "publishedAt": "2026-12-14T17:41:21Z",
+          "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.6.5",
+          "assets": [
+            {
+              "id": 880916079,
+              "name": "lyricstage-android-v2.6.5.apk",
+              "size": 94603923,
+              "downloadCount": 0,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/lyricstage-android-v2.6.5.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916079",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880916078,
+              "name": "lyricstage-android.apk",
+              "size": 94603923,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/lyricstage-android.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916078",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880916080,
+              "name": "lyricstage-extension.crx",
+              "size": 27219,
+              "downloadCount": 1,
+              "contentType": "application/x-chrome-extension",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/lyricstage-extension.crx",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916080",
+              "platform": "extension",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880916073,
+              "name": "lyricstage-extension.zip",
+              "size": 26803,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/lyricstage-extension.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916073",
+              "platform": "extension",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880916083,
+              "name": "LyricStage-Portable-2.6.5.exe",
+              "size": 132572021,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/LyricStage-Portable-2.6.5.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916083",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880916081,
+              "name": "LyricStage-Setup-2.6.5.exe",
+              "size": 144819008,
+              "downloadCount": 2,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/LyricStage-Setup-2.6.5.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916081",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880916075,
+              "name": "lyricstage-windows-portable.zip",
+              "size": 479620,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/lyricstage-windows-portable.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916075",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880916074,
+              "name": "SHA256SUMS.txt",
+              "size": 654,
+              "downloadCount": 2,
+              "contentType": "text/plain",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/SHA256SUMS.txt",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916074",
+              "platform": "other",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 482017214,
+          "tagName": "v2.6.4",
+          "name": "LyricStage v2.6.4 — Karaoke Studio, Extension & Android APK",
+          "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.6.3...v2.6.4",
+          "prerelease": false,
+          "publishedAt": "2026-12-14T17:17:32Z",
+          "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.6.4",
+          "assets": [
+            {
+              "id": 880814632,
+              "name": "lyricstage-android-v2.6.4.apk",
+              "size": 94603983,
+              "downloadCount": 1,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.4/lyricstage-android-v2.6.4.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880814632",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880814633,
+              "name": "lyricstage-android.apk",
+              "size": 94603983,
+              "downloadCount": 1,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.4/lyricstage-android.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880814633",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880814627,
+              "name": "lyricstage-extension.crx",
+              "size": 27219,
+              "downloadCount": 1,
+              "contentType": "application/x-chrome-extension",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.4/lyricstage-extension.crx",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880814627",
+              "platform": "extension",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880814636,
+              "name": "lyricstage-extension.zip",
+              "size": 26803,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.4/lyricstage-extension.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880814636",
+              "platform": "extension",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880814626,
+              "name": "LyricStage-Portable-2.6.4.exe",
+              "size": 132570385,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.4/LyricStage-Portable-2.6.4.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880814626",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880814630,
+              "name": "LyricStage-Setup-2.6.4.exe",
+              "size": 144818942,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.4/LyricStage-Setup-2.6.4.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880814630",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880814629,
+              "name": "lyricstage-windows-portable.zip",
+              "size": 479620,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.4/lyricstage-windows-portable.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880814629",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880814635,
+              "name": "SHA256SUMS.txt",
+              "size": 654,
+              "downloadCount": 2,
+              "contentType": "text/plain",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.4/SHA256SUMS.txt",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880814635",
+              "platform": "other",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
         {
           "id": 480738008,
           "tagName": "v2.6.3",
@@ -716,201 +805,546 @@
               "isPrimaryCandidate": true
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": 1487066573,
+      "name": "chargeflow",
+      "fullName": "DALI951/chargeflow",
+      "displayName": "Chargeflow",
+      "description": "Free, open-source, ad-free Android battery monitor, OLED Always-On Display charging screen, health analyzer, and 13-widget suite.",
+      "rawDescription": "Free, open-source, ad-free Android battery monitor, OLED Always-On Display charging screen, health analyzer, and 13-widget suite.",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/chargeflow",
+      "homepage": "",
+      "hasPages": false,
+      "pushedAt": "2026-12-14T12:23:20Z",
+      "updatedAt": "2026-12-07T13:13:48Z",
+      "createdAt": "2026-12-07T13:13:36Z",
+      "category": "Utilities",
+      "accent": "#f43f5e",
+      "featured": false,
+      "priority": 0,
+      "platforms": [
+        "android"
+      ],
+      "totalDownloads": 13,
+      "hasRelease": true,
+      "latestRelease": {
+        "id": 481605509,
+        "tagName": "v1.0.2",
+        "name": "ChargeFlow v1.0.2",
+        "body": "**Full Changelog**: https://github.com/DALI951/chargeflow/compare/v1.0.1...v1.0.2",
+        "prerelease": false,
+        "publishedAt": "2026-12-14T12:26:12Z",
+        "htmlUrl": "https://github.com/DALI951/chargeflow/releases/tag/v1.0.2",
+        "assets": [
+          {
+            "id": 879565289,
+            "name": "ChargeFlow-v1.0.2.apk",
+            "size": 2600535,
+            "downloadCount": 2,
+            "contentType": "application/vnd.android.package-archive",
+            "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.2/ChargeFlow-v1.0.2.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/879565289",
+            "platform": "android",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 879565300,
+            "name": "ChargeFlow-v1.0.2.apk.sha256",
+            "size": 88,
+            "downloadCount": 2,
+            "contentType": "application/octet-stream",
+            "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.2/ChargeFlow-v1.0.2.apk.sha256",
+            "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/879565300",
+            "platform": "other",
+            "isPrimaryCandidate": false
+          }
+        ]
+      },
+      "releases": [
         {
-          "id": 480513674,
-          "tagName": "v2.6.0",
-          "name": "LyricStage v2.6.0 — Karaoke Studio, Extension & Android APK",
-          "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.5.1...v2.6.0",
+          "id": 481605509,
+          "tagName": "v1.0.2",
+          "name": "ChargeFlow v1.0.2",
+          "body": "**Full Changelog**: https://github.com/DALI951/chargeflow/compare/v1.0.1...v1.0.2",
           "prerelease": false,
-          "publishedAt": "2026-12-13T14:51:58Z",
-          "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.6.0",
+          "publishedAt": "2026-12-14T12:26:12Z",
+          "htmlUrl": "https://github.com/DALI951/chargeflow/releases/tag/v1.0.2",
           "assets": [
             {
-              "id": 875032737,
-              "name": "lyricstage-android-v2.6.0.apk",
-              "size": 94549895,
-              "downloadCount": 0,
+              "id": 879565289,
+              "name": "ChargeFlow-v1.0.2.apk",
+              "size": 2600535,
+              "downloadCount": 2,
               "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.0/lyricstage-android-v2.6.0.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/875032737",
+              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.2/ChargeFlow-v1.0.2.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/879565289",
               "platform": "android",
               "isPrimaryCandidate": true
             },
             {
-              "id": 875032734,
-              "name": "lyricstage-android.apk",
-              "size": 94549895,
+              "id": 879565300,
+              "name": "ChargeFlow-v1.0.2.apk.sha256",
+              "size": 88,
               "downloadCount": 2,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.0/lyricstage-android.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/875032734",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 875032738,
-              "name": "lyricstage-extension.crx",
-              "size": 27239,
-              "downloadCount": 1,
-              "contentType": "application/x-chrome-extension",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.0/lyricstage-extension.crx",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/875032738",
-              "platform": "extension",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 875032745,
-              "name": "lyricstage-extension.zip",
-              "size": 26818,
-              "downloadCount": 1,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.0/lyricstage-extension.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/875032745",
-              "platform": "extension",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 875032743,
-              "name": "LyricStage-Portable-2.6.0.exe",
-              "size": 132570290,
-              "downloadCount": 1,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.0/LyricStage-Portable-2.6.0.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/875032743",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 875032740,
-              "name": "LyricStage-Setup-2.6.0.exe",
-              "size": 144806336,
-              "downloadCount": 2,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.0/LyricStage-Setup-2.6.0.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/875032740",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 875032732,
-              "name": "lyricstage-windows-portable.zip",
-              "size": 459973,
-              "downloadCount": 1,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.0/lyricstage-windows-portable.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/875032732",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 875032735,
-              "name": "SHA256SUMS.txt",
-              "size": 654,
-              "downloadCount": 3,
-              "contentType": "text/plain",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.0/SHA256SUMS.txt",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/875032735",
+              "contentType": "application/octet-stream",
+              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.2/ChargeFlow-v1.0.2.apk.sha256",
+              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/879565300",
               "platform": "other",
+              "isPrimaryCandidate": false
+            }
+          ]
+        },
+        {
+          "id": 480753233,
+          "tagName": "v1.0.1",
+          "name": "ChargeFlow v1.0.1",
+          "body": "**Full Changelog**: https://github.com/DALI951/chargeflow/compare/v1.0.0...v1.0.1",
+          "prerelease": false,
+          "publishedAt": "2026-12-13T19:52:31Z",
+          "htmlUrl": "https://github.com/DALI951/chargeflow/releases/tag/v1.0.1",
+          "assets": [
+            {
+              "id": 876142462,
+              "name": "ChargeFlow-v1.0.1.apk",
+              "size": 2600531,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.1/ChargeFlow-v1.0.1.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/876142462",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 876142454,
+              "name": "ChargeFlow-v1.0.1.apk.sha256",
+              "size": 88,
+              "downloadCount": 2,
+              "contentType": "application/octet-stream",
+              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.1/ChargeFlow-v1.0.1.apk.sha256",
+              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/876142454",
+              "platform": "other",
+              "isPrimaryCandidate": false
+            }
+          ]
+        },
+        {
+          "id": 472320398,
+          "tagName": "v1.0.0",
+          "name": "ChargeFlow v1.0.0",
+          "body": "## ChargeFlow v1.0.0\n\nFirst public open-source release — **100% free, ad-free, and unlocked**.\n\n### Highlights\n- **Live Battery Telemetry (`Details`)**: Radial gauge, real-time Voltage, Current (OEM µA/mA & polarity normalized), Wattage, Temperature with sparklines, interactive full-screen live metric graphs, battery life estimator, Battery Care guide, and device profile.\n- **Coulomb-Counted Battery Health**: Tracks capacity degradation from real charging sessions (`+15%` min) with an API 35-safe 4-tier design capacity resolver and manual override.\n- **Unlocked Charging Analytics**: Full **Charging Power by Level** (AC / Wireless / USB 0–100% Avg & Peak W bars) and interactive scrubbable **Charging Profile** (charging speed & temperature curve).\n- **OLED Always-On Display (`Design` & AOD)**: **12 Clock styles** (bundled offline OFL fonts + custom LED dot-matrix), **34 animated Speedometer styles**, **11 Battery Details layouts**, **10 Color swatches** (including dynamic gradient) + brightness slider, live **Media Player Controls**, **AOD Notification Icons**, tap-and-hold **Torch & Camera**, burn-in shift, power-saving/dim/hide timers, quiet schedule, double-tap exit, and responsive two-column **landscape charging stand mode**.\n- **13 Home Screen Widgets**: Battery Quick (2×1), Battery Stats (2×2), Battery Full (4×2), 5 single-stat widgets (2×1), and 5 live history / dual-axis graph widgets (4×2 & 4×3) with one-tap pinning.\n- **History & Usage**: Weekly/monthly charge cycle summaries, interactive 7D/1M bar charts, proportional session range bars, CSV export, and midnight-clamped 7-day screen time & app drain breakdown.\n- **Smart Alerts, Localization & In-App Updates**: Charge limit, low battery, and high-temperature alerts (custom system alarm tone, 30s safety cap), dual-cell series battery mode, dark/light/system theme, 6 languages (`en`, `ar`, `fr`, `es`, `de`, `tr`), and built-in GitHub Releases self-updater with SHA-256 verification.\n\n### Verification\n- **Signing certificate SHA-256:** `d12b622f1908d315dd14800300cb608d20563847d2ce717ce8e7d74064330b2b`\n- **APK SHA-256:** included in `ChargeFlow-v1.0.0.apk.sha256` (all future releases are signed with the same persistent key for seamless in-place updates).",
+          "prerelease": false,
+          "publishedAt": "2026-12-07T13:13:58Z",
+          "htmlUrl": "https://github.com/DALI951/chargeflow/releases/tag/v1.0.0",
+          "assets": [
+            {
+              "id": 845645748,
+              "name": "ChargeFlow-v1.0.0.apk",
+              "size": 2600531,
+              "downloadCount": 3,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.0/ChargeFlow-v1.0.0.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/845645748",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 845645750,
+              "name": "ChargeFlow-v1.0.0.apk.sha256",
+              "size": 88,
+              "downloadCount": 2,
+              "contentType": "application/octet-stream",
+              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.0/ChargeFlow-v1.0.0.apk.sha256",
+              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/845645750",
+              "platform": "other",
+              "isPrimaryCandidate": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1393258458,
+      "name": "calisthenics_app",
+      "fullName": "DALI951/calisthenics_app",
+      "displayName": "Calisthenics",
+      "description": "Bodyweight skill progressions, rep logging, and structured strength workouts.",
+      "rawDescription": "",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "Dart",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/calisthenics_app",
+      "homepage": "",
+      "hasPages": false,
+      "pushedAt": "2026-12-14T12:09:33Z",
+      "updatedAt": "2026-09-29T20:01:36Z",
+      "createdAt": "2026-09-28T16:28:43Z",
+      "category": "Focus & Habits",
+      "accent": "#4ade80",
+      "featured": false,
+      "priority": 64,
+      "platforms": [
+        "android"
+      ],
+      "totalDownloads": 6,
+      "hasRelease": true,
+      "latestRelease": {
+        "id": 481584605,
+        "tagName": "v0.1.20+1",
+        "name": "Calisthenics v0.1.20+1",
+        "body": "Auto-built by GitHub Actions on every push. Sign in with email or Google; the workout program and 27-exercise library are inside.\n\n**Full Changelog**: https://github.com/DALI951/calisthenics_app/compare/v0.1.19+1...v0.1.20+1",
+        "prerelease": false,
+        "publishedAt": "2026-12-14T12:09:31Z",
+        "htmlUrl": "https://github.com/DALI951/calisthenics_app/releases/tag/v0.1.20%2B1",
+        "assets": [
+          {
+            "id": 879499451,
+            "name": "calisthenics_app-v0.1.20+1.apk",
+            "size": 62192659,
+            "downloadCount": 1,
+            "contentType": "application/vnd.android.package-archive",
+            "downloadUrl": "https://github.com/DALI951/calisthenics_app/releases/download/v0.1.20%2B1/calisthenics_app-v0.1.20%2B1.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/calisthenics_app/releases/assets/879499451",
+            "platform": "android",
+            "isPrimaryCandidate": true
+          }
+        ]
+      },
+      "releases": [
+        {
+          "id": 481584605,
+          "tagName": "v0.1.20+1",
+          "name": "Calisthenics v0.1.20+1",
+          "body": "Auto-built by GitHub Actions on every push. Sign in with email or Google; the workout program and 27-exercise library are inside.\n\n**Full Changelog**: https://github.com/DALI951/calisthenics_app/compare/v0.1.19+1...v0.1.20+1",
+          "prerelease": false,
+          "publishedAt": "2026-12-14T12:09:31Z",
+          "htmlUrl": "https://github.com/DALI951/calisthenics_app/releases/tag/v0.1.20%2B1",
+          "assets": [
+            {
+              "id": 879499451,
+              "name": "calisthenics_app-v0.1.20+1.apk",
+              "size": 62192659,
+              "downloadCount": 1,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/calisthenics_app/releases/download/v0.1.20%2B1/calisthenics_app-v0.1.20%2B1.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/calisthenics_app/releases/assets/879499451",
+              "platform": "android",
               "isPrimaryCandidate": true
             }
           ]
         },
         {
-          "id": 480316129,
-          "tagName": "v2.5.1",
-          "name": "LyricStage v2.5.1 — Karaoke Studio, Extension & Android APK",
-          "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.4.7...v2.5.1",
+          "id": 399478986,
+          "tagName": "v0.1.19+1",
+          "name": "Calisthenics v0.1.19+1",
+          "body": "Auto-built by GitHub Actions on every push. Sign in with email or Google; the workout program and 27-exercise library are inside.\n\n**Full Changelog**: https://github.com/DALI951/calisthenics_app/compare/v0.1.18+1...v0.1.19+1",
           "prerelease": false,
-          "publishedAt": "2026-12-13T10:53:28Z",
-          "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.5.1",
+          "publishedAt": "2026-09-29T19:53:31Z",
+          "htmlUrl": "https://github.com/DALI951/calisthenics_app/releases/tag/v0.1.19%2B1",
           "assets": [
             {
-              "id": 874209698,
-              "name": "lyricstage-android-v2.5.1.apk",
-              "size": 94475407,
-              "downloadCount": 0,
+              "id": 599079823,
+              "name": "calisthenics_app-v0.1.19+1.apk",
+              "size": 62192659,
+              "downloadCount": 1,
               "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.5.1/lyricstage-android-v2.5.1.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/874209698",
+              "downloadUrl": "https://github.com/DALI951/calisthenics_app/releases/download/v0.1.19%2B1/calisthenics_app-v0.1.19%2B1.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/calisthenics_app/releases/assets/599079823",
               "platform": "android",
               "isPrimaryCandidate": true
-            },
+            }
+          ]
+        },
+        {
+          "id": 399451317,
+          "tagName": "v0.1.18+1",
+          "name": "Calisthenics v0.1.18+1",
+          "body": "Auto-built by GitHub Actions on every push. Sign in with email or Google; the workout program and 27-exercise library are inside.\n\n**Full Changelog**: https://github.com/DALI951/calisthenics_app/compare/v0.1.17+1...v0.1.18+1",
+          "prerelease": false,
+          "publishedAt": "2026-09-29T19:16:32Z",
+          "htmlUrl": "https://github.com/DALI951/calisthenics_app/releases/tag/v0.1.18%2B1",
+          "assets": [
             {
-              "id": 874209693,
-              "name": "lyricstage-android.apk",
-              "size": 94475407,
-              "downloadCount": 2,
+              "id": 599010004,
+              "name": "calisthenics_app-v0.1.18+1.apk",
+              "size": 62159715,
+              "downloadCount": 1,
               "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.5.1/lyricstage-android.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/874209693",
+              "downloadUrl": "https://github.com/DALI951/calisthenics_app/releases/download/v0.1.18%2B1/calisthenics_app-v0.1.18%2B1.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/calisthenics_app/releases/assets/599010004",
               "platform": "android",
               "isPrimaryCandidate": true
-            },
+            }
+          ]
+        },
+        {
+          "id": 399422316,
+          "tagName": "v0.1.17+1",
+          "name": "Calisthenics v0.1.17+1",
+          "body": "Auto-built by GitHub Actions on every push. Sign in with email or Google; the workout program and 27-exercise library are inside.\n\n**Full Changelog**: https://github.com/DALI951/calisthenics_app/compare/v0.1.16+1...v0.1.17+1",
+          "prerelease": false,
+          "publishedAt": "2026-09-29T18:36:01Z",
+          "htmlUrl": "https://github.com/DALI951/calisthenics_app/releases/tag/v0.1.17%2B1",
+          "assets": [
             {
-              "id": 874209692,
-              "name": "lyricstage-extension.crx",
-              "size": 26173,
-              "downloadCount": 1,
-              "contentType": "application/x-chrome-extension",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.5.1/lyricstage-extension.crx",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/874209692",
-              "platform": "extension",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 874209697,
-              "name": "lyricstage-extension.zip",
-              "size": 25753,
-              "downloadCount": 1,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.5.1/lyricstage-extension.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/874209697",
-              "platform": "extension",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 874209695,
-              "name": "LyricStage-Portable-2.5.1.exe",
-              "size": 132542274,
-              "downloadCount": 1,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.5.1/LyricStage-Portable-2.5.1.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/874209695",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 874209708,
-              "name": "LyricStage-Setup-2.5.1.exe",
-              "size": 144791965,
+              "id": 598926893,
+              "name": "calisthenics_app-v0.1.17+1.apk",
+              "size": 62061411,
               "downloadCount": 2,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.5.1/LyricStage-Setup-2.5.1.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/874209708",
-              "platform": "windows",
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/calisthenics_app/releases/download/v0.1.17%2B1/calisthenics_app-v0.1.17%2B1.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/calisthenics_app/releases/assets/598926893",
+              "platform": "android",
               "isPrimaryCandidate": true
-            },
+            }
+          ]
+        },
+        {
+          "id": 399401160,
+          "tagName": "v0.1.16+1",
+          "name": "Calisthenics v0.1.16+1",
+          "body": "Auto-built by GitHub Actions on every push. Sign in with email or Google; the workout program and 27-exercise library are inside.\n\n**Full Changelog**: https://github.com/DALI951/calisthenics_app/compare/v0.1.15+1...v0.1.16+1",
+          "prerelease": false,
+          "publishedAt": "2026-09-29T18:05:41Z",
+          "htmlUrl": "https://github.com/DALI951/calisthenics_app/releases/tag/v0.1.16%2B1",
+          "assets": [
             {
-              "id": 874209694,
-              "name": "lyricstage-windows-portable.zip",
-              "size": 441257,
+              "id": 598867196,
+              "name": "calisthenics_app-v0.1.16+1.apk",
+              "size": 62061407,
               "downloadCount": 1,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.5.1/lyricstage-windows-portable.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/874209694",
-              "platform": "windows",
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/calisthenics_app/releases/download/v0.1.16%2B1/calisthenics_app-v0.1.16%2B1.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/calisthenics_app/releases/assets/598867196",
+              "platform": "android",
               "isPrimaryCandidate": true
-            },
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1378384332,
+      "name": "sitehub",
+      "fullName": "DALI951/sitehub",
+      "displayName": "SiteHub",
+      "description": "Auto-detected dashboard of every live deployed web project — PWA & Android APK.",
+      "rawDescription": "SiteHub — every deployed site auto-detected in one place (PWA + Android APK)",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/sitehub",
+      "homepage": "",
+      "hasPages": false,
+      "pushedAt": "2026-12-14T12:02:46Z",
+      "updatedAt": "2026-09-20T13:52:58Z",
+      "createdAt": "2026-09-20T13:48:50Z",
+      "category": "Utilities",
+      "accent": "#f43f5e",
+      "featured": false,
+      "priority": 74,
+      "platforms": [
+        "android"
+      ],
+      "totalDownloads": 2,
+      "hasRelease": true,
+      "latestRelease": {
+        "id": 481578560,
+        "tagName": "v1.0.0",
+        "name": "SiteHub v1.0.0",
+        "body": "Auto-built by GitHub Actions. Install the APK and every deployed site is one tap away — new deployments get detected automatically.\n\n**Full Changelog**: https://github.com/DALI951/sitehub/commits/v1.0.0",
+        "prerelease": false,
+        "publishedAt": "2026-12-14T12:04:20Z",
+        "htmlUrl": "https://github.com/DALI951/sitehub/releases/tag/v1.0.0",
+        "assets": [
+          {
+            "id": 879478476,
+            "name": "sitehub-v1.0.0.apk",
+            "size": 4073349,
+            "downloadCount": 2,
+            "contentType": "application/vnd.android.package-archive",
+            "downloadUrl": "https://github.com/DALI951/sitehub/releases/download/v1.0.0/sitehub-v1.0.0.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/sitehub/releases/assets/879478476",
+            "platform": "android",
+            "isPrimaryCandidate": true
+          }
+        ]
+      },
+      "releases": [
+        {
+          "id": 481578560,
+          "tagName": "v1.0.0",
+          "name": "SiteHub v1.0.0",
+          "body": "Auto-built by GitHub Actions. Install the APK and every deployed site is one tap away — new deployments get detected automatically.\n\n**Full Changelog**: https://github.com/DALI951/sitehub/commits/v1.0.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-14T12:04:20Z",
+          "htmlUrl": "https://github.com/DALI951/sitehub/releases/tag/v1.0.0",
+          "assets": [
             {
-              "id": 874209699,
+              "id": 879478476,
+              "name": "sitehub-v1.0.0.apk",
+              "size": 4073349,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/sitehub/releases/download/v1.0.0/sitehub-v1.0.0.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/sitehub/releases/assets/879478476",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1495451992,
+      "name": "witanime-queue",
+      "fullName": "DALI951/witanime-queue",
+      "displayName": "Witanime Queue",
+      "description": "Batch downloader for Witanime/Blkom: MV3 scraper extension + Electron sequential queue app (IDM/aria2c/native), one file at a time",
+      "rawDescription": "Batch downloader for Witanime/Blkom: MV3 scraper extension + Electron sequential queue app (IDM/aria2c/native), one file at a time",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/witanime-queue",
+      "homepage": "",
+      "hasPages": false,
+      "pushedAt": "2026-12-13T20:18:25Z",
+      "updatedAt": "2026-12-13T20:10:47Z",
+      "createdAt": "2026-12-13T20:10:25Z",
+      "category": "Music & Media",
+      "accent": "#fb7185",
+      "featured": false,
+      "priority": 0,
+      "platforms": [
+        "extension",
+        "windows"
+      ],
+      "totalDownloads": 6,
+      "hasRelease": true,
+      "latestRelease": {
+        "id": 480772011,
+        "tagName": "v1.0.0",
+        "name": "v1.0.0",
+        "body": "**Full Changelog**: https://github.com/DALI951/witanime-queue/commits/v1.0.0",
+        "prerelease": false,
+        "publishedAt": "2026-12-13T20:17:48Z",
+        "htmlUrl": "https://github.com/DALI951/witanime-queue/releases/tag/v1.0.0",
+        "assets": [
+          {
+            "id": 876233654,
+            "name": "SHA256SUMS.txt",
+            "size": 362,
+            "downloadCount": 1,
+            "contentType": "text/plain",
+            "downloadUrl": "https://github.com/DALI951/witanime-queue/releases/download/v1.0.0/SHA256SUMS.txt",
+            "apiUrl": "https://api.github.com/repos/DALI951/witanime-queue/releases/assets/876233654",
+            "platform": "other",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 876233653,
+            "name": "WitanimeQueue-Extension-1.0.0.zip",
+            "size": 8625,
+            "downloadCount": 2,
+            "contentType": "application/zip",
+            "downloadUrl": "https://github.com/DALI951/witanime-queue/releases/download/v1.0.0/WitanimeQueue-Extension-1.0.0.zip",
+            "apiUrl": "https://api.github.com/repos/DALI951/witanime-queue/releases/assets/876233653",
+            "platform": "extension",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 876233656,
+            "name": "WitanimeQueue-Portable-1.0.0.exe",
+            "size": 81504854,
+            "downloadCount": 1,
+            "contentType": "application/x-msdos-program",
+            "downloadUrl": "https://github.com/DALI951/witanime-queue/releases/download/v1.0.0/WitanimeQueue-Portable-1.0.0.exe",
+            "apiUrl": "https://api.github.com/repos/DALI951/witanime-queue/releases/assets/876233656",
+            "platform": "windows",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 876233657,
+            "name": "WitanimeQueue-Setup-1.0.0.exe",
+            "size": 81732772,
+            "downloadCount": 2,
+            "contentType": "application/x-msdos-program",
+            "downloadUrl": "https://github.com/DALI951/witanime-queue/releases/download/v1.0.0/WitanimeQueue-Setup-1.0.0.exe",
+            "apiUrl": "https://api.github.com/repos/DALI951/witanime-queue/releases/assets/876233657",
+            "platform": "windows",
+            "isPrimaryCandidate": true
+          }
+        ]
+      },
+      "releases": [
+        {
+          "id": 480772011,
+          "tagName": "v1.0.0",
+          "name": "v1.0.0",
+          "body": "**Full Changelog**: https://github.com/DALI951/witanime-queue/commits/v1.0.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-13T20:17:48Z",
+          "htmlUrl": "https://github.com/DALI951/witanime-queue/releases/tag/v1.0.0",
+          "assets": [
+            {
+              "id": 876233654,
               "name": "SHA256SUMS.txt",
-              "size": 654,
-              "downloadCount": 3,
+              "size": 362,
+              "downloadCount": 1,
               "contentType": "text/plain",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.5.1/SHA256SUMS.txt",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/874209699",
+              "downloadUrl": "https://github.com/DALI951/witanime-queue/releases/download/v1.0.0/SHA256SUMS.txt",
+              "apiUrl": "https://api.github.com/repos/DALI951/witanime-queue/releases/assets/876233654",
               "platform": "other",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 876233653,
+              "name": "WitanimeQueue-Extension-1.0.0.zip",
+              "size": 8625,
+              "downloadCount": 2,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/witanime-queue/releases/download/v1.0.0/WitanimeQueue-Extension-1.0.0.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/witanime-queue/releases/assets/876233653",
+              "platform": "extension",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 876233656,
+              "name": "WitanimeQueue-Portable-1.0.0.exe",
+              "size": 81504854,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/witanime-queue/releases/download/v1.0.0/WitanimeQueue-Portable-1.0.0.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/witanime-queue/releases/assets/876233656",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 876233657,
+              "name": "WitanimeQueue-Setup-1.0.0.exe",
+              "size": 81732772,
+              "downloadCount": 2,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/witanime-queue/releases/download/v1.0.0/WitanimeQueue-Setup-1.0.0.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/witanime-queue/releases/assets/876233657",
+              "platform": "windows",
               "isPrimaryCandidate": true
             }
           ]
@@ -1439,169 +1873,6 @@
               "downloadUrl": "https://github.com/DALI951/lyricstageusers/releases/download/v1.1.0/SHA256SUMS.txt",
               "apiUrl": "https://api.github.com/repos/DALI951/lyricstageusers/releases/assets/875035885",
               "platform": "other",
-              "isPrimaryCandidate": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1479873646,
-      "name": "daymark",
-      "fullName": "DALI951/daymark",
-      "displayName": "DayMark",
-      "description": "Offline-first native Android habit tracker with Jetpack Compose, Room, biometrics & Glance widgets.",
-      "rawDescription": "DayMark - 100% offline-first native Android Habit Tracker built with Jetpack Compose, Room, Biometrics & Glance Widgets",
-      "isPrivate": false,
-      "isArchived": false,
-      "language": "Kotlin",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "htmlUrl": "https://github.com/DALI951/daymark",
-      "homepage": "",
-      "hasPages": false,
-      "pushedAt": "2026-12-13T14:42:37Z",
-      "updatedAt": "2026-12-01T21:03:45Z",
-      "createdAt": "2026-12-01T20:57:16Z",
-      "category": "Focus & Habits",
-      "accent": "#34d399",
-      "featured": true,
-      "priority": 86,
-      "platforms": [
-        "android"
-      ],
-      "totalDownloads": 10,
-      "hasRelease": true,
-      "latestRelease": {
-        "id": 480509181,
-        "tagName": "v1.1.0",
-        "name": "DayMark v1.1.0",
-        "body": "## New Features\n- Fixed weekly, monthly, and flexible-period habits so they only appear on their scheduled days across Home, progress rings, and the Today widget (with an optional All tab to browse resting habits)\n- Added full-screen AMOLED Focus Timer (Countdown & Stopwatch) with breathing glow, duration presets, screen-awake lock, and automatic session logging\n- Added Streak Freeze shields (earn +1 every 7 check-ins) to protect streaks and Habit Score on sick or rest days\n- Upgraded Habit Score with Smart Insights: Perfect Day counter, 7-Day Momentum delta, Weekly Rhythm breakdown, and automatic Habit Power Pair correlation discovery\n- Added Live Clean-Time Counter and Relapse Reflection logger for Quit Habits\n- Added Full 365-Day Year-in-Pixels heatmap in Habit Analytics, opt-in Habit Templates library, Routine time-of-day filters, Atomic Habits Cue triggers, long-press Quick Action sheet, haptic feedback, and evening Streak Saver alerts\n",
-        "prerelease": false,
-        "publishedAt": "2026-12-13T14:46:14Z",
-        "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.1.0",
-        "assets": [
-          {
-            "id": 875012366,
-            "name": "DayMark-v1.1.0.apk",
-            "size": 14641061,
-            "downloadCount": 3,
-            "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.1.0/DayMark-v1.1.0.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/875012366",
-            "platform": "android",
-            "isPrimaryCandidate": true
-          }
-        ]
-      },
-      "releases": [
-        {
-          "id": 480509181,
-          "tagName": "v1.1.0",
-          "name": "DayMark v1.1.0",
-          "body": "## New Features\n- Fixed weekly, monthly, and flexible-period habits so they only appear on their scheduled days across Home, progress rings, and the Today widget (with an optional All tab to browse resting habits)\n- Added full-screen AMOLED Focus Timer (Countdown & Stopwatch) with breathing glow, duration presets, screen-awake lock, and automatic session logging\n- Added Streak Freeze shields (earn +1 every 7 check-ins) to protect streaks and Habit Score on sick or rest days\n- Upgraded Habit Score with Smart Insights: Perfect Day counter, 7-Day Momentum delta, Weekly Rhythm breakdown, and automatic Habit Power Pair correlation discovery\n- Added Live Clean-Time Counter and Relapse Reflection logger for Quit Habits\n- Added Full 365-Day Year-in-Pixels heatmap in Habit Analytics, opt-in Habit Templates library, Routine time-of-day filters, Atomic Habits Cue triggers, long-press Quick Action sheet, haptic feedback, and evening Streak Saver alerts\n",
-          "prerelease": false,
-          "publishedAt": "2026-12-13T14:46:14Z",
-          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.1.0",
-          "assets": [
-            {
-              "id": 875012366,
-              "name": "DayMark-v1.1.0.apk",
-              "size": 14641061,
-              "downloadCount": 3,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.1.0/DayMark-v1.1.0.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/875012366",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 465553063,
-          "tagName": "v1.0.3",
-          "name": "DayMark v1.0.3",
-          "body": "## New Features\n- 1:1 visual redesign of Home across Grid View (23x7 heatmap + scrollable circular progress day ribbon), List View (pinned Habits matrix with scrollable day columns), and Agenda View (compact single-row cards)\n- Added Filter (All / Due) and Habit Score screen with 3-segment Overall Score speedometer gauge and per-habit mini gauges\n- Rebuilt Habit Detail with collapsible tinted hero header, per-habit vertical timeline, Achievements sheet (9 streak badges), interactive Monthly Calendar sheet, and full unlocked per-habit Analytics (6 KPI tiles, Score trend chart, Completion chart)\n- Added sleek Count check-in bottom sheet and full-screen habit-tinted Note editor\n- Upgraded Add Habit with inline 2-row 74-color picker and full-height searchable categorized Icon Picker\n- Disabled Android Auto-Backup so fresh installs always start 100% clean with zero predefined data\n",
-          "prerelease": false,
-          "publishedAt": "2026-12-01T22:40:55Z",
-          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.0.3",
-          "assets": [
-            {
-              "id": 819559325,
-              "name": "DayMark-v1.0.3.apk",
-              "size": 14524251,
-              "downloadCount": 2,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.0.3/DayMark-v1.0.3.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/819559325",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 465509570,
-          "tagName": "v1.0.2",
-          "name": "DayMark v1.0.2",
-          "body": "## New Features\n- Exact visual match to reference screens with pure AMOLED black borderless cards, custom switches, Timeline medal/flame/flag milestones, and custom bottom nav icons\n- Added interactive 7-day top calendar strip with per-day circular progress rings and Daily Progress bar on Home\n- Removed predefined starter data so fresh installs start completely clean\n- Added native `.isar` backup import (supports importing `.isar` and `.json` backups) plus reliable Share & Save export for JSON, CSV, and PDF\n- Improved in-app auto-updater with full redirect handling, APK integrity validation, live download progress, and automatic check on every app open\n- Added quick Count stepper dialog for count-based habits\n",
-          "prerelease": false,
-          "publishedAt": "2026-12-01T22:08:18Z",
-          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.0.2",
-          "assets": [
-            {
-              "id": 819446095,
-              "name": "DayMark-v1.0.2.apk",
-              "size": 14472738,
-              "downloadCount": 2,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.0.2/DayMark-v1.0.2.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/819446095",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 465465600,
-          "tagName": "v1.0.1",
-          "name": "DayMark v1.0.1",
-          "body": "**Full Changelog**: https://github.com/DALI951/daymark/compare/v1.0.0...v1.0.1",
-          "prerelease": false,
-          "publishedAt": "2026-12-01T21:35:18Z",
-          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.0.1",
-          "assets": [
-            {
-              "id": 819332919,
-              "name": "DayMark-v1.0.1.apk",
-              "size": 14445333,
-              "downloadCount": 2,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.0.1/DayMark-v1.0.1.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/819332919",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 465437749,
-          "tagName": "v1.0.0",
-          "name": "DayMark v1.0.0",
-          "body": "**Full Changelog**: https://github.com/DALI951/daymark/commits/v1.0.0",
-          "prerelease": false,
-          "publishedAt": "2026-12-01T21:08:39Z",
-          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.0.0",
-          "assets": [
-            {
-              "id": 819240557,
-              "name": "DayMark-v1.0.0.apk",
-              "size": 14424834,
-              "downloadCount": 1,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.0.0/DayMark-v1.0.0.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/819240557",
-              "platform": "android",
               "isPrimaryCandidate": true
             }
           ]
@@ -2204,7 +2475,7 @@
       "htmlUrl": "https://github.com/DALI951/dalihub",
       "homepage": "https://dali951.github.io/dalihub/",
       "hasPages": true,
-      "pushedAt": "2026-12-13T07:09:05Z",
+      "pushedAt": "2026-12-14T02:47:36Z",
       "updatedAt": "2026-12-06T16:14:38Z",
       "createdAt": "2026-12-06T16:14:27Z",
       "category": "Utilities",
@@ -2607,7 +2878,7 @@
       "platforms": [
         "android"
       ],
-      "totalDownloads": 9,
+      "totalDownloads": 10,
       "hasRelease": true,
       "latestRelease": {
         "id": 471088282,
@@ -2622,7 +2893,7 @@
             "id": 840458113,
             "name": "futureself-open.apk",
             "size": 56205583,
-            "downloadCount": 7,
+            "downloadCount": 8,
             "contentType": "application/vnd.android.package-archive",
             "downloadUrl": "https://github.com/DALI951/futureself-open/releases/download/v1.0.1/futureself-open.apk",
             "apiUrl": "https://api.github.com/repos/DALI951/futureself-open/releases/assets/840458113",
@@ -2645,7 +2916,7 @@
               "id": 840458113,
               "name": "futureself-open.apk",
               "size": 56205583,
-              "downloadCount": 7,
+              "downloadCount": 8,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/futureself-open/releases/download/v1.0.1/futureself-open.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/futureself-open/releases/assets/840458113",
@@ -2965,7 +3236,7 @@
         "android",
         "windows"
       ],
-      "totalDownloads": 66,
+      "totalDownloads": 70,
       "hasRelease": true,
       "latestRelease": {
         "id": 470284311,
@@ -3002,7 +3273,7 @@
             "id": 836515577,
             "name": "AoE3AssistantSetup.exe",
             "size": 35100417,
-            "downloadCount": 3,
+            "downloadCount": 4,
             "contentType": "application/octet-stream",
             "downloadUrl": "https://github.com/DALI951/aoe3-assistant/releases/download/v2.1.1/AoE3AssistantSetup.exe",
             "apiUrl": "https://api.github.com/repos/DALI951/aoe3-assistant/releases/assets/836515577",
@@ -3013,7 +3284,7 @@
             "id": 836515573,
             "name": "version.json",
             "size": 1552,
-            "downloadCount": 15,
+            "downloadCount": 18,
             "contentType": "application/json",
             "downloadUrl": "https://github.com/DALI951/aoe3-assistant/releases/download/v2.1.1/version.json",
             "apiUrl": "https://api.github.com/repos/DALI951/aoe3-assistant/releases/assets/836515573",
@@ -3058,7 +3329,7 @@
               "id": 836515577,
               "name": "AoE3AssistantSetup.exe",
               "size": 35100417,
-              "downloadCount": 3,
+              "downloadCount": 4,
               "contentType": "application/octet-stream",
               "downloadUrl": "https://github.com/DALI951/aoe3-assistant/releases/download/v2.1.1/AoE3AssistantSetup.exe",
               "apiUrl": "https://api.github.com/repos/DALI951/aoe3-assistant/releases/assets/836515577",
@@ -3069,7 +3340,7 @@
               "id": 836515573,
               "name": "version.json",
               "size": 1552,
-              "downloadCount": 15,
+              "downloadCount": 18,
               "contentType": "application/json",
               "downloadUrl": "https://github.com/DALI951/aoe3-assistant/releases/download/v2.1.1/version.json",
               "apiUrl": "https://api.github.com/repos/DALI951/aoe3-assistant/releases/assets/836515573",
@@ -3316,7 +3587,7 @@
       "htmlUrl": "https://github.com/DALI951/the-full-project",
       "homepage": "",
       "hasPages": false,
-      "pushedAt": "2026-12-02T21:17:02Z",
+      "pushedAt": "2026-12-14T12:03:05Z",
       "updatedAt": "2026-08-27T14:57:29Z",
       "createdAt": "2026-05-23T16:52:24Z",
       "category": "Gaming & Mods",
@@ -5473,169 +5744,6 @@
       ]
     },
     {
-      "id": 1393258458,
-      "name": "calisthenics_app",
-      "fullName": "DALI951/calisthenics_app",
-      "displayName": "Calisthenics",
-      "description": "Bodyweight skill progressions, rep logging, and structured strength workouts.",
-      "rawDescription": "",
-      "isPrivate": false,
-      "isArchived": false,
-      "language": "Dart",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "htmlUrl": "https://github.com/DALI951/calisthenics_app",
-      "homepage": "",
-      "hasPages": false,
-      "pushedAt": "2026-09-29T20:01:30Z",
-      "updatedAt": "2026-09-29T20:01:36Z",
-      "createdAt": "2026-09-28T16:28:43Z",
-      "category": "Focus & Habits",
-      "accent": "#4ade80",
-      "featured": false,
-      "priority": 64,
-      "platforms": [
-        "android"
-      ],
-      "totalDownloads": 2,
-      "hasRelease": true,
-      "latestRelease": {
-        "id": 399484548,
-        "tagName": "v0.1.20+1",
-        "name": "Calisthenics v0.1.20+1",
-        "body": "Auto-built by GitHub Actions on every push. Sign in with email or Google; the workout program and 27-exercise library are inside.\n\n**Full Changelog**: https://github.com/DALI951/calisthenics_app/compare/v0.1.19+1...v0.1.20+1",
-        "prerelease": false,
-        "publishedAt": "2026-09-29T20:01:28Z",
-        "htmlUrl": "https://github.com/DALI951/calisthenics_app/releases/tag/v0.1.20%2B1",
-        "assets": [
-          {
-            "id": 599096621,
-            "name": "calisthenics_app-v0.1.20+1.apk",
-            "size": 62192659,
-            "downloadCount": 1,
-            "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/calisthenics_app/releases/download/v0.1.20%2B1/calisthenics_app-v0.1.20%2B1.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/calisthenics_app/releases/assets/599096621",
-            "platform": "android",
-            "isPrimaryCandidate": true
-          }
-        ]
-      },
-      "releases": [
-        {
-          "id": 399484548,
-          "tagName": "v0.1.20+1",
-          "name": "Calisthenics v0.1.20+1",
-          "body": "Auto-built by GitHub Actions on every push. Sign in with email or Google; the workout program and 27-exercise library are inside.\n\n**Full Changelog**: https://github.com/DALI951/calisthenics_app/compare/v0.1.19+1...v0.1.20+1",
-          "prerelease": false,
-          "publishedAt": "2026-09-29T20:01:28Z",
-          "htmlUrl": "https://github.com/DALI951/calisthenics_app/releases/tag/v0.1.20%2B1",
-          "assets": [
-            {
-              "id": 599096621,
-              "name": "calisthenics_app-v0.1.20+1.apk",
-              "size": 62192659,
-              "downloadCount": 1,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/calisthenics_app/releases/download/v0.1.20%2B1/calisthenics_app-v0.1.20%2B1.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/calisthenics_app/releases/assets/599096621",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 399478986,
-          "tagName": "v0.1.19+1",
-          "name": "Calisthenics v0.1.19+1",
-          "body": "Auto-built by GitHub Actions on every push. Sign in with email or Google; the workout program and 27-exercise library are inside.\n\n**Full Changelog**: https://github.com/DALI951/calisthenics_app/compare/v0.1.18+1...v0.1.19+1",
-          "prerelease": false,
-          "publishedAt": "2026-09-29T19:53:31Z",
-          "htmlUrl": "https://github.com/DALI951/calisthenics_app/releases/tag/v0.1.19%2B1",
-          "assets": [
-            {
-              "id": 599079823,
-              "name": "calisthenics_app-v0.1.19+1.apk",
-              "size": 62192659,
-              "downloadCount": 0,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/calisthenics_app/releases/download/v0.1.19%2B1/calisthenics_app-v0.1.19%2B1.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/calisthenics_app/releases/assets/599079823",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 399451317,
-          "tagName": "v0.1.18+1",
-          "name": "Calisthenics v0.1.18+1",
-          "body": "Auto-built by GitHub Actions on every push. Sign in with email or Google; the workout program and 27-exercise library are inside.\n\n**Full Changelog**: https://github.com/DALI951/calisthenics_app/compare/v0.1.17+1...v0.1.18+1",
-          "prerelease": false,
-          "publishedAt": "2026-09-29T19:16:32Z",
-          "htmlUrl": "https://github.com/DALI951/calisthenics_app/releases/tag/v0.1.18%2B1",
-          "assets": [
-            {
-              "id": 599010004,
-              "name": "calisthenics_app-v0.1.18+1.apk",
-              "size": 62159715,
-              "downloadCount": 0,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/calisthenics_app/releases/download/v0.1.18%2B1/calisthenics_app-v0.1.18%2B1.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/calisthenics_app/releases/assets/599010004",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 399422316,
-          "tagName": "v0.1.17+1",
-          "name": "Calisthenics v0.1.17+1",
-          "body": "Auto-built by GitHub Actions on every push. Sign in with email or Google; the workout program and 27-exercise library are inside.\n\n**Full Changelog**: https://github.com/DALI951/calisthenics_app/compare/v0.1.16+1...v0.1.17+1",
-          "prerelease": false,
-          "publishedAt": "2026-09-29T18:36:01Z",
-          "htmlUrl": "https://github.com/DALI951/calisthenics_app/releases/tag/v0.1.17%2B1",
-          "assets": [
-            {
-              "id": 598926893,
-              "name": "calisthenics_app-v0.1.17+1.apk",
-              "size": 62061411,
-              "downloadCount": 1,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/calisthenics_app/releases/download/v0.1.17%2B1/calisthenics_app-v0.1.17%2B1.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/calisthenics_app/releases/assets/598926893",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 399401160,
-          "tagName": "v0.1.16+1",
-          "name": "Calisthenics v0.1.16+1",
-          "body": "Auto-built by GitHub Actions on every push. Sign in with email or Google; the workout program and 27-exercise library are inside.\n\n**Full Changelog**: https://github.com/DALI951/calisthenics_app/compare/v0.1.15+1...v0.1.16+1",
-          "prerelease": false,
-          "publishedAt": "2026-09-29T18:05:41Z",
-          "htmlUrl": "https://github.com/DALI951/calisthenics_app/releases/tag/v0.1.16%2B1",
-          "assets": [
-            {
-              "id": 598867196,
-              "name": "calisthenics_app-v0.1.16+1.apk",
-              "size": 62061407,
-              "downloadCount": 0,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/calisthenics_app/releases/download/v0.1.16%2B1/calisthenics_app-v0.1.16%2B1.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/calisthenics_app/releases/assets/598867196",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": 1388308367,
       "name": "remotion-logo",
       "fullName": "DALI951/remotion-logo",
@@ -5757,81 +5865,6 @@
               "downloadUrl": "https://github.com/DALI951/remotion-logo/releases/download/renders-3/OpenCodeIntro.mp4",
               "apiUrl": "https://api.github.com/repos/DALI951/remotion-logo/releases/assets/589529907",
               "platform": "other",
-              "isPrimaryCandidate": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1378384332,
-      "name": "sitehub",
-      "fullName": "DALI951/sitehub",
-      "displayName": "SiteHub",
-      "description": "Auto-detected dashboard of every live deployed web project — PWA & Android APK.",
-      "rawDescription": "SiteHub — every deployed site auto-detected in one place (PWA + Android APK)",
-      "isPrivate": false,
-      "isArchived": false,
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "htmlUrl": "https://github.com/DALI951/sitehub",
-      "homepage": "",
-      "hasPages": false,
-      "pushedAt": "2026-09-20T13:52:55Z",
-      "updatedAt": "2026-09-20T13:52:58Z",
-      "createdAt": "2026-09-20T13:48:50Z",
-      "category": "Utilities",
-      "accent": "#f43f5e",
-      "featured": false,
-      "priority": 74,
-      "platforms": [
-        "android"
-      ],
-      "totalDownloads": 1,
-      "hasRelease": true,
-      "latestRelease": {
-        "id": 392448620,
-        "tagName": "v1.0.0",
-        "name": "SiteHub v1.0.0",
-        "body": "Auto-built by GitHub Actions. Install the APK and every deployed site is one tap away — new deployments get detected automatically.\n\n**Full Changelog**: https://github.com/DALI951/sitehub/commits/v1.0.0",
-        "prerelease": false,
-        "publishedAt": "2026-09-20T13:54:24Z",
-        "htmlUrl": "https://github.com/DALI951/sitehub/releases/tag/v1.0.0",
-        "assets": [
-          {
-            "id": 576902123,
-            "name": "sitehub-v1.0.0.apk",
-            "size": 4073349,
-            "downloadCount": 1,
-            "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/sitehub/releases/download/v1.0.0/sitehub-v1.0.0.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/sitehub/releases/assets/576902123",
-            "platform": "android",
-            "isPrimaryCandidate": true
-          }
-        ]
-      },
-      "releases": [
-        {
-          "id": 392448620,
-          "tagName": "v1.0.0",
-          "name": "SiteHub v1.0.0",
-          "body": "Auto-built by GitHub Actions. Install the APK and every deployed site is one tap away — new deployments get detected automatically.\n\n**Full Changelog**: https://github.com/DALI951/sitehub/commits/v1.0.0",
-          "prerelease": false,
-          "publishedAt": "2026-09-20T13:54:24Z",
-          "htmlUrl": "https://github.com/DALI951/sitehub/releases/tag/v1.0.0",
-          "assets": [
-            {
-              "id": 576902123,
-              "name": "sitehub-v1.0.0.apk",
-              "size": 4073349,
-              "downloadCount": 1,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/sitehub/releases/download/v1.0.0/sitehub-v1.0.0.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/sitehub/releases/assets/576902123",
-              "platform": "android",
               "isPrimaryCandidate": true
             }
           ]
@@ -7309,6 +7342,93 @@
       ]
     },
     {
+      "id": 1389299760,
+      "name": "dalicards",
+      "fullName": "DALI951/dalicards",
+      "displayName": "Dalicards",
+      "description": "Tunisian card games - Chkobba & Rami. Solo vs bot, hotseat, or online with a friend via link. Flutter + pure Dart rules engine.",
+      "rawDescription": "Tunisian card games - Chkobba & Rami. Solo vs bot, hotseat, or online with a friend via link. Flutter + pure Dart rules engine.",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "Dart",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/dalicards",
+      "homepage": "https://dali951.github.io/dalicards/",
+      "hasPages": true,
+      "pushedAt": "2026-12-14T12:01:57Z",
+      "updatedAt": "2026-09-26T19:42:47Z",
+      "createdAt": "2026-09-26T14:01:56Z",
+      "category": "Gaming & Mods",
+      "accent": "#fbbf24",
+      "featured": false,
+      "priority": 0,
+      "platforms": [],
+      "totalDownloads": 0,
+      "hasRelease": false,
+      "latestRelease": null,
+      "releases": []
+    },
+    {
+      "id": 1410944116,
+      "name": "TypeFix",
+      "fullName": "DALI951/TypeFix",
+      "displayName": "Type Fix",
+      "description": "Open-source Python release by DALI951.",
+      "rawDescription": "",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/TypeFix",
+      "homepage": "",
+      "hasPages": false,
+      "pushedAt": "2026-12-14T12:01:28Z",
+      "updatedAt": "2026-10-08T21:21:42Z",
+      "createdAt": "2026-10-08T20:54:20Z",
+      "category": "Utilities",
+      "accent": "#f43f5e",
+      "featured": false,
+      "priority": 0,
+      "platforms": [],
+      "totalDownloads": 0,
+      "hasRelease": false,
+      "latestRelease": null,
+      "releases": []
+    },
+    {
+      "id": 1318755461,
+      "name": "CreateExpansion",
+      "fullName": "DALI951/CreateExpansion",
+      "displayName": "Create Expansion",
+      "description": "Create 6.0.8 modpack for Forge 1.20.1 (42 mods + resource packs + Complementary Reimagined)",
+      "rawDescription": "Create 6.0.8 modpack for Forge 1.20.1 (42 mods + resource packs + Complementary Reimagined)",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/CreateExpansion",
+      "homepage": "",
+      "hasPages": false,
+      "pushedAt": "2026-12-14T12:01:20Z",
+      "updatedAt": "2026-08-04T16:04:21Z",
+      "createdAt": "2026-07-31T21:14:17Z",
+      "category": "Gaming & Mods",
+      "accent": "#fbbf24",
+      "featured": false,
+      "priority": 0,
+      "platforms": [],
+      "totalDownloads": 0,
+      "hasRelease": false,
+      "latestRelease": null,
+      "releases": []
+    },
+    {
       "id": 1454445033,
       "name": "stickman-render",
       "fullName": "DALI951/stickman-render",
@@ -7483,35 +7603,6 @@
       "releases": []
     },
     {
-      "id": 1410944116,
-      "name": "TypeFix",
-      "fullName": "DALI951/TypeFix",
-      "displayName": "Type Fix",
-      "description": "Open-source Python release by DALI951.",
-      "rawDescription": "",
-      "isPrivate": false,
-      "isArchived": false,
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "htmlUrl": "https://github.com/DALI951/TypeFix",
-      "homepage": "",
-      "hasPages": false,
-      "pushedAt": "2026-10-08T21:21:38Z",
-      "updatedAt": "2026-10-08T21:21:42Z",
-      "createdAt": "2026-10-08T20:54:20Z",
-      "category": "Utilities",
-      "accent": "#f43f5e",
-      "featured": false,
-      "priority": 0,
-      "platforms": [],
-      "totalDownloads": 0,
-      "hasRelease": false,
-      "latestRelease": null,
-      "releases": []
-    },
-    {
       "id": 1389570358,
       "name": "chess",
       "fullName": "DALI951/chess",
@@ -7530,35 +7621,6 @@
       "pushedAt": "2026-09-27T20:25:00Z",
       "updatedAt": "2026-09-27T20:25:03Z",
       "createdAt": "2026-09-26T17:16:52Z",
-      "category": "Gaming & Mods",
-      "accent": "#fbbf24",
-      "featured": false,
-      "priority": 0,
-      "platforms": [],
-      "totalDownloads": 0,
-      "hasRelease": false,
-      "latestRelease": null,
-      "releases": []
-    },
-    {
-      "id": 1389299760,
-      "name": "dalicards",
-      "fullName": "DALI951/dalicards",
-      "displayName": "Dalicards",
-      "description": "Tunisian card games - Chkobba & Rami. Solo vs bot, hotseat, or online with a friend via link. Flutter + pure Dart rules engine.",
-      "rawDescription": "Tunisian card games - Chkobba & Rami. Solo vs bot, hotseat, or online with a friend via link. Flutter + pure Dart rules engine.",
-      "isPrivate": false,
-      "isArchived": false,
-      "language": "Dart",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "htmlUrl": "https://github.com/DALI951/dalicards",
-      "homepage": "https://dali951.github.io/dalicards/",
-      "hasPages": true,
-      "pushedAt": "2026-09-26T19:46:33Z",
-      "updatedAt": "2026-09-26T19:42:47Z",
-      "createdAt": "2026-09-26T14:01:56Z",
       "category": "Gaming & Mods",
       "accent": "#fbbf24",
       "featured": false,
@@ -8321,35 +8383,6 @@
       "createdAt": "2026-08-15T14:31:25Z",
       "category": "Utilities",
       "accent": "#f43f5e",
-      "featured": false,
-      "priority": 0,
-      "platforms": [],
-      "totalDownloads": 0,
-      "hasRelease": false,
-      "latestRelease": null,
-      "releases": []
-    },
-    {
-      "id": 1318755461,
-      "name": "CreateExpansion",
-      "fullName": "DALI951/CreateExpansion",
-      "displayName": "Create Expansion",
-      "description": "Create 6.0.8 modpack for Forge 1.20.1 (42 mods + resource packs + Complementary Reimagined)",
-      "rawDescription": "Create 6.0.8 modpack for Forge 1.20.1 (42 mods + resource packs + Complementary Reimagined)",
-      "isPrivate": false,
-      "isArchived": false,
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "htmlUrl": "https://github.com/DALI951/CreateExpansion",
-      "homepage": "",
-      "hasPages": false,
-      "pushedAt": "2026-08-04T16:02:15Z",
-      "updatedAt": "2026-08-04T16:04:21Z",
-      "createdAt": "2026-07-31T21:14:17Z",
-      "category": "Gaming & Mods",
-      "accent": "#fbbf24",
       "featured": false,
       "priority": 0,
       "platforms": [],
