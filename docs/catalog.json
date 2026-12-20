@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T11:18:19.946Z",
+  "generatedAt": "2026-12-20T16:26:46.729Z",
   "owner": {
     "login": "DALI951",
     "name": "Mohamed Ali Othman",
@@ -13,7 +13,7 @@
     "publicRepos": 78,
     "releasedApps": 41,
     "latestBinaryAssets": 83,
-    "totalDownloads": 517,
+    "totalDownloads": 518,
     "androidApps": 35,
     "windowsApps": 10
   },
@@ -34,7 +34,7 @@
       "htmlUrl": "https://github.com/DALI951/daymark",
       "homepage": "",
       "hasPages": false,
-      "pushedAt": "2026-12-20T11:07:22Z",
+      "pushedAt": "2026-12-20T13:53:11Z",
       "updatedAt": "2026-12-01T21:03:45Z",
       "createdAt": "2026-12-01T20:57:16Z",
       "category": "Focus & Habits",
@@ -44,25 +44,25 @@
       "platforms": [
         "android"
       ],
-      "totalDownloads": 24,
+      "totalDownloads": 25,
       "hasRelease": true,
       "latestRelease": {
-        "id": 489912548,
-        "tagName": "v1.4.0",
-        "name": "DayMark v1.4.0",
-        "body": "## New Features\n- Creator-only challenge editing (title, description, color/icon, check-in hours & end date)\n- Scheduled check-in windows for challenges to prevent midnight check-ins\n- Admin dashboard challenge moderation: 14-day check-in grid, member reset & temporary per-challenge suspensions\n- Fixed Feedback submission, Roadmap & Analytics endpoints\n- Interactive Tour & searchable \"How to Use DayMark\" Guide Hub\n- Feedback & Public Roadmap voting right inside Settings\n- Weekly & Monthly Wrapped Review shareable PNG cards\n- Daily Routines runner, Per-Habit Widget Picker & Quick Undo\n- Upgraded tactile animations & micro-interactions throughout\n",
+        "id": 489986444,
+        "tagName": "v1.5.0",
+        "name": "DayMark v1.5.0",
+        "body": "## New Features\n- Sideways-scrollable full-year & 56-week Habit Grid with optional month labels and top-right year switcher\n- Redesigned cinema-style Share Progress cards (Weekly pills, Monthly bars, Poster / Square / Story PNG export)\n- Shareable Challenge Invite links & Join by Code so friends can jump straight onto your leaderboard\n- 1-tap Feedback & Public Roadmap access right from the Home header to vote on upcoming features\n- Streak milestone celebrations & share prompts\n- Fixed the tutorial/walkthrough screen occasionally reappearing on startup\n",
         "prerelease": false,
-        "publishedAt": "2026-12-20T10:24:03Z",
-        "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.4.0",
+        "publishedAt": "2026-12-20T12:06:58Z",
+        "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.5.0",
         "assets": [
           {
-            "id": 910123334,
-            "name": "DayMark-v1.4.0.apk",
-            "size": 16386329,
-            "downloadCount": 2,
+            "id": 910489494,
+            "name": "DayMark-v1.5.0.apk",
+            "size": 16416991,
+            "downloadCount": 5,
             "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.4.0/DayMark-v1.4.0.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/910123334",
+            "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.5.0/DayMark-v1.5.0.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/910489494",
             "platform": "android",
             "isPrimaryCandidate": true
           }
@@ -70,10 +70,32 @@
       },
       "releases": [
         {
+          "id": 489986444,
+          "tagName": "v1.5.0",
+          "name": "DayMark v1.5.0",
+          "body": "## New Features\n- Sideways-scrollable full-year & 56-week Habit Grid with optional month labels and top-right year switcher\n- Redesigned cinema-style Share Progress cards (Weekly pills, Monthly bars, Poster / Square / Story PNG export)\n- Shareable Challenge Invite links & Join by Code so friends can jump straight onto your leaderboard\n- 1-tap Feedback & Public Roadmap access right from the Home header to vote on upcoming features\n- Streak milestone celebrations & share prompts\n- Fixed the tutorial/walkthrough screen occasionally reappearing on startup\n",
+          "prerelease": false,
+          "publishedAt": "2026-12-20T12:06:58Z",
+          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.5.0",
+          "assets": [
+            {
+              "id": 910489494,
+              "name": "DayMark-v1.5.0.apk",
+              "size": 16416991,
+              "downloadCount": 5,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.5.0/DayMark-v1.5.0.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/910489494",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
           "id": 489912548,
           "tagName": "v1.4.0",
           "name": "DayMark v1.4.0",
-          "body": "## New Features\n- Creator-only challenge editing (title, description, color/icon, check-in hours & end date)\n- Scheduled check-in windows for challenges to prevent midnight check-ins\n- Admin dashboard challenge moderation: 14-day check-in grid, member reset & temporary per-challenge suspensions\n- Fixed Feedback submission, Roadmap & Analytics endpoints\n- Interactive Tour & searchable \"How to Use DayMark\" Guide Hub\n- Feedback & Public Roadmap voting right inside Settings\n- Weekly & Monthly Wrapped Review shareable PNG cards\n- Daily Routines runner, Per-Habit Widget Picker & Quick Undo\n- Upgraded tactile animations & micro-interactions throughout\n",
+          "body": "## New Features\r\n- Creator-only challenge editing (title, description, color/icon, check-in hours & end date)\r\n- Scheduled check-in windows for challenges to prevent midnight check-ins\r\n- Improved Feedback & Public Roadmap submission\r\n- Interactive Tour & searchable \"How to Use DayMark\" Guide Hub\r\n- Feedback & Public Roadmap voting right inside the app\r\n- Weekly & Monthly Wrapped Review shareable PNG cards\r\n- Daily Routines runner, Per-Habit Widget Picker & Quick Undo\r\n- Upgraded tactile animations & micro-interactions throughout\r\n",
           "prerelease": false,
           "publishedAt": "2026-12-20T10:24:03Z",
           "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.4.0",
@@ -152,28 +174,6 @@
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.2.3/DayMark-v1.2.3.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/882718251",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 482515015,
-          "tagName": "v1.2.2",
-          "name": "DayMark v1.2.2",
-          "body": "## New Features\n- Working 1-Tap Google Sign-In & Firebase integration\n- Privacy Policy & Terms acceptance checkbox on sign-in\n- Mandatory scrollable update prompt\n- Clean Woman / Man profile selection\n",
-          "prerelease": false,
-          "publishedAt": "2026-12-15T00:58:10Z",
-          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.2.2",
-          "assets": [
-            {
-              "id": 882575813,
-              "name": "DayMark-v1.2.2.apk",
-              "size": 16227935,
-              "downloadCount": 4,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.2.2/DayMark-v1.2.2.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/882575813",
               "platform": "android",
               "isPrimaryCandidate": true
             }
@@ -2475,7 +2475,7 @@
       "htmlUrl": "https://github.com/DALI951/dalihub",
       "homepage": "https://dali951.github.io/dalihub/",
       "hasPages": true,
-      "pushedAt": "2026-12-20T02:38:09Z",
+      "pushedAt": "2026-12-20T11:18:20Z",
       "updatedAt": "2026-12-06T16:14:38Z",
       "createdAt": "2026-12-06T16:14:27Z",
       "category": "Utilities",
