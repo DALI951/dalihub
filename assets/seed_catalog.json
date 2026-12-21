@@ -1,23 +1,383 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T13:41:36.245Z",
+  "generatedAt": "2026-12-21T23:52:42.231Z",
   "owner": {
     "login": "DALI951",
     "name": "Mohamed Ali Othman",
     "bio": "Builder of local-first, privacy-respecting, BYOK AI apps, mobile tools, karaoke engines & focused software.",
     "avatarUrl": "https://avatars.githubusercontent.com/u/111344274?v=4",
     "htmlUrl": "https://github.com/DALI951",
-    "publicRepos": 79
+    "publicRepos": 81
   },
   "stats": {
-    "publicRepos": 79,
-    "releasedApps": 42,
-    "latestBinaryAssets": 88,
-    "totalDownloads": 555,
-    "androidApps": 36,
+    "publicRepos": 81,
+    "releasedApps": 43,
+    "latestBinaryAssets": 90,
+    "totalDownloads": 565,
+    "androidApps": 37,
     "windowsApps": 11
   },
   "apps": [
+    {
+      "id": 1479873646,
+      "name": "daymark",
+      "fullName": "DALI951/daymark",
+      "displayName": "DayMark",
+      "description": "Offline-first native Android habit tracker with Jetpack Compose, Room, biometrics & Glance widgets.",
+      "rawDescription": "DayMark - 100% offline-first native Android Habit Tracker built with Jetpack Compose, Room, Biometrics & Glance Widgets",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/daymark",
+      "homepage": "",
+      "hasPages": false,
+      "pushedAt": "2026-12-21T18:16:22Z",
+      "updatedAt": "2026-12-01T21:03:45Z",
+      "createdAt": "2026-12-01T20:57:16Z",
+      "category": "Focus & Habits",
+      "accent": "#34d399",
+      "featured": true,
+      "priority": 86,
+      "platforms": [
+        "android"
+      ],
+      "totalDownloads": 23,
+      "hasRelease": true,
+      "latestRelease": {
+        "id": 491637524,
+        "tagName": "v1.7.1",
+        "name": "DayMark v1.7.1",
+        "body": "## Fixes & Improvements\n- **Reset Today's Check-Ins on Tracking Mode Change**: Switching a challenge's tracking mode (e.g. Tick -> Phone Usage) now automatically resets today's check-ins and recalculates points cleanly\n- **Strict Automatic Phone Usage Mode**: Manual check-ins and uncheck actions are completely disabled for Phone Usage challenges on both Android and Web — screen time is read automatically from your phone\n- **Instant Phone Usage Permission Prompts**: Selecting Phone Usage while editing a challenge, opening a Phone Usage challenge, or viewing the Challenges tab now immediately prompts you to grant Android Usage Access permission\n- **Backend Tracking Mode Persistence**: Fixed tracking mode updates on the challenge edit endpoint so switching to Phone Usage saves reliably without reverting to Tick\n",
+        "prerelease": false,
+        "publishedAt": "2026-12-21T18:12:30Z",
+        "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.7.1",
+        "assets": [
+          {
+            "id": 917219487,
+            "name": "DayMark-v1.7.1.apk",
+            "size": 16553156,
+            "downloadCount": 4,
+            "contentType": "application/vnd.android.package-archive",
+            "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.1/DayMark-v1.7.1.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/917219487",
+            "platform": "android",
+            "isPrimaryCandidate": true
+          }
+        ]
+      },
+      "releases": [
+        {
+          "id": 491637524,
+          "tagName": "v1.7.1",
+          "name": "DayMark v1.7.1",
+          "body": "## Fixes & Improvements\n- **Reset Today's Check-Ins on Tracking Mode Change**: Switching a challenge's tracking mode (e.g. Tick -> Phone Usage) now automatically resets today's check-ins and recalculates points cleanly\n- **Strict Automatic Phone Usage Mode**: Manual check-ins and uncheck actions are completely disabled for Phone Usage challenges on both Android and Web — screen time is read automatically from your phone\n- **Instant Phone Usage Permission Prompts**: Selecting Phone Usage while editing a challenge, opening a Phone Usage challenge, or viewing the Challenges tab now immediately prompts you to grant Android Usage Access permission\n- **Backend Tracking Mode Persistence**: Fixed tracking mode updates on the challenge edit endpoint so switching to Phone Usage saves reliably without reverting to Tick\n",
+          "prerelease": false,
+          "publishedAt": "2026-12-21T18:12:30Z",
+          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.7.1",
+          "assets": [
+            {
+              "id": 917219487,
+              "name": "DayMark-v1.7.1.apk",
+              "size": 16553156,
+              "downloadCount": 4,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.1/DayMark-v1.7.1.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/917219487",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 491598621,
+          "tagName": "v1.7.0",
+          "name": "DayMark v1.7.0",
+          "body": "## New Features\n- Automatic Phone Usage Permission Prompt: DayMark now clearly asks for Usage Access whenever you create or open a Phone Usage / Social Media Detox challenge\n- Permanent Special Challenge Modes Library: every monthly special mode (starting with Social Media Detox) stays permanently in your app\n- Midnight Auto-Counted Social Media Detox: tracks all selected apps combined directly from your phone (no manual check-in!) — stay strictly under the combined daily limit and winners are counted automatically at midnight (00:00)\n- Full Challenge Editing: challenge creators can now edit rules, tracked apps, limits, scoring, schedule, duration, and style anytime (only the challenge name stays locked)\n- Remove Unverified Submissions: challenge creators can remove a member's check-in for today if they didn't actually complete it, immediately recalculating ranks & points\n- New Update Notifications: get notified automatically in the background whenever a new DayMark release is ready to install\n",
+          "prerelease": false,
+          "publishedAt": "2026-12-21T17:40:15Z",
+          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.7.0",
+          "assets": [
+            {
+              "id": 917086940,
+              "name": "DayMark-v1.7.0.apk",
+              "size": 16543924,
+              "downloadCount": 4,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.0/DayMark-v1.7.0.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/917086940",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 491424236,
+          "tagName": "v1.6.0",
+          "name": "DayMark v1.6.0",
+          "body": "## New Features\n- Monthly Special Habit Mode: launching with Social Media Detox, tracking real Instagram & TikTok time from your phone — stay under the daily cap to check in and earn the most points for spending the least hours\n- AI-Adaptive Challenge Builder: describe any habit in plain words (even habits not built into DayMark) and let AI automatically configure tracking, limits, and scoring rules\n- Flexible Challenge Scoring Modes: choose Fastest Wins, Most Wins (for build habits), or Least Wins with an optional daily cap (for quit & limit habits)\n- Weekly Challenge Reset & Shareable Profile Trophies: optionally reset group leaderboards every Monday and keep permanent winner awards on your profile\n- Friend Invite Rewards: earn +25 referral points whenever friends join DayMark with your invite code (and +10 bonus points when claiming a friend's code)\n- Fixed habit timelines so unlocked streak achievements and notes stay in permanent, consistent chronological order\n",
+          "prerelease": false,
+          "publishedAt": "2026-12-21T15:28:25Z",
+          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.6.0",
+          "assets": [
+            {
+              "id": 916514835,
+              "name": "DayMark-v1.6.0.apk",
+              "size": 16500466,
+              "downloadCount": 3,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.6.0/DayMark-v1.6.0.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/916514835",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 489986444,
+          "tagName": "v1.5.0",
+          "name": "DayMark v1.5.0",
+          "body": "## New Features\n- Sideways-scrollable full-year & 56-week Habit Grid with optional month labels and top-right year switcher\n- Redesigned cinema-style Share Progress cards (Weekly pills, Monthly bars, Poster / Square / Story PNG export)\n- Shareable Challenge Invite links & Join by Code so friends can jump straight onto your leaderboard\n- 1-tap Feedback & Public Roadmap access right from the Home header to vote on upcoming features\n- Streak milestone celebrations & share prompts\n- Fixed the tutorial/walkthrough screen occasionally reappearing on startup\n",
+          "prerelease": false,
+          "publishedAt": "2026-12-20T12:06:58Z",
+          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.5.0",
+          "assets": [
+            {
+              "id": 910489494,
+              "name": "DayMark-v1.5.0.apk",
+              "size": 16416991,
+              "downloadCount": 10,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.5.0/DayMark-v1.5.0.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/910489494",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 489912548,
+          "tagName": "v1.4.0",
+          "name": "DayMark v1.4.0",
+          "body": "## New Features\r\n- Creator-only challenge editing (title, description, color/icon, check-in hours & end date)\r\n- Scheduled check-in windows for challenges to prevent midnight check-ins\r\n- Improved Feedback & Public Roadmap submission\r\n- Interactive Tour & searchable \"How to Use DayMark\" Guide Hub\r\n- Feedback & Public Roadmap voting right inside the app\r\n- Weekly & Monthly Wrapped Review shareable PNG cards\r\n- Daily Routines runner, Per-Habit Widget Picker & Quick Undo\r\n- Upgraded tactile animations & micro-interactions throughout\r\n",
+          "prerelease": false,
+          "publishedAt": "2026-12-20T10:24:03Z",
+          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.4.0",
+          "assets": [
+            {
+              "id": 910123334,
+              "name": "DayMark-v1.4.0.apk",
+              "size": 16386329,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.4.0/DayMark-v1.4.0.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/910123334",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1505727891,
+      "name": "cheapya",
+      "fullName": "DALI951/cheapya",
+      "displayName": "Cheapya",
+      "description": "Open-source TypeScript release by DALI951.",
+      "rawDescription": "",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/cheapya",
+      "homepage": "",
+      "hasPages": false,
+      "pushedAt": "2026-12-21T17:25:09Z",
+      "updatedAt": "2026-12-21T14:04:21Z",
+      "createdAt": "2026-12-21T14:04:10Z",
+      "category": "Utilities",
+      "accent": "#f43f5e",
+      "featured": false,
+      "priority": 0,
+      "platforms": [
+        "android",
+        "archive"
+      ],
+      "totalDownloads": 8,
+      "hasRelease": true,
+      "latestRelease": {
+        "id": 491415905,
+        "tagName": "v1.0.4",
+        "name": "Cheapya v1.0.4",
+        "body": "## Cheapya v1.0.4\n- **Live Web App:** https://cheapya-spend.web.app\n- **Android APK:** Download `cheapya-android.apk` below (also delivered automatically via Cheapya's in-app updater!).\n- **Web Distribution Bundle:** `cheapya-web-dist.zip`\n\n\n**Full Changelog**: https://github.com/DALI951/cheapya/compare/v1.0.3...v1.0.4",
+        "prerelease": false,
+        "publishedAt": "2026-12-21T15:22:12Z",
+        "htmlUrl": "https://github.com/DALI951/cheapya/releases/tag/v1.0.4",
+        "assets": [
+          {
+            "id": 917032112,
+            "name": "cheapya-android.apk",
+            "size": 8618108,
+            "downloadCount": 0,
+            "contentType": "application/vnd.android.package-archive",
+            "downloadUrl": "https://github.com/DALI951/cheapya/releases/download/v1.0.4/cheapya-android.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/cheapya/releases/assets/917032112",
+            "platform": "android",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 917032113,
+            "name": "cheapya-web-dist.zip",
+            "size": 1308575,
+            "downloadCount": 0,
+            "contentType": "application/zip",
+            "downloadUrl": "https://github.com/DALI951/cheapya/releases/download/v1.0.4/cheapya-web-dist.zip",
+            "apiUrl": "https://api.github.com/repos/DALI951/cheapya/releases/assets/917032113",
+            "platform": "archive",
+            "isPrimaryCandidate": true
+          }
+        ]
+      },
+      "releases": [
+        {
+          "id": 491415905,
+          "tagName": "v1.0.4",
+          "name": "Cheapya v1.0.4",
+          "body": "## Cheapya v1.0.4\n- **Live Web App:** https://cheapya-spend.web.app\n- **Android APK:** Download `cheapya-android.apk` below (also delivered automatically via Cheapya's in-app updater!).\n- **Web Distribution Bundle:** `cheapya-web-dist.zip`\n\n\n**Full Changelog**: https://github.com/DALI951/cheapya/compare/v1.0.3...v1.0.4",
+          "prerelease": false,
+          "publishedAt": "2026-12-21T15:22:12Z",
+          "htmlUrl": "https://github.com/DALI951/cheapya/releases/tag/v1.0.4",
+          "assets": [
+            {
+              "id": 917032112,
+              "name": "cheapya-android.apk",
+              "size": 8618108,
+              "downloadCount": 0,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/cheapya/releases/download/v1.0.4/cheapya-android.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/cheapya/releases/assets/917032112",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 917032113,
+              "name": "cheapya-web-dist.zip",
+              "size": 1308575,
+              "downloadCount": 0,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/cheapya/releases/download/v1.0.4/cheapya-web-dist.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/cheapya/releases/assets/917032113",
+              "platform": "archive",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 491381209,
+          "tagName": "v1.0.3",
+          "name": "Cheapya v1.0.3",
+          "body": "## Cheapya v1.0.3\n- **Live Web App:** https://cheapya-spend.web.app\n- **Android APK:** Download `cheapya-android.apk` below (also delivered automatically via Cheapya's in-app updater!).\n- **Web Distribution Bundle:** `cheapya-web-dist.zip`\n\n\n**Full Changelog**: https://github.com/DALI951/cheapya/compare/v1.0.2...v1.0.3",
+          "prerelease": false,
+          "publishedAt": "2026-12-21T14:57:44Z",
+          "htmlUrl": "https://github.com/DALI951/cheapya/releases/tag/v1.0.3",
+          "assets": [
+            {
+              "id": 916391849,
+              "name": "cheapya-android.apk",
+              "size": 8637770,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/cheapya/releases/download/v1.0.3/cheapya-android.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/cheapya/releases/assets/916391849",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 916391851,
+              "name": "cheapya-web-dist.zip",
+              "size": 1328294,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/cheapya/releases/download/v1.0.3/cheapya-web-dist.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/cheapya/releases/assets/916391851",
+              "platform": "archive",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 491357106,
+          "tagName": "v1.0.2",
+          "name": "Cheapya v1.0.2",
+          "body": "## Cheapya v1.0.2\n- **Live Web App:** https://cheapya-spend.web.app\n- **Android APK:** Download `cheapya-android.apk` below (also delivered automatically via Cheapya's in-app updater!).\n- **Web Distribution Bundle:** `cheapya-web-dist.zip`\n\n\n**Full Changelog**: https://github.com/DALI951/cheapya/compare/v1.0.1...v1.0.2",
+          "prerelease": false,
+          "publishedAt": "2026-12-21T14:40:45Z",
+          "htmlUrl": "https://github.com/DALI951/cheapya/releases/tag/v1.0.2",
+          "assets": [
+            {
+              "id": 916322959,
+              "name": "cheapya-android.apk",
+              "size": 7582541,
+              "downloadCount": 1,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/cheapya/releases/download/v1.0.2/cheapya-android.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/cheapya/releases/assets/916322959",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 916322956,
+              "name": "cheapya-web-dist.zip",
+              "size": 1253855,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/cheapya/releases/download/v1.0.2/cheapya-web-dist.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/cheapya/releases/assets/916322956",
+              "platform": "archive",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 491315383,
+          "tagName": "v1.0.1",
+          "name": "Cheapya v1.0.1",
+          "body": "## Cheapya v1.0.1\n- **Live Web App:** https://cheapya-spend.web.app\n- **Android APK:** Download `cheapya-android.apk` below (also delivered automatically via Cheapya's in-app updater!).\n- **Web Distribution Bundle:** `cheapya-web-dist.zip`\n\n\n**Full Changelog**: https://github.com/DALI951/cheapya/commits/v1.0.1",
+          "prerelease": false,
+          "publishedAt": "2026-12-21T14:10:39Z",
+          "htmlUrl": "https://github.com/DALI951/cheapya/releases/tag/v1.0.1",
+          "assets": [
+            {
+              "id": 916173139,
+              "name": "cheapya-android.apk",
+              "size": 8232550,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/cheapya/releases/download/v1.0.1/cheapya-android.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/cheapya/releases/assets/916173139",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 916173138,
+              "name": "cheapya-web-dist.zip",
+              "size": 1255513,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/cheapya/releases/download/v1.0.1/cheapya-web-dist.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/cheapya/releases/assets/916173138",
+              "platform": "archive",
+              "isPrimaryCandidate": true
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": 1487066573,
       "name": "chargeflow",
@@ -1138,169 +1498,6 @@
       ]
     },
     {
-      "id": 1479873646,
-      "name": "daymark",
-      "fullName": "DALI951/daymark",
-      "displayName": "DayMark",
-      "description": "Offline-first native Android habit tracker with Jetpack Compose, Room, biometrics & Glance widgets.",
-      "rawDescription": "DayMark - 100% offline-first native Android Habit Tracker built with Jetpack Compose, Room, Biometrics & Glance Widgets",
-      "isPrivate": false,
-      "isArchived": false,
-      "language": "Kotlin",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "htmlUrl": "https://github.com/DALI951/daymark",
-      "homepage": "",
-      "hasPages": false,
-      "pushedAt": "2026-12-20T13:53:11Z",
-      "updatedAt": "2026-12-01T21:03:45Z",
-      "createdAt": "2026-12-01T20:57:16Z",
-      "category": "Focus & Habits",
-      "accent": "#34d399",
-      "featured": true,
-      "priority": 86,
-      "platforms": [
-        "android"
-      ],
-      "totalDownloads": 29,
-      "hasRelease": true,
-      "latestRelease": {
-        "id": 489986444,
-        "tagName": "v1.5.0",
-        "name": "DayMark v1.5.0",
-        "body": "## New Features\n- Sideways-scrollable full-year & 56-week Habit Grid with optional month labels and top-right year switcher\n- Redesigned cinema-style Share Progress cards (Weekly pills, Monthly bars, Poster / Square / Story PNG export)\n- Shareable Challenge Invite links & Join by Code so friends can jump straight onto your leaderboard\n- 1-tap Feedback & Public Roadmap access right from the Home header to vote on upcoming features\n- Streak milestone celebrations & share prompts\n- Fixed the tutorial/walkthrough screen occasionally reappearing on startup\n",
-        "prerelease": false,
-        "publishedAt": "2026-12-20T12:06:58Z",
-        "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.5.0",
-        "assets": [
-          {
-            "id": 910489494,
-            "name": "DayMark-v1.5.0.apk",
-            "size": 16416991,
-            "downloadCount": 9,
-            "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.5.0/DayMark-v1.5.0.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/910489494",
-            "platform": "android",
-            "isPrimaryCandidate": true
-          }
-        ]
-      },
-      "releases": [
-        {
-          "id": 489986444,
-          "tagName": "v1.5.0",
-          "name": "DayMark v1.5.0",
-          "body": "## New Features\n- Sideways-scrollable full-year & 56-week Habit Grid with optional month labels and top-right year switcher\n- Redesigned cinema-style Share Progress cards (Weekly pills, Monthly bars, Poster / Square / Story PNG export)\n- Shareable Challenge Invite links & Join by Code so friends can jump straight onto your leaderboard\n- 1-tap Feedback & Public Roadmap access right from the Home header to vote on upcoming features\n- Streak milestone celebrations & share prompts\n- Fixed the tutorial/walkthrough screen occasionally reappearing on startup\n",
-          "prerelease": false,
-          "publishedAt": "2026-12-20T12:06:58Z",
-          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.5.0",
-          "assets": [
-            {
-              "id": 910489494,
-              "name": "DayMark-v1.5.0.apk",
-              "size": 16416991,
-              "downloadCount": 9,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.5.0/DayMark-v1.5.0.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/910489494",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 489912548,
-          "tagName": "v1.4.0",
-          "name": "DayMark v1.4.0",
-          "body": "## New Features\r\n- Creator-only challenge editing (title, description, color/icon, check-in hours & end date)\r\n- Scheduled check-in windows for challenges to prevent midnight check-ins\r\n- Improved Feedback & Public Roadmap submission\r\n- Interactive Tour & searchable \"How to Use DayMark\" Guide Hub\r\n- Feedback & Public Roadmap voting right inside the app\r\n- Weekly & Monthly Wrapped Review shareable PNG cards\r\n- Daily Routines runner, Per-Habit Widget Picker & Quick Undo\r\n- Upgraded tactile animations & micro-interactions throughout\r\n",
-          "prerelease": false,
-          "publishedAt": "2026-12-20T10:24:03Z",
-          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.4.0",
-          "assets": [
-            {
-              "id": 910123334,
-              "name": "DayMark-v1.4.0.apk",
-              "size": 16386329,
-              "downloadCount": 2,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.4.0/DayMark-v1.4.0.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/910123334",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 485711724,
-          "tagName": "v1.3.0",
-          "name": "DayMark v1.3.0",
-          "body": "## New Features\n- Interactive Tour & searchable \"How to Use DayMark\" Guide Hub\n- Feedback & Public Roadmap voting right inside Settings\n- Weekly & Monthly Wrapped Review shareable PNG cards\n- Daily Routines runner, Per-Habit Widget Picker & Quick Undo\n- Upgraded tactile animations & micro-interactions throughout\n",
-          "prerelease": false,
-          "publishedAt": "2026-12-17T01:50:09Z",
-          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.3.0",
-          "assets": [
-            {
-              "id": 893451550,
-              "name": "DayMark-v1.3.0.apk",
-              "size": 16357463,
-              "downloadCount": 6,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.3.0/DayMark-v1.3.0.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/893451550",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 482601167,
-          "tagName": "v1.2.4",
-          "name": "DayMark v1.2.4",
-          "body": "## New Features\n- Fixed cramped \"New Challenge\" button & responsive headers\n- Ensured all buttons stay visible on compact screens & large fonts\n- Clean 2x2 tracking mode & spacious duration pickers\n- Text ellipsis & overflow polish across Habits, Friends & Challenges\n",
-          "prerelease": false,
-          "publishedAt": "2026-12-15T02:48:30Z",
-          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.2.4",
-          "assets": [
-            {
-              "id": 882936872,
-              "name": "DayMark-v1.2.4.apk",
-              "size": 16252821,
-              "downloadCount": 7,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.2.4/DayMark-v1.2.4.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/882936872",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 482548982,
-          "tagName": "v1.2.3",
-          "name": "DayMark v1.2.3",
-          "body": "## New Features\n- Swipe-to-refresh on Habits, Friends & Challenges\n- Invite more friends to active challenges & delete/leave challenges\n- Spacious Friends UI & push alerts for every social event\n- New DayMark website with direct APK download & polish fixes\n",
-          "prerelease": false,
-          "publishedAt": "2026-12-15T01:43:03Z",
-          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.2.3",
-          "assets": [
-            {
-              "id": 882718251,
-              "name": "DayMark-v1.2.3.apk",
-              "size": 16249601,
-              "downloadCount": 5,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.2.3/DayMark-v1.2.3.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/882718251",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": 1393258458,
       "name": "calisthenics_app",
       "fullName": "DALI951/calisthenics_app",
@@ -2235,7 +2432,7 @@
         "ios",
         "android"
       ],
-      "totalDownloads": 50,
+      "totalDownloads": 58,
       "hasRelease": true,
       "latestRelease": {
         "id": 480304707,
@@ -2250,7 +2447,7 @@
             "id": 874158699,
             "name": "PinPulse-v5.3-iOS.ipa",
             "size": 43002,
-            "downloadCount": 6,
+            "downloadCount": 9,
             "contentType": "application/octet-stream",
             "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v5.3/PinPulse-v5.3-iOS.ipa",
             "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/874158699",
@@ -2284,7 +2481,7 @@
               "id": 874158699,
               "name": "PinPulse-v5.3-iOS.ipa",
               "size": 43002,
-              "downloadCount": 6,
+              "downloadCount": 9,
               "contentType": "application/octet-stream",
               "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v5.3/PinPulse-v5.3-iOS.ipa",
               "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/874158699",
@@ -2317,7 +2514,7 @@
               "id": 873958054,
               "name": "PinPulse-v5.2-iOS.ipa",
               "size": 43002,
-              "downloadCount": 5,
+              "downloadCount": 8,
               "contentType": "application/octet-stream",
               "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v5.2/PinPulse-v5.2-iOS.ipa",
               "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/873958054",
@@ -2350,7 +2547,7 @@
               "id": 873934636,
               "name": "PinPulse-v5.1-iOS.ipa",
               "size": 43002,
-              "downloadCount": 4,
+              "downloadCount": 5,
               "contentType": "application/octet-stream",
               "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v5.1/PinPulse-v5.1-iOS.ipa",
               "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/873934636",
@@ -2383,7 +2580,7 @@
               "id": 841834953,
               "name": "PinPulse-v5.0-iOS.ipa",
               "size": 43002,
-              "downloadCount": 2,
+              "downloadCount": 3,
               "contentType": "application/octet-stream",
               "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v5.0/PinPulse-v5.0-iOS.ipa",
               "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/841834953",
@@ -2804,7 +3001,7 @@
       "htmlUrl": "https://github.com/DALI951/dalihub",
       "homepage": "https://dali951.github.io/dalihub/",
       "hasPages": true,
-      "pushedAt": "2026-12-21T02:54:24Z",
+      "pushedAt": "2026-12-21T13:41:37Z",
       "updatedAt": "2026-12-06T16:14:38Z",
       "createdAt": "2026-12-06T16:14:27Z",
       "category": "Utilities",
@@ -7669,6 +7866,35 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1506339531,
+      "name": "ember-player",
+      "fullName": "DALI951/ember-player",
+      "displayName": "Ember Player",
+      "description": "Ember Player - Dark-orange Windows media player with AI watermark removal and automatic anime/series intro skipping",
+      "rawDescription": "Ember Player - Dark-orange Windows media player with AI watermark removal and automatic anime/series intro skipping",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/ember-player",
+      "homepage": "",
+      "hasPages": false,
+      "pushedAt": "2026-12-21T23:50:38Z",
+      "updatedAt": "2026-12-21T23:48:01Z",
+      "createdAt": "2026-12-21T23:47:51Z",
+      "category": "AI & Voice",
+      "accent": "#a78bfa",
+      "featured": false,
+      "priority": 0,
+      "platforms": [],
+      "totalDownloads": 0,
+      "hasRelease": false,
+      "latestRelease": null,
+      "releases": []
     },
     {
       "id": 1503578698,
