@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T02:54:23.405Z",
+  "generatedAt": "2026-12-21T13:41:36.245Z",
   "owner": {
     "login": "DALI951",
     "name": "Mohamed Ali Othman",
@@ -13,11 +13,207 @@
     "publicRepos": 79,
     "releasedApps": 42,
     "latestBinaryAssets": 88,
-    "totalDownloads": 536,
+    "totalDownloads": 555,
     "androidApps": 36,
     "windowsApps": 11
   },
   "apps": [
+    {
+      "id": 1487066573,
+      "name": "chargeflow",
+      "fullName": "DALI951/chargeflow",
+      "displayName": "Chargeflow",
+      "description": "Free, open-source, ad-free Android battery monitor, OLED Always-On Display charging screen, health analyzer, and 13-widget suite.",
+      "rawDescription": "Free, open-source, ad-free Android battery monitor, OLED Always-On Display charging screen, health analyzer, and 13-widget suite.",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/chargeflow",
+      "homepage": "",
+      "hasPages": false,
+      "pushedAt": "2026-12-21T12:49:42Z",
+      "updatedAt": "2026-12-07T13:13:48Z",
+      "createdAt": "2026-12-07T13:13:36Z",
+      "category": "Utilities",
+      "accent": "#f43f5e",
+      "featured": false,
+      "priority": 0,
+      "platforms": [
+        "android"
+      ],
+      "totalDownloads": 18,
+      "hasRelease": true,
+      "latestRelease": {
+        "id": 491207071,
+        "tagName": "v1.0.3",
+        "name": "ChargeFlow v1.0.3",
+        "body": "**Full Changelog**: https://github.com/DALI951/chargeflow/compare/v1.0.2...v1.0.3",
+        "prerelease": false,
+        "publishedAt": "2026-12-21T12:53:31Z",
+        "htmlUrl": "https://github.com/DALI951/chargeflow/releases/tag/v1.0.3",
+        "assets": [
+          {
+            "id": 915856139,
+            "name": "ChargeFlow-v1.0.3.apk",
+            "size": 2600531,
+            "downloadCount": 2,
+            "contentType": "application/vnd.android.package-archive",
+            "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.3/ChargeFlow-v1.0.3.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/915856139",
+            "platform": "android",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 915856136,
+            "name": "ChargeFlow-v1.0.3.apk.sha256",
+            "size": 88,
+            "downloadCount": 2,
+            "contentType": "application/octet-stream",
+            "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.3/ChargeFlow-v1.0.3.apk.sha256",
+            "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/915856136",
+            "platform": "other",
+            "isPrimaryCandidate": false
+          }
+        ]
+      },
+      "releases": [
+        {
+          "id": 491207071,
+          "tagName": "v1.0.3",
+          "name": "ChargeFlow v1.0.3",
+          "body": "**Full Changelog**: https://github.com/DALI951/chargeflow/compare/v1.0.2...v1.0.3",
+          "prerelease": false,
+          "publishedAt": "2026-12-21T12:53:31Z",
+          "htmlUrl": "https://github.com/DALI951/chargeflow/releases/tag/v1.0.3",
+          "assets": [
+            {
+              "id": 915856139,
+              "name": "ChargeFlow-v1.0.3.apk",
+              "size": 2600531,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.3/ChargeFlow-v1.0.3.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/915856139",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 915856136,
+              "name": "ChargeFlow-v1.0.3.apk.sha256",
+              "size": 88,
+              "downloadCount": 2,
+              "contentType": "application/octet-stream",
+              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.3/ChargeFlow-v1.0.3.apk.sha256",
+              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/915856136",
+              "platform": "other",
+              "isPrimaryCandidate": false
+            }
+          ]
+        },
+        {
+          "id": 481605509,
+          "tagName": "v1.0.2",
+          "name": "ChargeFlow v1.0.2",
+          "body": "**Full Changelog**: https://github.com/DALI951/chargeflow/compare/v1.0.1...v1.0.2",
+          "prerelease": false,
+          "publishedAt": "2026-12-14T12:26:12Z",
+          "htmlUrl": "https://github.com/DALI951/chargeflow/releases/tag/v1.0.2",
+          "assets": [
+            {
+              "id": 879565289,
+              "name": "ChargeFlow-v1.0.2.apk",
+              "size": 2600535,
+              "downloadCount": 3,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.2/ChargeFlow-v1.0.2.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/879565289",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 879565300,
+              "name": "ChargeFlow-v1.0.2.apk.sha256",
+              "size": 88,
+              "downloadCount": 2,
+              "contentType": "application/octet-stream",
+              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.2/ChargeFlow-v1.0.2.apk.sha256",
+              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/879565300",
+              "platform": "other",
+              "isPrimaryCandidate": false
+            }
+          ]
+        },
+        {
+          "id": 480753233,
+          "tagName": "v1.0.1",
+          "name": "ChargeFlow v1.0.1",
+          "body": "**Full Changelog**: https://github.com/DALI951/chargeflow/compare/v1.0.0...v1.0.1",
+          "prerelease": false,
+          "publishedAt": "2026-12-13T19:52:31Z",
+          "htmlUrl": "https://github.com/DALI951/chargeflow/releases/tag/v1.0.1",
+          "assets": [
+            {
+              "id": 876142462,
+              "name": "ChargeFlow-v1.0.1.apk",
+              "size": 2600531,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.1/ChargeFlow-v1.0.1.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/876142462",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 876142454,
+              "name": "ChargeFlow-v1.0.1.apk.sha256",
+              "size": 88,
+              "downloadCount": 2,
+              "contentType": "application/octet-stream",
+              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.1/ChargeFlow-v1.0.1.apk.sha256",
+              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/876142454",
+              "platform": "other",
+              "isPrimaryCandidate": false
+            }
+          ]
+        },
+        {
+          "id": 472320398,
+          "tagName": "v1.0.0",
+          "name": "ChargeFlow v1.0.0",
+          "body": "## ChargeFlow v1.0.0\n\nFirst public open-source release — **100% free, ad-free, and unlocked**.\n\n### Highlights\n- **Live Battery Telemetry (`Details`)**: Radial gauge, real-time Voltage, Current (OEM µA/mA & polarity normalized), Wattage, Temperature with sparklines, interactive full-screen live metric graphs, battery life estimator, Battery Care guide, and device profile.\n- **Coulomb-Counted Battery Health**: Tracks capacity degradation from real charging sessions (`+15%` min) with an API 35-safe 4-tier design capacity resolver and manual override.\n- **Unlocked Charging Analytics**: Full **Charging Power by Level** (AC / Wireless / USB 0–100% Avg & Peak W bars) and interactive scrubbable **Charging Profile** (charging speed & temperature curve).\n- **OLED Always-On Display (`Design` & AOD)**: **12 Clock styles** (bundled offline OFL fonts + custom LED dot-matrix), **34 animated Speedometer styles**, **11 Battery Details layouts**, **10 Color swatches** (including dynamic gradient) + brightness slider, live **Media Player Controls**, **AOD Notification Icons**, tap-and-hold **Torch & Camera**, burn-in shift, power-saving/dim/hide timers, quiet schedule, double-tap exit, and responsive two-column **landscape charging stand mode**.\n- **13 Home Screen Widgets**: Battery Quick (2×1), Battery Stats (2×2), Battery Full (4×2), 5 single-stat widgets (2×1), and 5 live history / dual-axis graph widgets (4×2 & 4×3) with one-tap pinning.\n- **History & Usage**: Weekly/monthly charge cycle summaries, interactive 7D/1M bar charts, proportional session range bars, CSV export, and midnight-clamped 7-day screen time & app drain breakdown.\n- **Smart Alerts, Localization & In-App Updates**: Charge limit, low battery, and high-temperature alerts (custom system alarm tone, 30s safety cap), dual-cell series battery mode, dark/light/system theme, 6 languages (`en`, `ar`, `fr`, `es`, `de`, `tr`), and built-in GitHub Releases self-updater with SHA-256 verification.\n\n### Verification\n- **Signing certificate SHA-256:** `d12b622f1908d315dd14800300cb608d20563847d2ce717ce8e7d74064330b2b`\n- **APK SHA-256:** included in `ChargeFlow-v1.0.0.apk.sha256` (all future releases are signed with the same persistent key for seamless in-place updates).",
+          "prerelease": false,
+          "publishedAt": "2026-12-07T13:13:58Z",
+          "htmlUrl": "https://github.com/DALI951/chargeflow/releases/tag/v1.0.0",
+          "assets": [
+            {
+              "id": 845645748,
+              "name": "ChargeFlow-v1.0.0.apk",
+              "size": 2600531,
+              "downloadCount": 3,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.0/ChargeFlow-v1.0.0.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/845645748",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 845645750,
+              "name": "ChargeFlow-v1.0.0.apk.sha256",
+              "size": 88,
+              "downloadCount": 2,
+              "contentType": "application/octet-stream",
+              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.0/ChargeFlow-v1.0.0.apk.sha256",
+              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/845645750",
+              "platform": "other",
+              "isPrimaryCandidate": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": 1504759473,
       "name": "reelstory-studio",
@@ -342,7 +538,7 @@
         "extension",
         "windows"
       ],
-      "totalDownloads": 51,
+      "totalDownloads": 53,
       "hasRelease": true,
       "latestRelease": {
         "id": 490364027,
@@ -368,7 +564,7 @@
             "id": 912356017,
             "name": "lyricstage-android.apk",
             "size": 94638743,
-            "downloadCount": 1,
+            "downloadCount": 2,
             "contentType": "application/vnd.android.package-archive",
             "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/lyricstage-android.apk",
             "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356017",
@@ -434,7 +630,7 @@
             "id": 912356018,
             "name": "SHA256SUMS.txt",
             "size": 654,
-            "downloadCount": 1,
+            "downloadCount": 2,
             "contentType": "text/plain",
             "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/SHA256SUMS.txt",
             "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356018",
@@ -468,7 +664,7 @@
               "id": 912356017,
               "name": "lyricstage-android.apk",
               "size": 94638743,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/lyricstage-android.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356017",
@@ -534,7 +730,7 @@
               "id": 912356018,
               "name": "SHA256SUMS.txt",
               "size": 654,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "contentType": "text/plain",
               "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/SHA256SUMS.txt",
               "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356018",
@@ -1099,169 +1295,6 @@
               "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/882718251",
               "platform": "android",
               "isPrimaryCandidate": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1487066573,
-      "name": "chargeflow",
-      "fullName": "DALI951/chargeflow",
-      "displayName": "Chargeflow",
-      "description": "Free, open-source, ad-free Android battery monitor, OLED Always-On Display charging screen, health analyzer, and 13-widget suite.",
-      "rawDescription": "Free, open-source, ad-free Android battery monitor, OLED Always-On Display charging screen, health analyzer, and 13-widget suite.",
-      "isPrivate": false,
-      "isArchived": false,
-      "language": "Kotlin",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "htmlUrl": "https://github.com/DALI951/chargeflow",
-      "homepage": "",
-      "hasPages": false,
-      "pushedAt": "2026-12-14T12:23:20Z",
-      "updatedAt": "2026-12-07T13:13:48Z",
-      "createdAt": "2026-12-07T13:13:36Z",
-      "category": "Utilities",
-      "accent": "#f43f5e",
-      "featured": false,
-      "priority": 0,
-      "platforms": [
-        "android"
-      ],
-      "totalDownloads": 14,
-      "hasRelease": true,
-      "latestRelease": {
-        "id": 481605509,
-        "tagName": "v1.0.2",
-        "name": "ChargeFlow v1.0.2",
-        "body": "**Full Changelog**: https://github.com/DALI951/chargeflow/compare/v1.0.1...v1.0.2",
-        "prerelease": false,
-        "publishedAt": "2026-12-14T12:26:12Z",
-        "htmlUrl": "https://github.com/DALI951/chargeflow/releases/tag/v1.0.2",
-        "assets": [
-          {
-            "id": 879565289,
-            "name": "ChargeFlow-v1.0.2.apk",
-            "size": 2600535,
-            "downloadCount": 3,
-            "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.2/ChargeFlow-v1.0.2.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/879565289",
-            "platform": "android",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 879565300,
-            "name": "ChargeFlow-v1.0.2.apk.sha256",
-            "size": 88,
-            "downloadCount": 2,
-            "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.2/ChargeFlow-v1.0.2.apk.sha256",
-            "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/879565300",
-            "platform": "other",
-            "isPrimaryCandidate": false
-          }
-        ]
-      },
-      "releases": [
-        {
-          "id": 481605509,
-          "tagName": "v1.0.2",
-          "name": "ChargeFlow v1.0.2",
-          "body": "**Full Changelog**: https://github.com/DALI951/chargeflow/compare/v1.0.1...v1.0.2",
-          "prerelease": false,
-          "publishedAt": "2026-12-14T12:26:12Z",
-          "htmlUrl": "https://github.com/DALI951/chargeflow/releases/tag/v1.0.2",
-          "assets": [
-            {
-              "id": 879565289,
-              "name": "ChargeFlow-v1.0.2.apk",
-              "size": 2600535,
-              "downloadCount": 3,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.2/ChargeFlow-v1.0.2.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/879565289",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 879565300,
-              "name": "ChargeFlow-v1.0.2.apk.sha256",
-              "size": 88,
-              "downloadCount": 2,
-              "contentType": "application/octet-stream",
-              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.2/ChargeFlow-v1.0.2.apk.sha256",
-              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/879565300",
-              "platform": "other",
-              "isPrimaryCandidate": false
-            }
-          ]
-        },
-        {
-          "id": 480753233,
-          "tagName": "v1.0.1",
-          "name": "ChargeFlow v1.0.1",
-          "body": "**Full Changelog**: https://github.com/DALI951/chargeflow/compare/v1.0.0...v1.0.1",
-          "prerelease": false,
-          "publishedAt": "2026-12-13T19:52:31Z",
-          "htmlUrl": "https://github.com/DALI951/chargeflow/releases/tag/v1.0.1",
-          "assets": [
-            {
-              "id": 876142462,
-              "name": "ChargeFlow-v1.0.1.apk",
-              "size": 2600531,
-              "downloadCount": 2,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.1/ChargeFlow-v1.0.1.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/876142462",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 876142454,
-              "name": "ChargeFlow-v1.0.1.apk.sha256",
-              "size": 88,
-              "downloadCount": 2,
-              "contentType": "application/octet-stream",
-              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.1/ChargeFlow-v1.0.1.apk.sha256",
-              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/876142454",
-              "platform": "other",
-              "isPrimaryCandidate": false
-            }
-          ]
-        },
-        {
-          "id": 472320398,
-          "tagName": "v1.0.0",
-          "name": "ChargeFlow v1.0.0",
-          "body": "## ChargeFlow v1.0.0\n\nFirst public open-source release — **100% free, ad-free, and unlocked**.\n\n### Highlights\n- **Live Battery Telemetry (`Details`)**: Radial gauge, real-time Voltage, Current (OEM µA/mA & polarity normalized), Wattage, Temperature with sparklines, interactive full-screen live metric graphs, battery life estimator, Battery Care guide, and device profile.\n- **Coulomb-Counted Battery Health**: Tracks capacity degradation from real charging sessions (`+15%` min) with an API 35-safe 4-tier design capacity resolver and manual override.\n- **Unlocked Charging Analytics**: Full **Charging Power by Level** (AC / Wireless / USB 0–100% Avg & Peak W bars) and interactive scrubbable **Charging Profile** (charging speed & temperature curve).\n- **OLED Always-On Display (`Design` & AOD)**: **12 Clock styles** (bundled offline OFL fonts + custom LED dot-matrix), **34 animated Speedometer styles**, **11 Battery Details layouts**, **10 Color swatches** (including dynamic gradient) + brightness slider, live **Media Player Controls**, **AOD Notification Icons**, tap-and-hold **Torch & Camera**, burn-in shift, power-saving/dim/hide timers, quiet schedule, double-tap exit, and responsive two-column **landscape charging stand mode**.\n- **13 Home Screen Widgets**: Battery Quick (2×1), Battery Stats (2×2), Battery Full (4×2), 5 single-stat widgets (2×1), and 5 live history / dual-axis graph widgets (4×2 & 4×3) with one-tap pinning.\n- **History & Usage**: Weekly/monthly charge cycle summaries, interactive 7D/1M bar charts, proportional session range bars, CSV export, and midnight-clamped 7-day screen time & app drain breakdown.\n- **Smart Alerts, Localization & In-App Updates**: Charge limit, low battery, and high-temperature alerts (custom system alarm tone, 30s safety cap), dual-cell series battery mode, dark/light/system theme, 6 languages (`en`, `ar`, `fr`, `es`, `de`, `tr`), and built-in GitHub Releases self-updater with SHA-256 verification.\n\n### Verification\n- **Signing certificate SHA-256:** `d12b622f1908d315dd14800300cb608d20563847d2ce717ce8e7d74064330b2b`\n- **APK SHA-256:** included in `ChargeFlow-v1.0.0.apk.sha256` (all future releases are signed with the same persistent key for seamless in-place updates).",
-          "prerelease": false,
-          "publishedAt": "2026-12-07T13:13:58Z",
-          "htmlUrl": "https://github.com/DALI951/chargeflow/releases/tag/v1.0.0",
-          "assets": [
-            {
-              "id": 845645748,
-              "name": "ChargeFlow-v1.0.0.apk",
-              "size": 2600531,
-              "downloadCount": 3,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.0/ChargeFlow-v1.0.0.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/845645748",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 845645750,
-              "name": "ChargeFlow-v1.0.0.apk.sha256",
-              "size": 88,
-              "downloadCount": 2,
-              "contentType": "application/octet-stream",
-              "downloadUrl": "https://github.com/DALI951/chargeflow/releases/download/v1.0.0/ChargeFlow-v1.0.0.apk.sha256",
-              "apiUrl": "https://api.github.com/repos/DALI951/chargeflow/releases/assets/845645750",
-              "platform": "other",
-              "isPrimaryCandidate": false
             }
           ]
         }
@@ -2202,7 +2235,7 @@
         "ios",
         "android"
       ],
-      "totalDownloads": 39,
+      "totalDownloads": 50,
       "hasRelease": true,
       "latestRelease": {
         "id": 480304707,
@@ -2217,7 +2250,7 @@
             "id": 874158699,
             "name": "PinPulse-v5.3-iOS.ipa",
             "size": 43002,
-            "downloadCount": 2,
+            "downloadCount": 6,
             "contentType": "application/octet-stream",
             "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v5.3/PinPulse-v5.3-iOS.ipa",
             "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/874158699",
@@ -2251,7 +2284,7 @@
               "id": 874158699,
               "name": "PinPulse-v5.3-iOS.ipa",
               "size": 43002,
-              "downloadCount": 2,
+              "downloadCount": 6,
               "contentType": "application/octet-stream",
               "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v5.3/PinPulse-v5.3-iOS.ipa",
               "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/874158699",
@@ -2284,7 +2317,7 @@
               "id": 873958054,
               "name": "PinPulse-v5.2-iOS.ipa",
               "size": 43002,
-              "downloadCount": 2,
+              "downloadCount": 5,
               "contentType": "application/octet-stream",
               "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v5.2/PinPulse-v5.2-iOS.ipa",
               "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/873958054",
@@ -2317,7 +2350,7 @@
               "id": 873934636,
               "name": "PinPulse-v5.1-iOS.ipa",
               "size": 43002,
-              "downloadCount": 2,
+              "downloadCount": 4,
               "contentType": "application/octet-stream",
               "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v5.1/PinPulse-v5.1-iOS.ipa",
               "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/873934636",
@@ -2350,7 +2383,7 @@
               "id": 841834953,
               "name": "PinPulse-v5.0-iOS.ipa",
               "size": 43002,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "contentType": "application/octet-stream",
               "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v5.0/PinPulse-v5.0-iOS.ipa",
               "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/841834953",
@@ -2383,7 +2416,7 @@
               "id": 841204326,
               "name": "PinPulse-v4.9-iOS.ipa",
               "size": 43002,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "contentType": "application/octet-stream",
               "downloadUrl": "https://github.com/DALI951/pinpulse-releases/releases/download/v4.9/PinPulse-v4.9-iOS.ipa",
               "apiUrl": "https://api.github.com/repos/DALI951/pinpulse-releases/releases/assets/841204326",
@@ -2771,7 +2804,7 @@
       "htmlUrl": "https://github.com/DALI951/dalihub",
       "homepage": "https://dali951.github.io/dalihub/",
       "hasPages": true,
-      "pushedAt": "2026-12-20T20:50:43Z",
+      "pushedAt": "2026-12-21T02:54:24Z",
       "updatedAt": "2026-12-06T16:14:38Z",
       "createdAt": "2026-12-06T16:14:27Z",
       "category": "Utilities",
@@ -3532,7 +3565,7 @@
         "android",
         "windows"
       ],
-      "totalDownloads": 77,
+      "totalDownloads": 79,
       "hasRelease": true,
       "latestRelease": {
         "id": 470284311,
@@ -3580,7 +3613,7 @@
             "id": 836515573,
             "name": "version.json",
             "size": 1552,
-            "downloadCount": 24,
+            "downloadCount": 26,
             "contentType": "application/json",
             "downloadUrl": "https://github.com/DALI951/aoe3-assistant/releases/download/v2.1.1/version.json",
             "apiUrl": "https://api.github.com/repos/DALI951/aoe3-assistant/releases/assets/836515573",
@@ -3636,7 +3669,7 @@
               "id": 836515573,
               "name": "version.json",
               "size": 1552,
-              "downloadCount": 24,
+              "downloadCount": 26,
               "contentType": "application/json",
               "downloadUrl": "https://github.com/DALI951/aoe3-assistant/releases/download/v2.1.1/version.json",
               "apiUrl": "https://api.github.com/repos/DALI951/aoe3-assistant/releases/assets/836515573",
