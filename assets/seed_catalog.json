@@ -1,23 +1,317 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:05:21.672Z",
+  "generatedAt": "2026-12-22T22:35:19.163Z",
   "owner": {
     "login": "DALI951",
     "name": "Mohamed Ali Othman",
     "bio": "Builder of local-first, privacy-respecting, BYOK AI apps, mobile tools, karaoke engines & focused software.",
     "avatarUrl": "https://avatars.githubusercontent.com/u/111344274?v=4",
     "htmlUrl": "https://github.com/DALI951",
-    "publicRepos": 82
+    "publicRepos": 83
   },
   "stats": {
-    "publicRepos": 82,
-    "releasedApps": 45,
-    "latestBinaryAssets": 100,
-    "totalDownloads": 617,
+    "publicRepos": 83,
+    "releasedApps": 46,
+    "latestBinaryAssets": 102,
+    "totalDownloads": 637,
     "androidApps": 38,
-    "windowsApps": 13
+    "windowsApps": 14
   },
   "apps": [
+    {
+      "id": 1506339531,
+      "name": "ember-player",
+      "fullName": "DALI951/ember-player",
+      "displayName": "Ember Player",
+      "description": "Ember Player - Dark-orange Windows media player with AI watermark removal and automatic anime/series intro skipping",
+      "rawDescription": "Ember Player - Dark-orange Windows media player with AI watermark removal and automatic anime/series intro skipping",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/ember-player",
+      "homepage": "",
+      "hasPages": false,
+      "pushedAt": "2026-12-22T21:40:03Z",
+      "updatedAt": "2026-12-21T23:48:01Z",
+      "createdAt": "2026-12-21T23:47:51Z",
+      "category": "AI & Voice",
+      "accent": "#a78bfa",
+      "featured": false,
+      "priority": 0,
+      "platforms": [
+        "windows"
+      ],
+      "totalDownloads": 12,
+      "hasRelease": true,
+      "latestRelease": {
+        "id": 493579678,
+        "tagName": "v1.2.2",
+        "name": "v1.2.2",
+        "body": "**Full Changelog**: https://github.com/DALI951/ember-player/compare/v1.2.1...v1.2.2",
+        "prerelease": false,
+        "publishedAt": "2026-12-22T21:42:55Z",
+        "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v1.2.2",
+        "assets": [
+          {
+            "id": 924095319,
+            "name": "EmberPlayer-setup.exe",
+            "size": 196861471,
+            "downloadCount": 2,
+            "contentType": "application/x-msdos-program",
+            "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v1.2.2/EmberPlayer-setup.exe",
+            "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/924095319",
+            "platform": "windows",
+            "isPrimaryCandidate": true
+          }
+        ]
+      },
+      "releases": [
+        {
+          "id": 493579678,
+          "tagName": "v1.2.2",
+          "name": "v1.2.2",
+          "body": "**Full Changelog**: https://github.com/DALI951/ember-player/compare/v1.2.1...v1.2.2",
+          "prerelease": false,
+          "publishedAt": "2026-12-22T21:42:55Z",
+          "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v1.2.2",
+          "assets": [
+            {
+              "id": 924095319,
+              "name": "EmberPlayer-setup.exe",
+              "size": 196861471,
+              "downloadCount": 2,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v1.2.2/EmberPlayer-setup.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/924095319",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 493556100,
+          "tagName": "v1.2.1",
+          "name": "v1.2.1",
+          "body": "**Full Changelog**: https://github.com/DALI951/ember-player/compare/v1.2.0...v1.2.1",
+          "prerelease": false,
+          "publishedAt": "2026-12-22T21:22:28Z",
+          "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v1.2.1",
+          "assets": [
+            {
+              "id": 924008237,
+              "name": "EmberPlayer-setup.exe",
+              "size": 196861559,
+              "downloadCount": 3,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v1.2.1/EmberPlayer-setup.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/924008237",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 493477083,
+          "tagName": "v1.2.0",
+          "name": "v1.2.0",
+          "body": "**Full Changelog**: https://github.com/DALI951/ember-player/compare/v1.1.0...v1.2.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-22T20:21:08Z",
+          "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v1.2.0",
+          "assets": [
+            {
+              "id": 923736239,
+              "name": "EmberPlayer-setup.exe",
+              "size": 196860139,
+              "downloadCount": 2,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v1.2.0/EmberPlayer-setup.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/923736239",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 492303643,
+          "tagName": "v1.1.0",
+          "name": "v1.1.0",
+          "body": "**Full Changelog**: https://github.com/DALI951/ember-player/compare/v1.0.0...v1.1.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-22T05:30:23Z",
+          "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v1.1.0",
+          "assets": [
+            {
+              "id": 919758246,
+              "name": "EmberPlayer-setup.exe",
+              "size": 196846617,
+              "downloadCount": 2,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v1.1.0/EmberPlayer-setup.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/919758246",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 492027183,
+          "tagName": "v1.0.0",
+          "name": "v1.0.0",
+          "body": "**Full Changelog**: https://github.com/DALI951/ember-player/commits/v1.0.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-21T23:52:51Z",
+          "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v1.0.0",
+          "assets": [
+            {
+              "id": 918527246,
+              "name": "EmberPlayer-setup.exe",
+              "size": 196840343,
+              "downloadCount": 3,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v1.0.0/EmberPlayer-setup.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/918527246",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1507754762,
+      "name": "session-shield",
+      "fullName": "DALI951/session-shield",
+      "displayName": "Session Shield",
+      "description": "Open-source JavaScript release by DALI951.",
+      "rawDescription": "",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/session-shield",
+      "homepage": "",
+      "hasPages": false,
+      "pushedAt": "2026-12-22T21:32:14Z",
+      "updatedAt": "2026-12-22T22:30:50Z",
+      "createdAt": "2026-12-22T21:20:45Z",
+      "category": "Utilities",
+      "accent": "#f43f5e",
+      "featured": false,
+      "priority": 0,
+      "platforms": [
+        "extension",
+        "windows"
+      ],
+      "totalDownloads": 6,
+      "hasRelease": true,
+      "latestRelease": {
+        "id": 493567810,
+        "tagName": "v1.1.0-2",
+        "name": "SessionShield v1.1.0-2",
+        "body": "### Downloads\n- **`setup.exe`** — Windows installer for SessionShield Desktop (official Chrome/Edge/Brave/Vivaldi/Opera/Firefox DevTools policy locker, Remote Debugging blocker, and Panic Wipe). The companion browser extension is also bundled inside `{app}\\extension`.\n- **`SessionShield-Extension.zip`** — Standalone companion browser extension (unzip and load unpacked via `chrome://extensions` → Developer Mode → Load unpacked).\n\n### Note on existing compromised sessions\nIf someone already copied your session ID, immediately log out of all active sessions on Instagram/other websites, change your password, and enable 2FA.\n",
+        "prerelease": false,
+        "publishedAt": "2026-12-22T21:32:14Z",
+        "htmlUrl": "https://github.com/DALI951/session-shield/releases/tag/v1.1.0-2",
+        "assets": [
+          {
+            "id": 924050098,
+            "name": "SessionShield-Extension.zip",
+            "size": 14847,
+            "downloadCount": 2,
+            "contentType": "application/zip",
+            "downloadUrl": "https://github.com/DALI951/session-shield/releases/download/v1.1.0-2/SessionShield-Extension.zip",
+            "apiUrl": "https://api.github.com/repos/DALI951/session-shield/releases/assets/924050098",
+            "platform": "extension",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 924050097,
+            "name": "setup.exe",
+            "size": 49230077,
+            "downloadCount": 1,
+            "contentType": "application/x-msdos-program",
+            "downloadUrl": "https://github.com/DALI951/session-shield/releases/download/v1.1.0-2/setup.exe",
+            "apiUrl": "https://api.github.com/repos/DALI951/session-shield/releases/assets/924050097",
+            "platform": "windows",
+            "isPrimaryCandidate": true
+          }
+        ]
+      },
+      "releases": [
+        {
+          "id": 493567810,
+          "tagName": "v1.1.0-2",
+          "name": "SessionShield v1.1.0-2",
+          "body": "### Downloads\n- **`setup.exe`** — Windows installer for SessionShield Desktop (official Chrome/Edge/Brave/Vivaldi/Opera/Firefox DevTools policy locker, Remote Debugging blocker, and Panic Wipe). The companion browser extension is also bundled inside `{app}\\extension`.\n- **`SessionShield-Extension.zip`** — Standalone companion browser extension (unzip and load unpacked via `chrome://extensions` → Developer Mode → Load unpacked).\n\n### Note on existing compromised sessions\nIf someone already copied your session ID, immediately log out of all active sessions on Instagram/other websites, change your password, and enable 2FA.\n",
+          "prerelease": false,
+          "publishedAt": "2026-12-22T21:32:14Z",
+          "htmlUrl": "https://github.com/DALI951/session-shield/releases/tag/v1.1.0-2",
+          "assets": [
+            {
+              "id": 924050098,
+              "name": "SessionShield-Extension.zip",
+              "size": 14847,
+              "downloadCount": 2,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/session-shield/releases/download/v1.1.0-2/SessionShield-Extension.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/session-shield/releases/assets/924050098",
+              "platform": "extension",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 924050097,
+              "name": "setup.exe",
+              "size": 49230077,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/session-shield/releases/download/v1.1.0-2/setup.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/session-shield/releases/assets/924050097",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 493556668,
+          "tagName": "v1.0.0-1",
+          "name": "SessionShield v1.0.0-1",
+          "body": "### Downloads\n- **`setup.exe`** — Windows installer for SessionShield Desktop (official Chrome/Edge/Brave/Vivaldi/Opera/Firefox DevTools policy locker, Remote Debugging blocker, and Panic Wipe). The companion browser extension is also bundled inside `{app}\\extension`.\n- **`SessionShield-Extension.zip`** — Standalone companion browser extension (unzip and load unpacked via `chrome://extensions` → Developer Mode → Load unpacked).\n\n### Note on existing compromised sessions\nIf someone already copied your session ID, immediately log out of all active sessions on Instagram/other websites, change your password, and enable 2FA.\n",
+          "prerelease": false,
+          "publishedAt": "2026-12-22T21:22:49Z",
+          "htmlUrl": "https://github.com/DALI951/session-shield/releases/tag/v1.0.0-1",
+          "assets": [
+            {
+              "id": 924010136,
+              "name": "SessionShield-Extension.zip",
+              "size": 11321,
+              "downloadCount": 2,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/session-shield/releases/download/v1.0.0-1/SessionShield-Extension.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/session-shield/releases/assets/924010136",
+              "platform": "extension",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 924010134,
+              "name": "setup.exe",
+              "size": 49236078,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/session-shield/releases/download/v1.0.0-1/setup.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/session-shield/releases/assets/924010134",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": 1488603703,
       "name": "lyricstage-ayoub",
@@ -52,7 +346,7 @@
         "extension",
         "windows"
       ],
-      "totalDownloads": 36,
+      "totalDownloads": 41,
       "hasRelease": true,
       "latestRelease": {
         "id": 492833428,
@@ -67,7 +361,7 @@
             "id": 921606988,
             "name": "lyricstage-android-v2.6.8.apk",
             "size": 94638871,
-            "downloadCount": 1,
+            "downloadCount": 2,
             "contentType": "application/vnd.android.package-archive",
             "downloadUrl": "https://github.com/DALI951/lyricstage-ayoub/releases/download/v2.6.8/lyricstage-android-v2.6.8.apk",
             "apiUrl": "https://api.github.com/repos/DALI951/lyricstage-ayoub/releases/assets/921606988",
@@ -78,7 +372,7 @@
             "id": 921606987,
             "name": "lyricstage-android.apk",
             "size": 94638871,
-            "downloadCount": 2,
+            "downloadCount": 5,
             "contentType": "application/vnd.android.package-archive",
             "downloadUrl": "https://github.com/DALI951/lyricstage-ayoub/releases/download/v2.6.8/lyricstage-android.apk",
             "apiUrl": "https://api.github.com/repos/DALI951/lyricstage-ayoub/releases/assets/921606987",
@@ -155,7 +449,7 @@
             "id": 921610021,
             "name": "SHA256SUMS.txt",
             "size": 731,
-            "downloadCount": 1,
+            "downloadCount": 2,
             "contentType": "text/plain; charset=utf-8",
             "downloadUrl": "https://github.com/DALI951/lyricstage-ayoub/releases/download/v2.6.8/SHA256SUMS.txt",
             "apiUrl": "https://api.github.com/repos/DALI951/lyricstage-ayoub/releases/assets/921610021",
@@ -178,7 +472,7 @@
               "id": 921606988,
               "name": "lyricstage-android-v2.6.8.apk",
               "size": 94638871,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/lyricstage-ayoub/releases/download/v2.6.8/lyricstage-android-v2.6.8.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/lyricstage-ayoub/releases/assets/921606988",
@@ -189,7 +483,7 @@
               "id": 921606987,
               "name": "lyricstage-android.apk",
               "size": 94638871,
-              "downloadCount": 2,
+              "downloadCount": 5,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/lyricstage-ayoub/releases/download/v2.6.8/lyricstage-android.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/lyricstage-ayoub/releases/assets/921606987",
@@ -266,7 +560,7 @@
               "id": 921610021,
               "name": "SHA256SUMS.txt",
               "size": 731,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "contentType": "text/plain; charset=utf-8",
               "downloadUrl": "https://github.com/DALI951/lyricstage-ayoub/releases/download/v2.6.8/SHA256SUMS.txt",
               "apiUrl": "https://api.github.com/repos/DALI951/lyricstage-ayoub/releases/assets/921610021",
@@ -1103,103 +1397,6 @@
       ]
     },
     {
-      "id": 1506339531,
-      "name": "ember-player",
-      "fullName": "DALI951/ember-player",
-      "displayName": "Ember Player",
-      "description": "Ember Player - Dark-orange Windows media player with AI watermark removal and automatic anime/series intro skipping",
-      "rawDescription": "Ember Player - Dark-orange Windows media player with AI watermark removal and automatic anime/series intro skipping",
-      "isPrivate": false,
-      "isArchived": false,
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "htmlUrl": "https://github.com/DALI951/ember-player",
-      "homepage": "",
-      "hasPages": false,
-      "pushedAt": "2026-12-22T05:27:47Z",
-      "updatedAt": "2026-12-21T23:48:01Z",
-      "createdAt": "2026-12-21T23:47:51Z",
-      "category": "AI & Voice",
-      "accent": "#a78bfa",
-      "featured": false,
-      "priority": 0,
-      "platforms": [
-        "windows"
-      ],
-      "totalDownloads": 5,
-      "hasRelease": true,
-      "latestRelease": {
-        "id": 492303643,
-        "tagName": "v1.1.0",
-        "name": "v1.1.0",
-        "body": "**Full Changelog**: https://github.com/DALI951/ember-player/compare/v1.0.0...v1.1.0",
-        "prerelease": false,
-        "publishedAt": "2026-12-22T05:30:23Z",
-        "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v1.1.0",
-        "assets": [
-          {
-            "id": 919758246,
-            "name": "EmberPlayer-setup.exe",
-            "size": 196846617,
-            "downloadCount": 2,
-            "contentType": "application/x-msdos-program",
-            "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v1.1.0/EmberPlayer-setup.exe",
-            "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/919758246",
-            "platform": "windows",
-            "isPrimaryCandidate": true
-          }
-        ]
-      },
-      "releases": [
-        {
-          "id": 492303643,
-          "tagName": "v1.1.0",
-          "name": "v1.1.0",
-          "body": "**Full Changelog**: https://github.com/DALI951/ember-player/compare/v1.0.0...v1.1.0",
-          "prerelease": false,
-          "publishedAt": "2026-12-22T05:30:23Z",
-          "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v1.1.0",
-          "assets": [
-            {
-              "id": 919758246,
-              "name": "EmberPlayer-setup.exe",
-              "size": 196846617,
-              "downloadCount": 2,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v1.1.0/EmberPlayer-setup.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/919758246",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 492027183,
-          "tagName": "v1.0.0",
-          "name": "v1.0.0",
-          "body": "**Full Changelog**: https://github.com/DALI951/ember-player/commits/v1.0.0",
-          "prerelease": false,
-          "publishedAt": "2026-12-21T23:52:51Z",
-          "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v1.0.0",
-          "assets": [
-            {
-              "id": 918527246,
-              "name": "EmberPlayer-setup.exe",
-              "size": 196840343,
-              "downloadCount": 3,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v1.0.0/EmberPlayer-setup.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/918527246",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": 1479873646,
       "name": "daymark",
       "fullName": "DALI951/daymark",
@@ -1225,7 +1422,7 @@
       "platforms": [
         "android"
       ],
-      "totalDownloads": 23,
+      "totalDownloads": 25,
       "hasRelease": true,
       "latestRelease": {
         "id": 491637524,
@@ -1240,7 +1437,7 @@
             "id": 917219487,
             "name": "DayMark-v1.7.1.apk",
             "size": 16553156,
-            "downloadCount": 4,
+            "downloadCount": 6,
             "contentType": "application/vnd.android.package-archive",
             "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.1/DayMark-v1.7.1.apk",
             "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/917219487",
@@ -1263,7 +1460,7 @@
               "id": 917219487,
               "name": "DayMark-v1.7.1.apk",
               "size": 16553156,
-              "downloadCount": 4,
+              "downloadCount": 6,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.1/DayMark-v1.7.1.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/917219487",
@@ -3654,7 +3851,7 @@
       "htmlUrl": "https://github.com/DALI951/dalihub",
       "homepage": "https://dali951.github.io/dalihub/",
       "hasPages": true,
-      "pushedAt": "2026-12-22T04:38:27Z",
+      "pushedAt": "2026-12-22T13:05:22Z",
       "updatedAt": "2026-12-06T16:14:38Z",
       "createdAt": "2026-12-06T16:14:27Z",
       "category": "Utilities",
