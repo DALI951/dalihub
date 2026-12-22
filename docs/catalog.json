@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T23:52:42.231Z",
+  "generatedAt": "2026-12-22T04:38:26.483Z",
   "owner": {
     "login": "DALI951",
     "name": "Mohamed Ali Othman",
@@ -11,13 +11,88 @@
   },
   "stats": {
     "publicRepos": 81,
-    "releasedApps": 43,
-    "latestBinaryAssets": 90,
-    "totalDownloads": 565,
+    "releasedApps": 44,
+    "latestBinaryAssets": 91,
+    "totalDownloads": 567,
     "androidApps": 37,
-    "windowsApps": 11
+    "windowsApps": 12
   },
   "apps": [
+    {
+      "id": 1506339531,
+      "name": "ember-player",
+      "fullName": "DALI951/ember-player",
+      "displayName": "Ember Player",
+      "description": "Ember Player - Dark-orange Windows media player with AI watermark removal and automatic anime/series intro skipping",
+      "rawDescription": "Ember Player - Dark-orange Windows media player with AI watermark removal and automatic anime/series intro skipping",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/ember-player",
+      "homepage": "",
+      "hasPages": false,
+      "pushedAt": "2026-12-21T23:50:38Z",
+      "updatedAt": "2026-12-21T23:48:01Z",
+      "createdAt": "2026-12-21T23:47:51Z",
+      "category": "AI & Voice",
+      "accent": "#a78bfa",
+      "featured": false,
+      "priority": 0,
+      "platforms": [
+        "windows"
+      ],
+      "totalDownloads": 2,
+      "hasRelease": true,
+      "latestRelease": {
+        "id": 492027183,
+        "tagName": "v1.0.0",
+        "name": "v1.0.0",
+        "body": "**Full Changelog**: https://github.com/DALI951/ember-player/commits/v1.0.0",
+        "prerelease": false,
+        "publishedAt": "2026-12-21T23:52:51Z",
+        "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v1.0.0",
+        "assets": [
+          {
+            "id": 918527246,
+            "name": "EmberPlayer-setup.exe",
+            "size": 196840343,
+            "downloadCount": 2,
+            "contentType": "application/x-msdos-program",
+            "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v1.0.0/EmberPlayer-setup.exe",
+            "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/918527246",
+            "platform": "windows",
+            "isPrimaryCandidate": true
+          }
+        ]
+      },
+      "releases": [
+        {
+          "id": 492027183,
+          "tagName": "v1.0.0",
+          "name": "v1.0.0",
+          "body": "**Full Changelog**: https://github.com/DALI951/ember-player/commits/v1.0.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-21T23:52:51Z",
+          "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v1.0.0",
+          "assets": [
+            {
+              "id": 918527246,
+              "name": "EmberPlayer-setup.exe",
+              "size": 196840343,
+              "downloadCount": 2,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v1.0.0/EmberPlayer-setup.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/918527246",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": 1479873646,
       "name": "daymark",
@@ -3001,7 +3076,7 @@
       "htmlUrl": "https://github.com/DALI951/dalihub",
       "homepage": "https://dali951.github.io/dalihub/",
       "hasPages": true,
-      "pushedAt": "2026-12-21T13:41:37Z",
+      "pushedAt": "2026-12-21T23:52:43Z",
       "updatedAt": "2026-12-06T16:14:38Z",
       "createdAt": "2026-12-06T16:14:27Z",
       "category": "Utilities",
@@ -7866,35 +7941,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": 1506339531,
-      "name": "ember-player",
-      "fullName": "DALI951/ember-player",
-      "displayName": "Ember Player",
-      "description": "Ember Player - Dark-orange Windows media player with AI watermark removal and automatic anime/series intro skipping",
-      "rawDescription": "Ember Player - Dark-orange Windows media player with AI watermark removal and automatic anime/series intro skipping",
-      "isPrivate": false,
-      "isArchived": false,
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "htmlUrl": "https://github.com/DALI951/ember-player",
-      "homepage": "",
-      "hasPages": false,
-      "pushedAt": "2026-12-21T23:50:38Z",
-      "updatedAt": "2026-12-21T23:48:01Z",
-      "createdAt": "2026-12-21T23:47:51Z",
-      "category": "AI & Voice",
-      "accent": "#a78bfa",
-      "featured": false,
-      "priority": 0,
-      "platforms": [],
-      "totalDownloads": 0,
-      "hasRelease": false,
-      "latestRelease": null,
-      "releases": []
     },
     {
       "id": 1503578698,
