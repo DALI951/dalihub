@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T03:50:43.367Z",
+  "generatedAt": "2026-12-23T12:48:41.015Z",
   "owner": {
     "login": "DALI951",
     "name": "Mohamed Ali Othman",
@@ -13,7 +13,7 @@
     "publicRepos": 83,
     "releasedApps": 46,
     "latestBinaryAssets": 102,
-    "totalDownloads": 637,
+    "totalDownloads": 642,
     "androidApps": 38,
     "windowsApps": 14
   },
@@ -34,7 +34,7 @@
       "htmlUrl": "https://github.com/DALI951/ember-player",
       "homepage": "",
       "hasPages": false,
-      "pushedAt": "2026-12-22T21:40:03Z",
+      "pushedAt": "2026-12-23T05:42:38Z",
       "updatedAt": "2026-12-21T23:48:01Z",
       "createdAt": "2026-12-21T23:47:51Z",
       "category": "AI & Voice",
@@ -44,31 +44,75 @@
       "platforms": [
         "windows"
       ],
-      "totalDownloads": 12,
+      "totalDownloads": 10,
       "hasRelease": true,
       "latestRelease": {
-        "id": 493579678,
-        "tagName": "v1.2.2",
-        "name": "v1.2.2",
-        "body": "**Full Changelog**: https://github.com/DALI951/ember-player/compare/v1.2.1...v1.2.2",
+        "id": 494075112,
+        "tagName": "v1.2.4",
+        "name": "v1.2.4",
+        "body": "**Full Changelog**: https://github.com/DALI951/ember-player/compare/v1.2.3...v1.2.4",
         "prerelease": false,
-        "publishedAt": "2026-12-22T21:42:55Z",
-        "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v1.2.2",
+        "publishedAt": "2026-12-23T05:45:11Z",
+        "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v1.2.4",
         "assets": [
           {
-            "id": 924095319,
+            "id": 926055292,
             "name": "EmberPlayer-setup.exe",
-            "size": 196861471,
+            "size": 196857322,
             "downloadCount": 2,
             "contentType": "application/x-msdos-program",
-            "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v1.2.2/EmberPlayer-setup.exe",
-            "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/924095319",
+            "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v1.2.4/EmberPlayer-setup.exe",
+            "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/926055292",
             "platform": "windows",
             "isPrimaryCandidate": true
           }
         ]
       },
       "releases": [
+        {
+          "id": 494075112,
+          "tagName": "v1.2.4",
+          "name": "v1.2.4",
+          "body": "**Full Changelog**: https://github.com/DALI951/ember-player/compare/v1.2.3...v1.2.4",
+          "prerelease": false,
+          "publishedAt": "2026-12-23T05:45:11Z",
+          "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v1.2.4",
+          "assets": [
+            {
+              "id": 926055292,
+              "name": "EmberPlayer-setup.exe",
+              "size": 196857322,
+              "downloadCount": 2,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v1.2.4/EmberPlayer-setup.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/926055292",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 494072069,
+          "tagName": "v1.2.3",
+          "name": "v1.2.3",
+          "body": "**Full Changelog**: https://github.com/DALI951/ember-player/compare/v1.2.2...v1.2.3",
+          "prerelease": false,
+          "publishedAt": "2026-12-23T05:41:52Z",
+          "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v1.2.3",
+          "assets": [
+            {
+              "id": 926043119,
+              "name": "EmberPlayer-setup.exe",
+              "size": 196857177,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v1.2.3/EmberPlayer-setup.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/926043119",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
         {
           "id": 493579678,
           "tagName": "v1.2.2",
@@ -130,50 +174,6 @@
               "contentType": "application/x-msdos-program",
               "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v1.2.0/EmberPlayer-setup.exe",
               "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/923736239",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 492303643,
-          "tagName": "v1.1.0",
-          "name": "v1.1.0",
-          "body": "**Full Changelog**: https://github.com/DALI951/ember-player/compare/v1.0.0...v1.1.0",
-          "prerelease": false,
-          "publishedAt": "2026-12-22T05:30:23Z",
-          "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v1.1.0",
-          "assets": [
-            {
-              "id": 919758246,
-              "name": "EmberPlayer-setup.exe",
-              "size": 196846617,
-              "downloadCount": 2,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v1.1.0/EmberPlayer-setup.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/919758246",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 492027183,
-          "tagName": "v1.0.0",
-          "name": "v1.0.0",
-          "body": "**Full Changelog**: https://github.com/DALI951/ember-player/commits/v1.0.0",
-          "prerelease": false,
-          "publishedAt": "2026-12-21T23:52:51Z",
-          "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v1.0.0",
-          "assets": [
-            {
-              "id": 918527246,
-              "name": "EmberPlayer-setup.exe",
-              "size": 196840343,
-              "downloadCount": 3,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v1.0.0/EmberPlayer-setup.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/918527246",
               "platform": "windows",
               "isPrimaryCandidate": true
             }
@@ -346,7 +346,7 @@
         "extension",
         "windows"
       ],
-      "totalDownloads": 41,
+      "totalDownloads": 47,
       "hasRelease": true,
       "latestRelease": {
         "id": 492833428,
@@ -361,7 +361,7 @@
             "id": 921606988,
             "name": "lyricstage-android-v2.6.8.apk",
             "size": 94638871,
-            "downloadCount": 2,
+            "downloadCount": 3,
             "contentType": "application/vnd.android.package-archive",
             "downloadUrl": "https://github.com/DALI951/lyricstage-ayoub/releases/download/v2.6.8/lyricstage-android-v2.6.8.apk",
             "apiUrl": "https://api.github.com/repos/DALI951/lyricstage-ayoub/releases/assets/921606988",
@@ -372,7 +372,7 @@
             "id": 921606987,
             "name": "lyricstage-android.apk",
             "size": 94638871,
-            "downloadCount": 5,
+            "downloadCount": 6,
             "contentType": "application/vnd.android.package-archive",
             "downloadUrl": "https://github.com/DALI951/lyricstage-ayoub/releases/download/v2.6.8/lyricstage-android.apk",
             "apiUrl": "https://api.github.com/repos/DALI951/lyricstage-ayoub/releases/assets/921606987",
@@ -472,7 +472,7 @@
               "id": 921606988,
               "name": "lyricstage-android-v2.6.8.apk",
               "size": 94638871,
-              "downloadCount": 2,
+              "downloadCount": 3,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/lyricstage-ayoub/releases/download/v2.6.8/lyricstage-android-v2.6.8.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/lyricstage-ayoub/releases/assets/921606988",
@@ -483,7 +483,7 @@
               "id": 921606987,
               "name": "lyricstage-android.apk",
               "size": 94638871,
-              "downloadCount": 5,
+              "downloadCount": 6,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/lyricstage-ayoub/releases/download/v2.6.8/lyricstage-android.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/lyricstage-ayoub/releases/assets/921606987",
@@ -582,7 +582,7 @@
               "id": 921306829,
               "name": "lyricstage-android-v2.6.7.apk",
               "size": 94638875,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/lyricstage-ayoub/releases/download/v2.6.7/lyricstage-android-v2.6.7.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/lyricstage-ayoub/releases/assets/921306829",
@@ -593,7 +593,7 @@
               "id": 921306828,
               "name": "lyricstage-android.apk",
               "size": 94638875,
-              "downloadCount": 2,
+              "downloadCount": 3,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/lyricstage-ayoub/releases/download/v2.6.7/lyricstage-android.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/lyricstage-ayoub/releases/assets/921306828",
@@ -692,7 +692,7 @@
               "id": 850954797,
               "name": "lyricstage-android-v2.4.3.apk",
               "size": 66508010,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/lyricstage-ayoub/releases/download/v2.4.3/lyricstage-android-v2.4.3.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/lyricstage-ayoub/releases/assets/850954797",
@@ -703,7 +703,7 @@
               "id": 850954790,
               "name": "lyricstage-android.apk",
               "size": 66508010,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/lyricstage-ayoub/releases/download/v2.4.3/lyricstage-android.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/lyricstage-ayoub/releases/assets/850954790",
@@ -3851,7 +3851,7 @@
       "htmlUrl": "https://github.com/DALI951/dalihub",
       "homepage": "https://dali951.github.io/dalihub/",
       "hasPages": true,
-      "pushedAt": "2026-12-22T22:35:20Z",
+      "pushedAt": "2026-12-23T03:50:44Z",
       "updatedAt": "2026-12-06T16:14:38Z",
       "createdAt": "2026-12-06T16:14:27Z",
       "category": "Utilities",
@@ -4612,7 +4612,7 @@
         "android",
         "windows"
       ],
-      "totalDownloads": 79,
+      "totalDownloads": 80,
       "hasRelease": true,
       "latestRelease": {
         "id": 470284311,
@@ -4660,7 +4660,7 @@
             "id": 836515573,
             "name": "version.json",
             "size": 1552,
-            "downloadCount": 26,
+            "downloadCount": 27,
             "contentType": "application/json",
             "downloadUrl": "https://github.com/DALI951/aoe3-assistant/releases/download/v2.1.1/version.json",
             "apiUrl": "https://api.github.com/repos/DALI951/aoe3-assistant/releases/assets/836515573",
@@ -4716,7 +4716,7 @@
               "id": 836515573,
               "name": "version.json",
               "size": 1552,
-              "downloadCount": 26,
+              "downloadCount": 27,
               "contentType": "application/json",
               "downloadUrl": "https://github.com/DALI951/aoe3-assistant/releases/download/v2.1.1/version.json",
               "apiUrl": "https://api.github.com/repos/DALI951/aoe3-assistant/releases/assets/836515573",
