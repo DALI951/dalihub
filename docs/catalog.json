@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T12:48:41.015Z",
+  "generatedAt": "2026-12-23T22:22:14.110Z",
   "owner": {
     "login": "DALI951",
     "name": "Mohamed Ali Othman",
@@ -13,11 +13,174 @@
     "publicRepos": 83,
     "releasedApps": 46,
     "latestBinaryAssets": 102,
-    "totalDownloads": 642,
+    "totalDownloads": 633,
     "androidApps": 38,
     "windowsApps": 14
   },
   "apps": [
+    {
+      "id": 1479873646,
+      "name": "daymark",
+      "fullName": "DALI951/daymark",
+      "displayName": "DayMark",
+      "description": "Offline-first native Android habit tracker with Jetpack Compose, Room, biometrics & Glance widgets.",
+      "rawDescription": "DayMark - 100% offline-first native Android Habit Tracker built with Jetpack Compose, Room, Biometrics & Glance Widgets",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/daymark",
+      "homepage": "",
+      "hasPages": false,
+      "pushedAt": "2026-12-23T16:35:03Z",
+      "updatedAt": "2026-12-01T21:03:45Z",
+      "createdAt": "2026-12-01T20:57:16Z",
+      "category": "Focus & Habits",
+      "accent": "#34d399",
+      "featured": true,
+      "priority": 86,
+      "platforms": [
+        "android"
+      ],
+      "totalDownloads": 15,
+      "hasRelease": true,
+      "latestRelease": {
+        "id": 494900513,
+        "tagName": "v1.7.8",
+        "name": "DayMark v1.7.8",
+        "body": "## Percentage Progress Fill for Checklist Habits (Web & Android)\n- **Proportional Check-Circle Progress Ring**: Checklist, count, and timer habits now fill the check circle ring proportionally to how much you've completed (e.g., 3/8 checked fills 38% of the ring) instead of all-or-nothing.\n- **Day Progress Ring Ribbon**: Daily progress rings at the top now count fractional completion across checklist and count habits so every step you check off visibly fills today's circle.\n- **Heatmap Shading & Percentage Labels**: Heatmap cells shade proportionally for partially completed days, checklist cards display completion percentages (e.g., `3/8 (38%)`), and the web app Habit Score and PC sidebar progress bar reflect fractional progress.\n",
+        "prerelease": false,
+        "publishedAt": "2026-12-23T16:39:47Z",
+        "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.7.8",
+        "assets": [
+          {
+            "id": 929170134,
+            "name": "DayMark-v1.7.8.apk",
+            "size": 16560681,
+            "downloadCount": 7,
+            "contentType": "application/vnd.android.package-archive",
+            "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.8/DayMark-v1.7.8.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/929170134",
+            "platform": "android",
+            "isPrimaryCandidate": true
+          }
+        ]
+      },
+      "releases": [
+        {
+          "id": 494900513,
+          "tagName": "v1.7.8",
+          "name": "DayMark v1.7.8",
+          "body": "## Percentage Progress Fill for Checklist Habits (Web & Android)\n- **Proportional Check-Circle Progress Ring**: Checklist, count, and timer habits now fill the check circle ring proportionally to how much you've completed (e.g., 3/8 checked fills 38% of the ring) instead of all-or-nothing.\n- **Day Progress Ring Ribbon**: Daily progress rings at the top now count fractional completion across checklist and count habits so every step you check off visibly fills today's circle.\n- **Heatmap Shading & Percentage Labels**: Heatmap cells shade proportionally for partially completed days, checklist cards display completion percentages (e.g., `3/8 (38%)`), and the web app Habit Score and PC sidebar progress bar reflect fractional progress.\n",
+          "prerelease": false,
+          "publishedAt": "2026-12-23T16:39:47Z",
+          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.7.8",
+          "assets": [
+            {
+              "id": 929170134,
+              "name": "DayMark-v1.7.8.apk",
+              "size": 16560681,
+              "downloadCount": 7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.8/DayMark-v1.7.8.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/929170134",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 494825212,
+          "tagName": "v1.7.7",
+          "name": "DayMark v1.7.7",
+          "body": "## Full Color Picker for Categories & Habits\n- **46-Color Palette + Custom Color Picker**: Upgraded Category Add/Edit and Habit Create/Edit modals on the web app with the full 46-color Material palette plus a native custom color picker (`<input type=\"color\">`) so you can pick any exact color.\n- **Version**: Updated web app version to `1.7.7` (`daymark-pwa-v9`).\n",
+          "prerelease": false,
+          "publishedAt": "2026-12-23T15:44:52Z",
+          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.7.7",
+          "assets": [
+            {
+              "id": 928888415,
+              "name": "DayMark-v1.7.7.apk",
+              "size": 16560528,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.7/DayMark-v1.7.7.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/928888415",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 494807412,
+          "tagName": "v1.7.6",
+          "name": "DayMark v1.7.6",
+          "body": "## Two-Way Categories Sync & Web Habit Detail View\n- **Two-Way Categories Sync (Android ↔ Server ↔ Web)**:\n  - Added `dm_categories` table and `dm_habits.category_client_uuid` column (auto-upgraded idempotently via `SchemaUpgrader.php` and documented in `sql/migrations/2026-12-23-categories-sync.sql`).\n  - Upgraded Android Room database `v3 -> v4` (`MIGRATION_3_4`) to preserve all existing local categories (like **Sports**!) and assign stable sync UUIDs.\n  - Updated `SyncManager`, `SyncController`, `ApiModels`, `AuthSessionStore`, `HabitRepository`, and `DayMarkViewModel` for full two-way create/edit/delete/assignment sync of categories.\n  - Added Android-style category filter chips, Settings → **Categories** manager, and a Category selector inside New/Edit Habit on the web app.\n- **Press-Habit Inline Checklist View (Web)**:\n  - Clicking any habit card now opens a **Habit Detail** view showing schedule, category badge, description, cue/trigger, streak stats, and inline interactive checklist items (with live progress bar & Check All / Uncheck All), inline count controls, timer/tick toggle, private note, edit, and archive.\n  - Fixed web app versioning to `1.7.6` (`daymark-pwa-v8`).\n",
+          "prerelease": false,
+          "publishedAt": "2026-12-23T15:32:13Z",
+          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.7.6",
+          "assets": [
+            {
+              "id": 928825483,
+              "name": "DayMark-v1.7.6.apk",
+              "size": 16560535,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.6/DayMark-v1.7.6.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/928825483",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 494786733,
+          "tagName": "v1.7.5",
+          "name": "DayMark v1.7.5",
+          "body": "## Web App Cache Fix & Checklist Check-In\n- **Fixed Stale Cache Bug**: Added `.htaccess` (`Cache-Control: no-cache, must-revalidate` for HTML/CSS/JS/webmanifest), versioned asset URLs (`?v=1.7.5`), and updated `sw.js` (`daymark-pwa-v7` with `cache: 'no-cache'` and `updateViaCache: 'none'`) so browsers and installed PWAs always load the latest build immediately.\n- **Interactive Checklist & Count Check-Ins**: Clicking a checklist habit's check button now opens a live step-by-step checklist modal (with Check All / Uncheck All and instant sync); count habits open a `−` / `+` counter modal.\n- **Version Display**: Updated web app Settings version label to `1.7.5`.\n",
+          "prerelease": false,
+          "publishedAt": "2026-12-23T15:17:45Z",
+          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.7.5",
+          "assets": [
+            {
+              "id": 928750221,
+              "name": "DayMark-v1.7.5.apk",
+              "size": 16553159,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.5/DayMark-v1.7.5.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/928750221",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 494768502,
+          "tagName": "v1.7.4",
+          "name": "DayMark v1.7.4",
+          "body": "## Web App Heatmap Year Pill, Auto-Focus & Full Habit Customization\n- **Year Selector on Heatmaps**: Every habit heatmap now shows the `< 2026 >` year selector pill (matching the Android app) so you can view and switch across years.\n- **Auto-Scroll to Last Submission & Top-Left Layout**: Heatmaps automatically scroll horizontally to focus on each habit's latest submission (or today's date if none yet) so you never need to scroll manually to find your recent progress, and habit cards align cleanly from the top-left.\n- **Full Habit Customization (Create & Edit)**: Upgraded the web Habit creator/editor to match Android's `AddEditHabitScreen` — Title, Description, Build/Quit type, Time of Day (`Anytime`, `Morning`, `Afternoon`, `Evening`), all 4 Schedule modes (`Every Day`, `Specific Days of Week`, `Specific Days of Month` 1–31 grid, `X Days per Week/Month`), all 4 Tracking modes (`Tick`, `Daily Count + Unit`, `Checklist` with dynamic steps, `Focus Timer`), Cue/Trigger, 24 Material Rounded icons, 16 accent color swatches, plus click-any-habit to edit or archive.\n",
+          "prerelease": false,
+          "publishedAt": "2026-12-23T15:05:15Z",
+          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.7.4",
+          "assets": [
+            {
+              "id": 928685522,
+              "name": "DayMark-v1.7.4.apk",
+              "size": 16553149,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.4/DayMark-v1.7.4.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/928685522",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": 1506339531,
       "name": "ember-player",
@@ -1390,169 +1553,6 @@
               "downloadUrl": "https://github.com/DALI951/lyricstageusers/releases/download/v1.1.0/SHA256SUMS.txt",
               "apiUrl": "https://api.github.com/repos/DALI951/lyricstageusers/releases/assets/875035885",
               "platform": "other",
-              "isPrimaryCandidate": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1479873646,
-      "name": "daymark",
-      "fullName": "DALI951/daymark",
-      "displayName": "DayMark",
-      "description": "Offline-first native Android habit tracker with Jetpack Compose, Room, biometrics & Glance widgets.",
-      "rawDescription": "DayMark - 100% offline-first native Android Habit Tracker built with Jetpack Compose, Room, Biometrics & Glance Widgets",
-      "isPrivate": false,
-      "isArchived": false,
-      "language": "Kotlin",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "htmlUrl": "https://github.com/DALI951/daymark",
-      "homepage": "",
-      "hasPages": false,
-      "pushedAt": "2026-12-21T18:16:22Z",
-      "updatedAt": "2026-12-01T21:03:45Z",
-      "createdAt": "2026-12-01T20:57:16Z",
-      "category": "Focus & Habits",
-      "accent": "#34d399",
-      "featured": true,
-      "priority": 86,
-      "platforms": [
-        "android"
-      ],
-      "totalDownloads": 25,
-      "hasRelease": true,
-      "latestRelease": {
-        "id": 491637524,
-        "tagName": "v1.7.1",
-        "name": "DayMark v1.7.1",
-        "body": "## Fixes & Improvements\n- **Reset Today's Check-Ins on Tracking Mode Change**: Switching a challenge's tracking mode (e.g. Tick -> Phone Usage) now automatically resets today's check-ins and recalculates points cleanly\n- **Strict Automatic Phone Usage Mode**: Manual check-ins and uncheck actions are completely disabled for Phone Usage challenges on both Android and Web — screen time is read automatically from your phone\n- **Instant Phone Usage Permission Prompts**: Selecting Phone Usage while editing a challenge, opening a Phone Usage challenge, or viewing the Challenges tab now immediately prompts you to grant Android Usage Access permission\n- **Backend Tracking Mode Persistence**: Fixed tracking mode updates on the challenge edit endpoint so switching to Phone Usage saves reliably without reverting to Tick\n",
-        "prerelease": false,
-        "publishedAt": "2026-12-21T18:12:30Z",
-        "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.7.1",
-        "assets": [
-          {
-            "id": 917219487,
-            "name": "DayMark-v1.7.1.apk",
-            "size": 16553156,
-            "downloadCount": 6,
-            "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.1/DayMark-v1.7.1.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/917219487",
-            "platform": "android",
-            "isPrimaryCandidate": true
-          }
-        ]
-      },
-      "releases": [
-        {
-          "id": 491637524,
-          "tagName": "v1.7.1",
-          "name": "DayMark v1.7.1",
-          "body": "## Fixes & Improvements\n- **Reset Today's Check-Ins on Tracking Mode Change**: Switching a challenge's tracking mode (e.g. Tick -> Phone Usage) now automatically resets today's check-ins and recalculates points cleanly\n- **Strict Automatic Phone Usage Mode**: Manual check-ins and uncheck actions are completely disabled for Phone Usage challenges on both Android and Web — screen time is read automatically from your phone\n- **Instant Phone Usage Permission Prompts**: Selecting Phone Usage while editing a challenge, opening a Phone Usage challenge, or viewing the Challenges tab now immediately prompts you to grant Android Usage Access permission\n- **Backend Tracking Mode Persistence**: Fixed tracking mode updates on the challenge edit endpoint so switching to Phone Usage saves reliably without reverting to Tick\n",
-          "prerelease": false,
-          "publishedAt": "2026-12-21T18:12:30Z",
-          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.7.1",
-          "assets": [
-            {
-              "id": 917219487,
-              "name": "DayMark-v1.7.1.apk",
-              "size": 16553156,
-              "downloadCount": 6,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.1/DayMark-v1.7.1.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/917219487",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 491598621,
-          "tagName": "v1.7.0",
-          "name": "DayMark v1.7.0",
-          "body": "## New Features\n- Automatic Phone Usage Permission Prompt: DayMark now clearly asks for Usage Access whenever you create or open a Phone Usage / Social Media Detox challenge\n- Permanent Special Challenge Modes Library: every monthly special mode (starting with Social Media Detox) stays permanently in your app\n- Midnight Auto-Counted Social Media Detox: tracks all selected apps combined directly from your phone (no manual check-in!) — stay strictly under the combined daily limit and winners are counted automatically at midnight (00:00)\n- Full Challenge Editing: challenge creators can now edit rules, tracked apps, limits, scoring, schedule, duration, and style anytime (only the challenge name stays locked)\n- Remove Unverified Submissions: challenge creators can remove a member's check-in for today if they didn't actually complete it, immediately recalculating ranks & points\n- New Update Notifications: get notified automatically in the background whenever a new DayMark release is ready to install\n",
-          "prerelease": false,
-          "publishedAt": "2026-12-21T17:40:15Z",
-          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.7.0",
-          "assets": [
-            {
-              "id": 917086940,
-              "name": "DayMark-v1.7.0.apk",
-              "size": 16543924,
-              "downloadCount": 4,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.0/DayMark-v1.7.0.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/917086940",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 491424236,
-          "tagName": "v1.6.0",
-          "name": "DayMark v1.6.0",
-          "body": "## New Features\n- Monthly Special Habit Mode: launching with Social Media Detox, tracking real Instagram & TikTok time from your phone — stay under the daily cap to check in and earn the most points for spending the least hours\n- AI-Adaptive Challenge Builder: describe any habit in plain words (even habits not built into DayMark) and let AI automatically configure tracking, limits, and scoring rules\n- Flexible Challenge Scoring Modes: choose Fastest Wins, Most Wins (for build habits), or Least Wins with an optional daily cap (for quit & limit habits)\n- Weekly Challenge Reset & Shareable Profile Trophies: optionally reset group leaderboards every Monday and keep permanent winner awards on your profile\n- Friend Invite Rewards: earn +25 referral points whenever friends join DayMark with your invite code (and +10 bonus points when claiming a friend's code)\n- Fixed habit timelines so unlocked streak achievements and notes stay in permanent, consistent chronological order\n",
-          "prerelease": false,
-          "publishedAt": "2026-12-21T15:28:25Z",
-          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.6.0",
-          "assets": [
-            {
-              "id": 916514835,
-              "name": "DayMark-v1.6.0.apk",
-              "size": 16500466,
-              "downloadCount": 3,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.6.0/DayMark-v1.6.0.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/916514835",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 489986444,
-          "tagName": "v1.5.0",
-          "name": "DayMark v1.5.0",
-          "body": "## New Features\n- Sideways-scrollable full-year & 56-week Habit Grid with optional month labels and top-right year switcher\n- Redesigned cinema-style Share Progress cards (Weekly pills, Monthly bars, Poster / Square / Story PNG export)\n- Shareable Challenge Invite links & Join by Code so friends can jump straight onto your leaderboard\n- 1-tap Feedback & Public Roadmap access right from the Home header to vote on upcoming features\n- Streak milestone celebrations & share prompts\n- Fixed the tutorial/walkthrough screen occasionally reappearing on startup\n",
-          "prerelease": false,
-          "publishedAt": "2026-12-20T12:06:58Z",
-          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.5.0",
-          "assets": [
-            {
-              "id": 910489494,
-              "name": "DayMark-v1.5.0.apk",
-              "size": 16416991,
-              "downloadCount": 10,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.5.0/DayMark-v1.5.0.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/910489494",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 489912548,
-          "tagName": "v1.4.0",
-          "name": "DayMark v1.4.0",
-          "body": "## New Features\r\n- Creator-only challenge editing (title, description, color/icon, check-in hours & end date)\r\n- Scheduled check-in windows for challenges to prevent midnight check-ins\r\n- Improved Feedback & Public Roadmap submission\r\n- Interactive Tour & searchable \"How to Use DayMark\" Guide Hub\r\n- Feedback & Public Roadmap voting right inside the app\r\n- Weekly & Monthly Wrapped Review shareable PNG cards\r\n- Daily Routines runner, Per-Habit Widget Picker & Quick Undo\r\n- Upgraded tactile animations & micro-interactions throughout\r\n",
-          "prerelease": false,
-          "publishedAt": "2026-12-20T10:24:03Z",
-          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.4.0",
-          "assets": [
-            {
-              "id": 910123334,
-              "name": "DayMark-v1.4.0.apk",
-              "size": 16386329,
-              "downloadCount": 2,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.4.0/DayMark-v1.4.0.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/910123334",
-              "platform": "android",
               "isPrimaryCandidate": true
             }
           ]
@@ -3851,7 +3851,7 @@
       "htmlUrl": "https://github.com/DALI951/dalihub",
       "homepage": "https://dali951.github.io/dalihub/",
       "hasPages": true,
-      "pushedAt": "2026-12-23T03:50:44Z",
+      "pushedAt": "2026-12-23T12:48:42Z",
       "updatedAt": "2026-12-06T16:14:38Z",
       "createdAt": "2026-12-06T16:14:27Z",
       "category": "Utilities",
@@ -4254,7 +4254,7 @@
       "platforms": [
         "android"
       ],
-      "totalDownloads": 11,
+      "totalDownloads": 12,
       "hasRelease": true,
       "latestRelease": {
         "id": 471088282,
@@ -4269,7 +4269,7 @@
             "id": 840458113,
             "name": "futureself-open.apk",
             "size": 56205583,
-            "downloadCount": 9,
+            "downloadCount": 10,
             "contentType": "application/vnd.android.package-archive",
             "downloadUrl": "https://github.com/DALI951/futureself-open/releases/download/v1.0.1/futureself-open.apk",
             "apiUrl": "https://api.github.com/repos/DALI951/futureself-open/releases/assets/840458113",
@@ -4292,7 +4292,7 @@
               "id": 840458113,
               "name": "futureself-open.apk",
               "size": 56205583,
-              "downloadCount": 9,
+              "downloadCount": 10,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/futureself-open/releases/download/v1.0.1/futureself-open.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/futureself-open/releases/assets/840458113",
