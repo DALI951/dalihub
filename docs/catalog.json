@@ -1,23 +1,570 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T12:45:15.667Z",
+  "generatedAt": "2026-12-25T22:15:35.203Z",
   "owner": {
     "login": "DALI951",
     "name": "Mohamed Ali Othman",
     "bio": "Builder of local-first, privacy-respecting, BYOK AI apps, mobile tools, karaoke engines & focused software.",
     "avatarUrl": "https://avatars.githubusercontent.com/u/111344274?v=4",
     "htmlUrl": "https://github.com/DALI951",
-    "publicRepos": 83
+    "publicRepos": 84
   },
   "stats": {
-    "publicRepos": 83,
-    "releasedApps": 46,
-    "latestBinaryAssets": 102,
-    "totalDownloads": 676,
-    "androidApps": 38,
+    "publicRepos": 84,
+    "releasedApps": 47,
+    "latestBinaryAssets": 103,
+    "totalDownloads": 699,
+    "androidApps": 39,
     "windowsApps": 14
   },
   "apps": [
+    {
+      "id": 1504759473,
+      "name": "reelstory-studio",
+      "fullName": "DALI951/reelstory-studio",
+      "displayName": "Reelstory Studio",
+      "description": "ReelStory Studio — AI Story-to-Video monorepo (FastAPI + Remotion 4 + Flutter)",
+      "rawDescription": "ReelStory Studio — AI Story-to-Video monorepo (FastAPI + Remotion 4 + Flutter)",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/reelstory-studio",
+      "homepage": "",
+      "hasPages": false,
+      "pushedAt": "2026-12-25T19:22:38Z",
+      "updatedAt": "2026-12-20T20:17:46Z",
+      "createdAt": "2026-12-20T19:38:47Z",
+      "category": "AI & Voice",
+      "accent": "#a78bfa",
+      "featured": false,
+      "priority": 0,
+      "platforms": [
+        "android",
+        "windows"
+      ],
+      "totalDownloads": 26,
+      "hasRelease": true,
+      "latestRelease": {
+        "id": 497651676,
+        "tagName": "v1.2.2",
+        "name": "ReelStory Studio v1.2.2 — All-in-One Windows Setup.exe & Signed Android APK",
+        "body": "**Full Changelog**: https://github.com/DALI951/reelstory-studio/compare/v1.2.1...v1.2.2\n\n**Full Changelog**: https://github.com/DALI951/reelstory-studio/compare/v1.2.1...v1.2.2",
+        "prerelease": false,
+        "publishedAt": "2026-12-25T19:29:05Z",
+        "htmlUrl": "https://github.com/DALI951/reelstory-studio/releases/tag/v1.2.2",
+        "assets": [
+          {
+            "id": 942366647,
+            "name": "app-release.apk",
+            "size": 25017342,
+            "downloadCount": 0,
+            "contentType": "application/vnd.android.package-archive",
+            "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.2/app-release.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/942366647",
+            "platform": "android",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 942373392,
+            "name": "ReelStory-Studio-Setup-v1.2.2.exe",
+            "size": 205112875,
+            "downloadCount": 0,
+            "contentType": "application/x-msdos-program",
+            "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.2/ReelStory-Studio-Setup-v1.2.2.exe",
+            "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/942373392",
+            "platform": "windows",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 942373390,
+            "name": "ReelStory-Studio-Setup.exe",
+            "size": 205112875,
+            "downloadCount": 1,
+            "contentType": "application/x-msdos-program",
+            "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.2/ReelStory-Studio-Setup.exe",
+            "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/942373390",
+            "platform": "windows",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 942373395,
+            "name": "ReelStory-Studio-v1.2.2-windows-x64.zip",
+            "size": 305448940,
+            "downloadCount": 1,
+            "contentType": "application/zip",
+            "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.2/ReelStory-Studio-v1.2.2-windows-x64.zip",
+            "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/942373395",
+            "platform": "windows",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 942366642,
+            "name": "ReelStory-Studio-v1.2.2.apk",
+            "size": 25017342,
+            "downloadCount": 1,
+            "contentType": "application/vnd.android.package-archive",
+            "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.2/ReelStory-Studio-v1.2.2.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/942366642",
+            "platform": "android",
+            "isPrimaryCandidate": true
+          }
+        ]
+      },
+      "releases": [
+        {
+          "id": 497651676,
+          "tagName": "v1.2.2",
+          "name": "ReelStory Studio v1.2.2 — All-in-One Windows Setup.exe & Signed Android APK",
+          "body": "**Full Changelog**: https://github.com/DALI951/reelstory-studio/compare/v1.2.1...v1.2.2\n\n**Full Changelog**: https://github.com/DALI951/reelstory-studio/compare/v1.2.1...v1.2.2",
+          "prerelease": false,
+          "publishedAt": "2026-12-25T19:29:05Z",
+          "htmlUrl": "https://github.com/DALI951/reelstory-studio/releases/tag/v1.2.2",
+          "assets": [
+            {
+              "id": 942366647,
+              "name": "app-release.apk",
+              "size": 25017342,
+              "downloadCount": 0,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.2/app-release.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/942366647",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 942373392,
+              "name": "ReelStory-Studio-Setup-v1.2.2.exe",
+              "size": 205112875,
+              "downloadCount": 0,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.2/ReelStory-Studio-Setup-v1.2.2.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/942373392",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 942373390,
+              "name": "ReelStory-Studio-Setup.exe",
+              "size": 205112875,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.2/ReelStory-Studio-Setup.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/942373390",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 942373395,
+              "name": "ReelStory-Studio-v1.2.2-windows-x64.zip",
+              "size": 305448940,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.2/ReelStory-Studio-v1.2.2-windows-x64.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/942373395",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 942366642,
+              "name": "ReelStory-Studio-v1.2.2.apk",
+              "size": 25017342,
+              "downloadCount": 1,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.2/ReelStory-Studio-v1.2.2.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/942366642",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 497639805,
+          "tagName": "v1.2.1",
+          "name": "ReelStory Studio v1.2.1 — All-in-One Windows Setup.exe & Signed Android APK",
+          "body": "**Full Changelog**: https://github.com/DALI951/reelstory-studio/compare/v1.2.0...v1.2.1\n\n**Full Changelog**: https://github.com/DALI951/reelstory-studio/compare/v1.2.0...v1.2.1",
+          "prerelease": false,
+          "publishedAt": "2026-12-25T19:13:26Z",
+          "htmlUrl": "https://github.com/DALI951/reelstory-studio/releases/tag/v1.2.1",
+          "assets": [
+            {
+              "id": 942301730,
+              "name": "app-release.apk",
+              "size": 25017334,
+              "downloadCount": 1,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.1/app-release.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/942301730",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 942316343,
+              "name": "ReelStory-Studio-Setup-v1.2.1.exe",
+              "size": 205113592,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.1/ReelStory-Studio-Setup-v1.2.1.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/942316343",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 942316341,
+              "name": "ReelStory-Studio-Setup.exe",
+              "size": 205113592,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.1/ReelStory-Studio-Setup.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/942316341",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 942316345,
+              "name": "ReelStory-Studio-v1.2.1-windows-x64.zip",
+              "size": 305448874,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.1/ReelStory-Studio-v1.2.1-windows-x64.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/942316345",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 942301734,
+              "name": "ReelStory-Studio-v1.2.1.apk",
+              "size": 25017334,
+              "downloadCount": 0,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.1/ReelStory-Studio-v1.2.1.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/942301734",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 490406819,
+          "tagName": "v1.2.0",
+          "name": "ReelStory Studio v1.2.0 — All-in-One Windows Setup.exe & Signed Android APK",
+          "body": "**Full Changelog**: https://github.com/DALI951/reelstory-studio/compare/v1.1.0...v1.2.0\n\n**Full Changelog**: https://github.com/DALI951/reelstory-studio/compare/v1.1.0...v1.2.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-20T21:06:22Z",
+          "htmlUrl": "https://github.com/DALI951/reelstory-studio/releases/tag/v1.2.0",
+          "assets": [
+            {
+              "id": 912557681,
+              "name": "app-release.apk",
+              "size": 25017344,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.0/app-release.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912557681",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 912562254,
+              "name": "ReelStory-Studio-Setup-v1.2.0.exe",
+              "size": 204024393,
+              "downloadCount": 3,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.0/ReelStory-Studio-Setup-v1.2.0.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912562254",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 912562257,
+              "name": "ReelStory-Studio-Setup.exe",
+              "size": 204024393,
+              "downloadCount": 0,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.0/ReelStory-Studio-Setup.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912562257",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 912562256,
+              "name": "ReelStory-Studio-v1.2.0-windows-x64.zip",
+              "size": 304094324,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.0/ReelStory-Studio-v1.2.0-windows-x64.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912562256",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 912557682,
+              "name": "ReelStory-Studio-v1.2.0.apk",
+              "size": 25017344,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.0/ReelStory-Studio-v1.2.0.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912557682",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 490387337,
+          "tagName": "v1.1.0",
+          "name": "ReelStory Studio v1.1.0 — Windows Setup.exe & Android APK",
+          "body": "**Full Changelog**: https://github.com/DALI951/reelstory-studio/compare/v1.0.0...v1.1.0\n\n**Full Changelog**: https://github.com/DALI951/reelstory-studio/compare/v1.0.0...v1.1.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-20T20:39:22Z",
+          "htmlUrl": "https://github.com/DALI951/reelstory-studio/releases/tag/v1.1.0",
+          "assets": [
+            {
+              "id": 912478153,
+              "name": "app-release.apk",
+              "size": 25012545,
+              "downloadCount": 1,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.1.0/app-release.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912478153",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 912466346,
+              "name": "ReelStory-Studio-Setup-v1.1.0.exe",
+              "size": 12150269,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.1.0/ReelStory-Studio-Setup-v1.1.0.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912466346",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 912466345,
+              "name": "ReelStory-Studio-Setup.exe",
+              "size": 12150269,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.1.0/ReelStory-Studio-Setup.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912466345",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 912466344,
+              "name": "ReelStory-Studio-v1.1.0-windows-x64.zip",
+              "size": 13407640,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.1.0/ReelStory-Studio-v1.1.0-windows-x64.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912466344",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 912478152,
+              "name": "ReelStory-Studio-v1.1.0.apk",
+              "size": 25012545,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.1.0/ReelStory-Studio-v1.1.0.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912478152",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 490371758,
+          "tagName": "v1.0.0",
+          "name": "ReelStory Studio v1.0.0 — Windows Setup.exe & Android APK",
+          "body": "**Full Changelog**: https://github.com/DALI951/reelstory-studio/commits/v1.0.0\n\n**Full Changelog**: https://github.com/DALI951/reelstory-studio/commits/v1.0.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-20T20:18:36Z",
+          "htmlUrl": "https://github.com/DALI951/reelstory-studio/releases/tag/v1.0.0",
+          "assets": [
+            {
+              "id": 912405046,
+              "name": "app-release.apk",
+              "size": 23540729,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.0.0/app-release.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912405046",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 912391359,
+              "name": "ReelStory-Studio-Setup-v1.0.0.exe",
+              "size": 10537522,
+              "downloadCount": 2,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.0.0/ReelStory-Studio-Setup-v1.0.0.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912391359",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 912391363,
+              "name": "ReelStory-Studio-Setup.exe",
+              "size": 10537522,
+              "downloadCount": 0,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.0.0/ReelStory-Studio-Setup.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912391363",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 912391362,
+              "name": "ReelStory-Studio-v1.0.0-windows-x64.zip",
+              "size": 12014836,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.0.0/ReelStory-Studio-v1.0.0-windows-x64.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912391362",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 912405047,
+              "name": "ReelStory-Studio-v1.0.0.apk",
+              "size": 23540729,
+              "downloadCount": 0,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.0.0/ReelStory-Studio-v1.0.0.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912405047",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1511450265,
+      "name": "solo-system",
+      "fullName": "DALI951/solo-system",
+      "displayName": "Solo System",
+      "description": "Solo System — AI-assisted bodyweight & calisthenics Android app with sculpted 3D anatomy, Layout 02 callouts, friend challenges & background auto-updater",
+      "rawDescription": "Solo System — AI-assisted bodyweight & calisthenics Android app with sculpted 3D anatomy, Layout 02 callouts, friend challenges & background auto-updater",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/solo-system",
+      "homepage": "",
+      "hasPages": false,
+      "pushedAt": "2026-12-25T17:00:03Z",
+      "updatedAt": "2026-12-25T17:41:14Z",
+      "createdAt": "2026-12-25T14:12:53Z",
+      "category": "AI & Voice",
+      "accent": "#a78bfa",
+      "featured": false,
+      "priority": 0,
+      "platforms": [
+        "android"
+      ],
+      "totalDownloads": 12,
+      "hasRelease": true,
+      "latestRelease": {
+        "id": 497531864,
+        "tagName": "v1.2.0",
+        "name": "Solo System v1.2.0",
+        "body": "## Solo System v1.2.0 (Android APK)\n- **Google Sign-In + Fixed Auth Flow**: 1-tap `Continue with Google` signed with a permanent release certificate, plus smart `Sign In` / `Create Account` switching when an email already exists\n- **Cinema-Grade 20-Muscle 3D Anatomy Engine**: Re-sculpted high-definition anatomical mesh with 20 distinct striated muscle groups (Upper/Lower Chest, Front/Side/Rear Delts, Traps, Lats, Mid Back, Lower Back, Biceps, Triceps, Forearms, Upper/Lower Abs, Obliques, Serratus, Glutes, Quads, Hamstrings, Calves), Solo Leveling holographic fiber energy waves, and Tactical Compression Suit + Anatomy X-Ray toggle (zero photo upload required)\n- **Biomechanical Per-Exercise 3D Animations**: Every single exercise has its own accurate 3D skeletal movement & matching 2D schematic — Standard Push-Ups, Incline Push-Ups, Diamond Push-Ups, Pike Push-Ups, Bench/Bar Dips, Pull-Ups, Chin-Ups, Inverted Rows, Towel/Dumbbell Bicep Curls, Bodyweight Squats, Bulgarian Split Squats, Lunges, Glute Bridges, Calf Raises, Forearm Plank, Side Plank, Leg Raises, and Superman Extensions — with live concentric muscle-glow surges and auto-framed coaching camera\n- **Real Cloud Social & Background Auto-Updater**: Live Firebase Friends, Monthly/Yearly Challenges, PR Breakthrough alerts, and Android Foreground Service APK updates\n",
+        "prerelease": false,
+        "publishedAt": "2026-12-25T17:00:04Z",
+        "htmlUrl": "https://github.com/DALI951/solo-system/releases/tag/v1.2.0",
+        "assets": [
+          {
+            "id": 941716109,
+            "name": "SoloSystem-v1.2.0-android.apk",
+            "size": 61065784,
+            "downloadCount": 7,
+            "contentType": "application/vnd.android.package-archive",
+            "downloadUrl": "https://github.com/DALI951/solo-system/releases/download/v1.2.0/SoloSystem-v1.2.0-android.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/solo-system/releases/assets/941716109",
+            "platform": "android",
+            "isPrimaryCandidate": true
+          }
+        ]
+      },
+      "releases": [
+        {
+          "id": 497531864,
+          "tagName": "v1.2.0",
+          "name": "Solo System v1.2.0",
+          "body": "## Solo System v1.2.0 (Android APK)\n- **Google Sign-In + Fixed Auth Flow**: 1-tap `Continue with Google` signed with a permanent release certificate, plus smart `Sign In` / `Create Account` switching when an email already exists\n- **Cinema-Grade 20-Muscle 3D Anatomy Engine**: Re-sculpted high-definition anatomical mesh with 20 distinct striated muscle groups (Upper/Lower Chest, Front/Side/Rear Delts, Traps, Lats, Mid Back, Lower Back, Biceps, Triceps, Forearms, Upper/Lower Abs, Obliques, Serratus, Glutes, Quads, Hamstrings, Calves), Solo Leveling holographic fiber energy waves, and Tactical Compression Suit + Anatomy X-Ray toggle (zero photo upload required)\n- **Biomechanical Per-Exercise 3D Animations**: Every single exercise has its own accurate 3D skeletal movement & matching 2D schematic — Standard Push-Ups, Incline Push-Ups, Diamond Push-Ups, Pike Push-Ups, Bench/Bar Dips, Pull-Ups, Chin-Ups, Inverted Rows, Towel/Dumbbell Bicep Curls, Bodyweight Squats, Bulgarian Split Squats, Lunges, Glute Bridges, Calf Raises, Forearm Plank, Side Plank, Leg Raises, and Superman Extensions — with live concentric muscle-glow surges and auto-framed coaching camera\n- **Real Cloud Social & Background Auto-Updater**: Live Firebase Friends, Monthly/Yearly Challenges, PR Breakthrough alerts, and Android Foreground Service APK updates\n",
+          "prerelease": false,
+          "publishedAt": "2026-12-25T17:00:04Z",
+          "htmlUrl": "https://github.com/DALI951/solo-system/releases/tag/v1.2.0",
+          "assets": [
+            {
+              "id": 941716109,
+              "name": "SoloSystem-v1.2.0-android.apk",
+              "size": 61065784,
+              "downloadCount": 7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/solo-system/releases/download/v1.2.0/SoloSystem-v1.2.0-android.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/solo-system/releases/assets/941716109",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 497444834,
+          "tagName": "v1.1.0",
+          "name": "Solo System v1.1.0",
+          "body": "## Solo System v1.1.0 (Android APK)\n- **Custom Branded App Icon**: Adaptive Solo System obsidian/cyan/violet crest across all Android densities\n- **Clothed 3D Body Default + Shirt / Shirtless Toggle**: Sleek dark athletic compression shirt & shorts with holographic cyan target muscle projection (plus 1-tap `SHIRT ON` / `SHIRTLESS` / `MY 3D` switch)\n- **Real 4-Photo Silhouette Fit & Photo UV Projection**: Analyzes your captured Front/Back photos on-device to fit proportions and project your actual face & outfit onto the 3D mesh (plus optional Tripo3D key support)\n- **Real Firebase Auth & Cloud Firestore (Zero Preset Data)**: Full Sign Up, Sign In, Password Reset, unique Friend Codes (`SL-XXXXXX`), real friend requests, live Monthly/Yearly Challenges with shareable Invite Codes (`CH-XXXXXX`), and live Friend PR Breakthrough alerts\n- **Background In-App Auto-Updater**: Android Foreground Service APK downloads with progress/completion notifications, concurrency locks, and Stop/Cancel cleanup\n",
+          "prerelease": false,
+          "publishedAt": "2026-12-25T15:18:07Z",
+          "htmlUrl": "https://github.com/DALI951/solo-system/releases/tag/v1.1.0",
+          "assets": [
+            {
+              "id": 941265803,
+              "name": "SoloSystem-v1.1.0-android.apk",
+              "size": 61372596,
+              "downloadCount": 4,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/solo-system/releases/download/v1.1.0/SoloSystem-v1.1.0-android.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/solo-system/releases/assets/941265803",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 497395762,
+          "tagName": "v1.0.0",
+          "name": "Solo System v1.0.0",
+          "body": "## Solo System v1.0.0 (Android APK)\n- **Flagship Layout 02 (Floating Callout Radar)** with organic sculpted 3D anatomical body & live 3D-tracked Front/Back muscle callouts\n- **Smart Full Intake + Auto-Scaling Awakening Max Test + 4-Side Body Scan** (clothed-photo friendly)\n- **Active Workout 3D/2D Demos** with GPU-skinned Push-Ups, Squats, Pull-Ups & Plank, rest timer, and Monthly / 3× Easy AI PR Trials\n- **Monthly & Yearly Friend Challenges** (Total Volume, Peak PR, Most Improved %) + minimal PR breakthrough alerts\n- **Background In-App Auto-Updater**: Foreground Service APK downloads with progress/completion notifications, concurrency locks, and Stop/Cancel cleanup\n",
+          "prerelease": false,
+          "publishedAt": "2026-12-25T14:19:45Z",
+          "htmlUrl": "https://github.com/DALI951/solo-system/releases/tag/v1.0.0",
+          "assets": [
+            {
+              "id": 941209228,
+              "name": "SoloSystem-v1.0.0-android.apk",
+              "size": 56204287,
+              "downloadCount": 1,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/solo-system/releases/download/v1.0.0/SoloSystem-v1.0.0-android.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/solo-system/releases/assets/941209228",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": 1479873646,
       "name": "daymark",
@@ -1953,302 +2500,6 @@
       ]
     },
     {
-      "id": 1504759473,
-      "name": "reelstory-studio",
-      "fullName": "DALI951/reelstory-studio",
-      "displayName": "Reelstory Studio",
-      "description": "ReelStory Studio — AI Story-to-Video monorepo (FastAPI + Remotion 4 + Flutter)",
-      "rawDescription": "ReelStory Studio — AI Story-to-Video monorepo (FastAPI + Remotion 4 + Flutter)",
-      "isPrivate": false,
-      "isArchived": false,
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "htmlUrl": "https://github.com/DALI951/reelstory-studio",
-      "homepage": "",
-      "hasPages": false,
-      "pushedAt": "2026-12-20T21:00:32Z",
-      "updatedAt": "2026-12-20T20:17:46Z",
-      "createdAt": "2026-12-20T19:38:47Z",
-      "category": "AI & Voice",
-      "accent": "#a78bfa",
-      "featured": false,
-      "priority": 0,
-      "platforms": [
-        "android",
-        "windows"
-      ],
-      "totalDownloads": 18,
-      "hasRelease": true,
-      "latestRelease": {
-        "id": 490406819,
-        "tagName": "v1.2.0",
-        "name": "ReelStory Studio v1.2.0 — All-in-One Windows Setup.exe & Signed Android APK",
-        "body": "**Full Changelog**: https://github.com/DALI951/reelstory-studio/compare/v1.1.0...v1.2.0\n\n**Full Changelog**: https://github.com/DALI951/reelstory-studio/compare/v1.1.0...v1.2.0",
-        "prerelease": false,
-        "publishedAt": "2026-12-20T21:06:22Z",
-        "htmlUrl": "https://github.com/DALI951/reelstory-studio/releases/tag/v1.2.0",
-        "assets": [
-          {
-            "id": 912557681,
-            "name": "app-release.apk",
-            "size": 25017344,
-            "downloadCount": 2,
-            "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.0/app-release.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912557681",
-            "platform": "android",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 912562254,
-            "name": "ReelStory-Studio-Setup-v1.2.0.exe",
-            "size": 204024393,
-            "downloadCount": 2,
-            "contentType": "application/x-msdos-program",
-            "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.0/ReelStory-Studio-Setup-v1.2.0.exe",
-            "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912562254",
-            "platform": "windows",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 912562257,
-            "name": "ReelStory-Studio-Setup.exe",
-            "size": 204024393,
-            "downloadCount": 0,
-            "contentType": "application/x-msdos-program",
-            "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.0/ReelStory-Studio-Setup.exe",
-            "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912562257",
-            "platform": "windows",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 912562256,
-            "name": "ReelStory-Studio-v1.2.0-windows-x64.zip",
-            "size": 304094324,
-            "downloadCount": 1,
-            "contentType": "application/zip",
-            "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.0/ReelStory-Studio-v1.2.0-windows-x64.zip",
-            "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912562256",
-            "platform": "windows",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 912557682,
-            "name": "ReelStory-Studio-v1.2.0.apk",
-            "size": 25017344,
-            "downloadCount": 2,
-            "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.0/ReelStory-Studio-v1.2.0.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912557682",
-            "platform": "android",
-            "isPrimaryCandidate": true
-          }
-        ]
-      },
-      "releases": [
-        {
-          "id": 490406819,
-          "tagName": "v1.2.0",
-          "name": "ReelStory Studio v1.2.0 — All-in-One Windows Setup.exe & Signed Android APK",
-          "body": "**Full Changelog**: https://github.com/DALI951/reelstory-studio/compare/v1.1.0...v1.2.0\n\n**Full Changelog**: https://github.com/DALI951/reelstory-studio/compare/v1.1.0...v1.2.0",
-          "prerelease": false,
-          "publishedAt": "2026-12-20T21:06:22Z",
-          "htmlUrl": "https://github.com/DALI951/reelstory-studio/releases/tag/v1.2.0",
-          "assets": [
-            {
-              "id": 912557681,
-              "name": "app-release.apk",
-              "size": 25017344,
-              "downloadCount": 2,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.0/app-release.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912557681",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 912562254,
-              "name": "ReelStory-Studio-Setup-v1.2.0.exe",
-              "size": 204024393,
-              "downloadCount": 2,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.0/ReelStory-Studio-Setup-v1.2.0.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912562254",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 912562257,
-              "name": "ReelStory-Studio-Setup.exe",
-              "size": 204024393,
-              "downloadCount": 0,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.0/ReelStory-Studio-Setup.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912562257",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 912562256,
-              "name": "ReelStory-Studio-v1.2.0-windows-x64.zip",
-              "size": 304094324,
-              "downloadCount": 1,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.0/ReelStory-Studio-v1.2.0-windows-x64.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912562256",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 912557682,
-              "name": "ReelStory-Studio-v1.2.0.apk",
-              "size": 25017344,
-              "downloadCount": 2,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.0/ReelStory-Studio-v1.2.0.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912557682",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 490387337,
-          "tagName": "v1.1.0",
-          "name": "ReelStory Studio v1.1.0 — Windows Setup.exe & Android APK",
-          "body": "**Full Changelog**: https://github.com/DALI951/reelstory-studio/compare/v1.0.0...v1.1.0\n\n**Full Changelog**: https://github.com/DALI951/reelstory-studio/compare/v1.0.0...v1.1.0",
-          "prerelease": false,
-          "publishedAt": "2026-12-20T20:39:22Z",
-          "htmlUrl": "https://github.com/DALI951/reelstory-studio/releases/tag/v1.1.0",
-          "assets": [
-            {
-              "id": 912478153,
-              "name": "app-release.apk",
-              "size": 25012545,
-              "downloadCount": 1,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.1.0/app-release.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912478153",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 912466346,
-              "name": "ReelStory-Studio-Setup-v1.1.0.exe",
-              "size": 12150269,
-              "downloadCount": 1,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.1.0/ReelStory-Studio-Setup-v1.1.0.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912466346",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 912466345,
-              "name": "ReelStory-Studio-Setup.exe",
-              "size": 12150269,
-              "downloadCount": 1,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.1.0/ReelStory-Studio-Setup.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912466345",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 912466344,
-              "name": "ReelStory-Studio-v1.1.0-windows-x64.zip",
-              "size": 13407640,
-              "downloadCount": 1,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.1.0/ReelStory-Studio-v1.1.0-windows-x64.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912466344",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 912478152,
-              "name": "ReelStory-Studio-v1.1.0.apk",
-              "size": 25012545,
-              "downloadCount": 2,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.1.0/ReelStory-Studio-v1.1.0.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912478152",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 490371758,
-          "tagName": "v1.0.0",
-          "name": "ReelStory Studio v1.0.0 — Windows Setup.exe & Android APK",
-          "body": "**Full Changelog**: https://github.com/DALI951/reelstory-studio/commits/v1.0.0\n\n**Full Changelog**: https://github.com/DALI951/reelstory-studio/commits/v1.0.0",
-          "prerelease": false,
-          "publishedAt": "2026-12-20T20:18:36Z",
-          "htmlUrl": "https://github.com/DALI951/reelstory-studio/releases/tag/v1.0.0",
-          "assets": [
-            {
-              "id": 912405046,
-              "name": "app-release.apk",
-              "size": 23540729,
-              "downloadCount": 2,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.0.0/app-release.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912405046",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 912391359,
-              "name": "ReelStory-Studio-Setup-v1.0.0.exe",
-              "size": 10537522,
-              "downloadCount": 2,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.0.0/ReelStory-Studio-Setup-v1.0.0.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912391359",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 912391363,
-              "name": "ReelStory-Studio-Setup.exe",
-              "size": 10537522,
-              "downloadCount": 0,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.0.0/ReelStory-Studio-Setup.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912391363",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 912391362,
-              "name": "ReelStory-Studio-v1.0.0-windows-x64.zip",
-              "size": 12014836,
-              "downloadCount": 1,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.0.0/ReelStory-Studio-v1.0.0-windows-x64.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912391362",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 912405047,
-              "name": "ReelStory-Studio-v1.0.0.apk",
-              "size": 23540729,
-              "downloadCount": 0,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.0.0/ReelStory-Studio-v1.0.0.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/912405047",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": 1485963336,
       "name": "lyricstage",
       "fullName": "DALI951/lyricstage",
@@ -3851,7 +4102,7 @@
       "htmlUrl": "https://github.com/DALI951/dalihub",
       "homepage": "https://dali951.github.io/dalihub/",
       "hasPages": true,
-      "pushedAt": "2026-12-25T03:40:12Z",
+      "pushedAt": "2026-12-25T12:45:16Z",
       "updatedAt": "2026-12-06T16:14:38Z",
       "createdAt": "2026-12-06T16:14:27Z",
       "category": "Utilities",
@@ -3862,7 +4113,7 @@
         "android",
         "windows"
       ],
-      "totalDownloads": 6,
+      "totalDownloads": 7,
       "hasRelease": true,
       "latestRelease": {
         "id": 471343926,
@@ -3877,7 +4128,7 @@
             "id": 841667618,
             "name": "dalihub-android.apk",
             "size": 58741447,
-            "downloadCount": 2,
+            "downloadCount": 3,
             "contentType": "application/vnd.android.package-archive",
             "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-android.apk",
             "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667618",
@@ -3944,7 +4195,7 @@
               "id": 841667618,
               "name": "dalihub-android.apk",
               "size": 58741447,
-              "downloadCount": 2,
+              "downloadCount": 3,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-android.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667618",
@@ -4612,7 +4863,7 @@
         "android",
         "windows"
       ],
-      "totalDownloads": 81,
+      "totalDownloads": 83,
       "hasRelease": true,
       "latestRelease": {
         "id": 470284311,
@@ -4627,7 +4878,7 @@
             "id": 836515610,
             "name": "AoE3Assistant.apk",
             "size": 29214,
-            "downloadCount": 3,
+            "downloadCount": 4,
             "contentType": "application/vnd.android.package-archive",
             "downloadUrl": "https://github.com/DALI951/aoe3-assistant/releases/download/v2.1.1/AoE3Assistant.apk",
             "apiUrl": "https://api.github.com/repos/DALI951/aoe3-assistant/releases/assets/836515610",
@@ -4660,7 +4911,7 @@
             "id": 836515573,
             "name": "version.json",
             "size": 1552,
-            "downloadCount": 28,
+            "downloadCount": 29,
             "contentType": "application/json",
             "downloadUrl": "https://github.com/DALI951/aoe3-assistant/releases/download/v2.1.1/version.json",
             "apiUrl": "https://api.github.com/repos/DALI951/aoe3-assistant/releases/assets/836515573",
@@ -4683,7 +4934,7 @@
               "id": 836515610,
               "name": "AoE3Assistant.apk",
               "size": 29214,
-              "downloadCount": 3,
+              "downloadCount": 4,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/aoe3-assistant/releases/download/v2.1.1/AoE3Assistant.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/aoe3-assistant/releases/assets/836515610",
@@ -4716,7 +4967,7 @@
               "id": 836515573,
               "name": "version.json",
               "size": 1552,
-              "downloadCount": 28,
+              "downloadCount": 29,
               "contentType": "application/json",
               "downloadUrl": "https://github.com/DALI951/aoe3-assistant/releases/download/v2.1.1/version.json",
               "apiUrl": "https://api.github.com/repos/DALI951/aoe3-assistant/releases/assets/836515573",
