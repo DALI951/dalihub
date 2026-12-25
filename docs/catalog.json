@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T03:40:11.320Z",
+  "generatedAt": "2026-12-25T12:45:15.667Z",
   "owner": {
     "login": "DALI951",
     "name": "Mohamed Ali Othman",
@@ -13,7 +13,7 @@
     "publicRepos": 83,
     "releasedApps": 46,
     "latestBinaryAssets": 102,
-    "totalDownloads": 666,
+    "totalDownloads": 676,
     "androidApps": 38,
     "windowsApps": 14
   },
@@ -44,7 +44,7 @@
       "platforms": [
         "android"
       ],
-      "totalDownloads": 17,
+      "totalDownloads": 19,
       "hasRelease": true,
       "latestRelease": {
         "id": 494900513,
@@ -59,7 +59,7 @@
             "id": 929170134,
             "name": "DayMark-v1.7.8.apk",
             "size": 16560681,
-            "downloadCount": 9,
+            "downloadCount": 11,
             "contentType": "application/vnd.android.package-archive",
             "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.8/DayMark-v1.7.8.apk",
             "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/929170134",
@@ -82,7 +82,7 @@
               "id": 929170134,
               "name": "DayMark-v1.7.8.apk",
               "size": 16560681,
-              "downloadCount": 9,
+              "downloadCount": 11,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.8/DayMark-v1.7.8.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/929170134",
@@ -3851,7 +3851,7 @@
       "htmlUrl": "https://github.com/DALI951/dalihub",
       "homepage": "https://dali951.github.io/dalihub/",
       "hasPages": true,
-      "pushedAt": "2026-12-24T22:17:35Z",
+      "pushedAt": "2026-12-25T03:40:12Z",
       "updatedAt": "2026-12-06T16:14:38Z",
       "createdAt": "2026-12-06T16:14:27Z",
       "category": "Utilities",
@@ -4612,7 +4612,7 @@
         "android",
         "windows"
       ],
-      "totalDownloads": 80,
+      "totalDownloads": 81,
       "hasRelease": true,
       "latestRelease": {
         "id": 470284311,
@@ -4660,7 +4660,7 @@
             "id": 836515573,
             "name": "version.json",
             "size": 1552,
-            "downloadCount": 27,
+            "downloadCount": 28,
             "contentType": "application/json",
             "downloadUrl": "https://github.com/DALI951/aoe3-assistant/releases/download/v2.1.1/version.json",
             "apiUrl": "https://api.github.com/repos/DALI951/aoe3-assistant/releases/assets/836515573",
@@ -4716,7 +4716,7 @@
               "id": 836515573,
               "name": "version.json",
               "size": 1552,
-              "downloadCount": 27,
+              "downloadCount": 28,
               "contentType": "application/json",
               "downloadUrl": "https://github.com/DALI951/aoe3-assistant/releases/download/v2.1.1/version.json",
               "apiUrl": "https://api.github.com/repos/DALI951/aoe3-assistant/releases/assets/836515573",
@@ -5938,7 +5938,7 @@
       "platforms": [
         "android"
       ],
-      "totalDownloads": 23,
+      "totalDownloads": 30,
       "hasRelease": true,
       "latestRelease": {
         "id": 451497882,
@@ -5964,7 +5964,7 @@
             "id": 768102794,
             "name": "PixelDimmer.apk",
             "size": 6530619,
-            "downloadCount": 19,
+            "downloadCount": 26,
             "contentType": "application/vnd.android.package-archive",
             "downloadUrl": "https://github.com/DALI951/pixel-dimmer/releases/download/v1.0.2/PixelDimmer.apk",
             "apiUrl": "https://api.github.com/repos/DALI951/pixel-dimmer/releases/assets/768102794",
@@ -5998,7 +5998,7 @@
               "id": 768102794,
               "name": "PixelDimmer.apk",
               "size": 6530619,
-              "downloadCount": 19,
+              "downloadCount": 26,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/pixel-dimmer/releases/download/v1.0.2/PixelDimmer.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/pixel-dimmer/releases/assets/768102794",
