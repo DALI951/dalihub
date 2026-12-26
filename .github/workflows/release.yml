@@ -29,7 +29,7 @@ jobs:
       - run: flutter test
 
   build-android:
-    name: Build Android APK
+    name: Build Signed Android APK
     needs: verify
     runs-on: ubuntu-latest
     steps:
@@ -48,21 +48,48 @@ jobs:
 
       - run: flutter pub get
 
-      - name: Configure deterministic release keystore
+      - name: Configure release keystore from GitHub Secrets
+        env:
+          KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
-          if [ ! -f android/app/dalihub-release.jks ]; then
-            echo "::error::android/app/dalihub-release.jks is missing"
+          if [ -z "$KEYSTORE_B64" ] || [ -z "$KEYSTORE_PASSWORD" ] || [ -z "$KEY_ALIAS" ] || [ -z "$KEY_PASSWORD" ]; then
+            echo "::error::Missing Android signing secrets (KEYSTORE_B64, KEYSTORE_PASSWORD, KEY_ALIAS, KEY_PASSWORD)."
             exit 1
           fi
-          cat > android/key.properties <<'EOF'
-          storeFile=dalihub-release.jks
-          storePassword=dalihub2026
-          keyAlias=dalihub
-          keyPassword=dalihub2026
+          echo "$KEYSTORE_B64" | base64 --decode > android/app/release-keystore.jks
+          cat > android/key.properties <<EOF
+          storeFile=release-keystore.jks
+          storePassword=${KEYSTORE_PASSWORD}
+          keyAlias=${KEY_ALIAS}
+          keyPassword=${KEY_PASSWORD}
           EOF
 
-      - name: Build signed release APK
+      - name: Build universal signed release APK
         run: flutter build apk --release
+
+      - name: Verify APK is release-signed (never Android Debug)
+        run: |
+          APK="build/app/outputs/flutter-apk/app-release.apk"
+          SDK_ROOT="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          APKSIGNER="$(ls -1 "$SDK_ROOT"/build-tools/*/apksigner 2>/dev/null | sort -V | tail -n 1)"
+          if [ -z "$APKSIGNER" ]; then
+            echo "::error::apksigner not found under $SDK_ROOT/build-tools"
+            exit 1
+          fi
+          CERT_OUT="$("$APKSIGNER" verify --print-certs --verbose "$APK")"
+          echo "$CERT_OUT"
+          if echo "$CERT_OUT" | grep -qi "CN=Android Debug"; then
+            echo "::error::Refusing to ship debug-signed APK!"
+            exit 1
+          fi
+          if ! echo "$CERT_OUT" | grep -q "CN=DaliHub"; then
+            echo "::error::Unexpected signing certificate owner (expected CN=DaliHub)!"
+            exit 1
+          fi
+          ls -lh "$APK"
 
       - name: Stage APK artifacts
         run: |
@@ -73,9 +100,9 @@ jobs:
             cp build/app/outputs/flutter-apk/app-release.apk "dist-android/dalihub-${TAG}.apk"
           fi
 
-      - name: Cleanup temporary key.properties
+      - name: Cleanup temporary keystore & key.properties
         if: always()
-        run: rm -f android/key.properties
+        run: rm -f android/key.properties android/app/release-keystore.jks
 
       - uses: actions/upload-artifact@v4
         with:
@@ -84,7 +111,7 @@ jobs:
           retention-days: 14
 
   build-windows:
-    name: Build Windows x64 App
+    name: Build Windows x64 Setup & Portable
     needs: verify
     runs-on: windows-latest
     steps:
@@ -99,16 +126,35 @@ jobs:
       - run: flutter pub get
       - run: flutter build windows --release
 
-      - name: Package portable Windows ZIP
+      - name: Build Windows Setup Installer (Inno Setup) & Portable ZIP
         shell: pwsh
         run: |
+          $ErrorActionPreference = 'Stop'
           $tag = $env:GITHUB_REF_NAME
+          $version = if ($tag -match '^v(.+)$') { $Matches[1] } else { '1.1.0' }
           New-Item -ItemType Directory -Force -Path dist-windows | Out-Null
+
           $releaseDir = "build\windows\x64\runner\Release"
           Compress-Archive -Path "$releaseDir\*" -DestinationPath "dist-windows\dalihub-windows-x64.zip" -Force
           if ($tag -like "v*") {
             Copy-Item "dist-windows\dalihub-windows-x64.zip" "dist-windows\dalihub-windows-$tag.zip" -Force
           }
+
+          $iscc = Get-Command ISCC.exe -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Source
+          if (-not $iscc) {
+            $candidate = "C:\Program Files (x86)\Inno Setup 6\ISCC.exe"
+            if (Test-Path $candidate) { $iscc = $candidate }
+          }
+          if (-not $iscc) {
+            choco install innosetup -y --no-progress
+            $iscc = "C:\Program Files (x86)\Inno Setup 6\ISCC.exe"
+          }
+          & $iscc "/DAppVersion=$version" "/DOutputBaseName=DaliHub-Setup" "windows\installer\dalihub.iss"
+          if ($LASTEXITCODE -ne 0) { throw "ISCC failed with exit code $LASTEXITCODE" }
+          if ($tag -like "v*") {
+            Copy-Item "dist-windows\DaliHub-Setup.exe" "dist-windows\DaliHub-Setup-$tag.exe" -Force
+          }
+          Get-ChildItem dist-windows
 
       - uses: actions/upload-artifact@v4
         with:

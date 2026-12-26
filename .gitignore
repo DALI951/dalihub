@@ -27,11 +27,14 @@ migrate_working_dir/
 /dist-windows/
 /release-windows/
 
-# Android local overrides (keep standalone open-source dalihub-release.jks tracked for deterministic OTA updates)
+# Android local overrides & signing keys (never commit keystores or key.properties!)
 /android/app/debug
 /android/app/profile
 /android/app/release
+key.properties
 /android/key.properties
+*.jks
+*.keystore
 /android/local.properties
 /android/.gradle/
 

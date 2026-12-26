@@ -1,5 +1,6 @@
 import java.util.Properties
 import java.io.FileInputStream
+import org.gradle.api.GradleException
 
 plugins {
     id("com.android.application")
@@ -9,7 +10,11 @@ plugins {
 val keystoreProperties = Properties()
 val keystorePropertiesFile = rootProject.file("key.properties")
 if (keystorePropertiesFile.exists()) {
-    keystoreProperties.load(FileInputStream(keystorePropertiesFile))
+    FileInputStream(keystorePropertiesFile).use { keystoreProperties.load(it) }
+}
+
+val isReleaseTaskRequested = gradle.startParameter.taskNames.any {
+    it.contains("Release", ignoreCase = true)
 }
 
 android {
@@ -32,24 +37,33 @@ android {
 
     signingConfigs {
         create("release") {
-            val sf = keystoreProperties.getProperty("storeFile") ?: "dalihub-release.jks"
-            val sp = keystoreProperties.getProperty("storePassword") ?: "dalihub2026"
-            val ka = keystoreProperties.getProperty("keyAlias") ?: "dalihub"
-            val kp = keystoreProperties.getProperty("keyPassword") ?: "dalihub2026"
-            storeFile = file(sf)
-            storePassword = sp
-            keyAlias = ka
-            keyPassword = kp
+            val sf = keystoreProperties.getProperty("storeFile")?.trim()
+            val sp = keystoreProperties.getProperty("storePassword")?.trim()
+            val ka = keystoreProperties.getProperty("keyAlias")?.trim()
+            val kp = keystoreProperties.getProperty("keyPassword")?.trim()
+
+            if (!sf.isNullOrEmpty() && !sp.isNullOrEmpty() && !ka.isNullOrEmpty() && !kp.isNullOrEmpty()) {
+                val resolved = file(sf)
+                storeFile = if (resolved.exists()) resolved else rootProject.file(sf)
+                storePassword = sp
+                keyAlias = ka
+                keyPassword = kp
+            }
         }
     }
 
     buildTypes {
         release {
-            val jksFile = signingConfigs.getByName("release").storeFile
-            signingConfig = if (jksFile != null && jksFile.exists()) {
-                signingConfigs.getByName("release")
-            } else {
-                signingConfigs.getByName("debug")
+            val relCfg = signingConfigs.getByName("release")
+            val jksFile = relCfg.storeFile
+            if (isReleaseTaskRequested && (jksFile == null || !jksFile.exists())) {
+                throw GradleException(
+                    "Release signing is required! Missing valid android/key.properties or keystore file. " +
+                        "Never fall back to debug signing for release APKs."
+                )
+            }
+            if (jksFile != null && jksFile.exists()) {
+                signingConfig = relCfg
             }
             isMinifyEnabled = false
             isShrinkResources = false

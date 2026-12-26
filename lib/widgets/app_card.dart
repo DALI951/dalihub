@@ -14,6 +14,7 @@ class AppReleaseCard extends StatefulWidget {
     this.activeDownload,
     required this.onTap,
     required this.onQuickDownload,
+    this.onCancelDownload,
     this.onTogglePin,
     this.onOpenDownloaded,
   });
@@ -26,6 +27,7 @@ class AppReleaseCard extends StatefulWidget {
   final DownloadRecord? activeDownload;
   final VoidCallback onTap;
   final void Function(AppRelease rel, ReleaseAsset asset) onQuickDownload;
+  final ValueChanged<String>? onCancelDownload;
   final VoidCallback? onTogglePin;
   final VoidCallback? onOpenDownloaded;
 
@@ -238,23 +240,35 @@ class _AppReleaseCardState extends State<AppReleaseCard> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Row(
-                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [
-                        Text(
-                          '${(dl.progress * 100).toStringAsFixed(0)}% · ${formatBytes(dl.receivedBytes)}',
-                          style: const TextStyle(
-                            fontFamily: 'monospace',
-                            fontSize: 11,
-                            color: CinemaColors.text,
-                          ),
-                        ),
-                        if (dl.bytesPerSec > 0)
-                          Text(
-                            '${formatBytes(dl.bytesPerSec.round())}/s',
+                        Expanded(
+                          child: Text(
+                            '${(dl.progress * 100).toStringAsFixed(0)}% · ${formatBytes(dl.receivedBytes)}'
+                            '${dl.bytesPerSec > 0 ? ' · ${formatBytes(dl.bytesPerSec.round())}/s' : ''}'
+                            '${dl.etaLabel.isNotEmpty ? ' · ${dl.etaLabel}' : ''}',
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
                             style: const TextStyle(
                               fontFamily: 'monospace',
                               fontSize: 10.5,
-                              color: CinemaColors.textDim,
+                              color: CinemaColors.text,
+                            ),
+                          ),
+                        ),
+                        if (widget.onCancelDownload != null)
+                          InkWell(
+                            onTap: () => widget.onCancelDownload!(dl.key),
+                            borderRadius: BorderRadius.circular(99),
+                            child: const Padding(
+                              padding: EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                              child: Text(
+                                'Cancel',
+                                style: TextStyle(
+                                  fontSize: 11,
+                                  fontWeight: FontWeight.w700,
+                                  color: CinemaColors.crimson,
+                                ),
+                              ),
                             ),
                           ),
                       ],

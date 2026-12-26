@@ -47,11 +47,15 @@ class HubController extends ChangeNotifier {
   static const _kAutoLockSec = 'dalihub_autolock_sec_v1';
   static const _kAutoSyncMin = 'dalihub_autosync_min_v1';
   static const _kSecureScreen = 'dalihub_secure_screen_v1';
+  static const _kAutoInstallApk = 'dalihub_auto_install_apk_v1';
   static const _kViewerLogin = 'dalihub_viewer_login_v1';
 
   SharedPreferences? _prefs;
   Timer? _syncTimer;
   DateTime? _backgroundedAt;
+  DateTime? _suppressAutoLockUntil;
+  StreamSubscription<Map<String, dynamic>>? _bgDownloadSub;
+  bool _askedNotifPermThisSession = false;
 
   // Data
   final Map<String, RepoApp> _seedByName = {};
@@ -61,8 +65,14 @@ class HubController extends ChangeNotifier {
   Map<String, String> _newBadges = {};
   final Map<String, DownloadRecord> _downloads = {};
   final Map<String, DownloadCancelToken> _cancelTokens = {};
+  final Set<String> _inFlightDownloadKeys = {};
+  final Map<String, Completer<DownloadRecord>> _androidDownloadCompleters = {};
   Map<String, String> _installedTags = {};
   Set<String> _pinnedRepos = {};
+  int _downloadsStorageBytes = 0;
+
+  // UI event signal (e.g. user tapped download notification -> jump to Downloads tab)
+  int _openDownloadsSignal = 0;
 
   // Status
   bool _initialized = false;
@@ -87,13 +97,18 @@ class HubController extends ChangeNotifier {
   int _autoLockSeconds = 60; // 0 = immediate, -1 = never
   int _autoSyncMinutes = 15;
   bool _secureScreenEnabled = true;
+  bool _autoInstallOnAndroid = true;
+  bool _notificationsEnabled = true;
+  bool _canInstallPackages = true;
   bool _vaultUnlocked = false;
   String? _sessionToken;
 
   // Self-updater
   SelfUpdateInfo? _selfUpdate;
   bool _checkingUpdate = false;
+  bool _selfUpdateInFlight = false;
   DownloadRecord? _selfUpdateDownload;
+  DownloadCancelToken? _selfUpdateCancelToken;
 
   // Portfolio filters
   String portfolioSearch = '';
@@ -118,6 +133,8 @@ class HubController extends ChangeNotifier {
   DateTime? get lastSyncedAt => _lastSyncedAt;
   String get syncSource => _syncSource;
   String get viewerLogin => _viewerLogin;
+  int get openDownloadsSignal => _openDownloadsSignal;
+  int get downloadsStorageBytes => _downloadsStorageBytes;
 
   BiometricCapability get biometrics => _biometrics;
   bool get hasToken => _hasToken;
@@ -127,6 +144,9 @@ class HubController extends ChangeNotifier {
   int get autoLockSeconds => _autoLockSeconds;
   int get autoSyncMinutes => _autoSyncMinutes;
   bool get secureScreenEnabled => _secureScreenEnabled;
+  bool get autoInstallOnAndroid => _autoInstallOnAndroid;
+  bool get notificationsEnabled => _notificationsEnabled;
+  bool get canInstallPackages => _canInstallPackages;
   bool get canLockWithAuth => _biometrics.isSupported || _hasPin;
   bool get isVaultUnlocked => _vaultUnlocked || (!_lockEnabled || !canLockWithAuth);
   bool get shouldLockEntireApp =>
@@ -135,6 +155,8 @@ class HubController extends ChangeNotifier {
   SelfUpdateInfo? get selfUpdate => _selfUpdate;
   bool get checkingUpdate => _checkingUpdate;
   DownloadRecord? get selfUpdateDownload => _selfUpdateDownload;
+  bool get isSelfUpdating =>
+      _selfUpdateInFlight || _selfUpdateDownload?.status == DownloadStatus.downloading;
 
   List<RepoApp> get publicApps => _publicApps;
   List<RepoApp> get vaultApps => isVaultUnlocked && _allVaultApps.isNotEmpty
@@ -156,12 +178,49 @@ class HubController extends ChangeNotifier {
 
   List<DownloadRecord> get downloadList {
     final list = _downloads.values.toList()
-      ..sort((a, b) => b.updatedAt.compareTo(a.updatedAt));
+      ..sort((a, b) {
+        final aActive = a.status == DownloadStatus.downloading ? 1 : 0;
+        final bActive = b.status == DownloadStatus.downloading ? 1 : 0;
+        if (aActive != bActive) return bActive.compareTo(aActive);
+        return b.updatedAt.compareTo(a.updatedAt);
+      });
     return list;
   }
 
-  int get activeDownloadCount =>
-      _downloads.values.where((d) => d.status == DownloadStatus.downloading).length;
+  List<DownloadRecord> get activeDownloads {
+    final list = <DownloadRecord>[
+      for (final d in _downloads.values)
+        if (d.status == DownloadStatus.downloading) d,
+    ];
+    if (_selfUpdateDownload != null &&
+        _selfUpdateDownload!.status == DownloadStatus.downloading &&
+        !list.any((d) => d.key == _selfUpdateDownload!.key)) {
+      list.add(_selfUpdateDownload!);
+    }
+    return list;
+  }
+
+  List<DownloadRecord> get pendingInstallDownloads {
+    final list = <DownloadRecord>[];
+    for (final d in _downloads.values) {
+      if (d.status == DownloadStatus.completed &&
+          d.pendingInstall &&
+          File(d.localPath).existsSync()) {
+        list.add(d);
+      }
+    }
+    final selfDl = _selfUpdateDownload;
+    if (selfDl != null &&
+        selfDl.status == DownloadStatus.completed &&
+        selfDl.pendingInstall &&
+        File(selfDl.localPath).existsSync() &&
+        !list.any((d) => d.key == selfDl.key)) {
+      list.add(selfDl);
+    }
+    return list;
+  }
+
+  int get activeDownloadCount => activeDownloads.length;
 
   int get publicReleasedCount => _publicApps.where((a) => a.hasRelease).length;
   int get privateReleasedCount =>
@@ -188,6 +247,10 @@ class HubController extends ChangeNotifier {
     return _downloads['$repoName::$assetName'];
   }
 
+  bool isDownloadInFlight(String key) =>
+      _inFlightDownloadKeys.contains(key) ||
+      _downloads[key]?.status == DownloadStatus.downloading;
+
   List<RepoApp> get filteredPortfolioApps {
     final list = _publicApps.where((a) {
       if (!portfolioShowUnreleased && !a.hasRelease) return false;
@@ -211,7 +274,6 @@ class HubController extends ChangeNotifier {
       if (!_matchesPlatform(a, vaultPlatform)) return false;
       return a.matchesQuery(vaultSearch);
     }).toList();
-    // Pinned items float gracefully to top inside Vault when sorting by recent
     final sorted = _applySort(list, vaultSort);
     if (vaultSort == 'recent') {
       sorted.sort((a, b) {
@@ -351,6 +413,7 @@ class HubController extends ChangeNotifier {
     _autoLockSeconds = _prefs?.getInt(_kAutoLockSec) ?? 60;
     _autoSyncMinutes = _prefs?.getInt(_kAutoSyncMin) ?? 15;
     _secureScreenEnabled = _prefs?.getBool(_kSecureScreen) ?? true;
+    _autoInstallOnAndroid = _prefs?.getBool(_kAutoInstallApk) ?? true;
     _viewerLogin = _prefs?.getString(_kViewerLogin) ?? kDefaultOwner;
 
     _pinnedRepos = (_prefs?.getStringList(_kPinned) ?? const []).toSet();
@@ -382,6 +445,13 @@ class HubController extends ChangeNotifier {
 
     await platform.setAndroidSecureFlag(_secureScreenEnabled && !isVaultUnlocked);
 
+    if (Platform.isAndroid) {
+      _attachAndroidDownloadEvents();
+      await syncNativeDownloads();
+      await refreshAndroidPermissions();
+    }
+    unawaited(refreshDownloadsStorage());
+
     _initialized = true;
     notifyListeners();
 
@@ -390,6 +460,127 @@ class HubController extends ChangeNotifier {
     // Kick off non-blocking refresh & self-update check
     unawaited(syncNow(silent: true));
     unawaited(checkForSelfUpdate(silent: true));
+  }
+
+  void _attachAndroidDownloadEvents() {
+    _bgDownloadSub?.cancel();
+    _bgDownloadSub = platform.androidDownloadEvents.listen(
+      _handleAndroidDownloadEvent,
+      onError: (_) {},
+    );
+  }
+
+  void _handleAndroidDownloadEvent(Map<String, dynamic> event) {
+    final type = (event['type'] ?? '').toString();
+    if (type == 'open_downloads') {
+      _openDownloadsSignal++;
+      notifyListeners();
+      return;
+    }
+
+    final rawTask = event['task'];
+    if (rawTask is! Map) return;
+    final rec = DownloadRecord.fromJson(Map<String, dynamic>.from(rawTask));
+    if (rec.key.isEmpty) return;
+
+    if (rec.isSelfUpdate || rec.key.startsWith('self::')) {
+      _selfUpdateDownload = rec;
+      if (rec.status != DownloadStatus.downloading) {
+        _selfUpdateInFlight = false;
+      }
+    } else {
+      _downloads[rec.key] = rec;
+    }
+
+    if (rec.status != DownloadStatus.downloading) {
+      _inFlightDownloadKeys.remove(rec.key);
+    }
+
+    if (type == 'completed' || rec.status == DownloadStatus.completed) {
+      if (!rec.isSelfUpdate && rec.repoName.isNotEmpty && rec.tagName.isNotEmpty) {
+        _installedTags[rec.repoName] = rec.tagName;
+        _prefs?.setString(_kInstalledTags, jsonEncode(_installedTags));
+      }
+      _persistDownloads();
+      unawaited(refreshDownloadsStorage());
+
+      final shouldAutoInstall = event['shouldAutoInstall'] == true;
+      if (shouldAutoInstall &&
+          Platform.isAndroid &&
+          rec.assetName.toLowerCase().endsWith('.apk')) {
+        unawaited(installApkWithAutoLockGrace(rec.localPath, key: rec.key));
+      }
+    }
+
+    if (rec.status != DownloadStatus.downloading) {
+      final completer = _androidDownloadCompleters.remove(rec.key);
+      if (completer != null && !completer.isCompleted) {
+        completer.complete(rec);
+      }
+    }
+
+    notifyListeners();
+  }
+
+  /// Re-hydrates active and completed downloads from Android's Foreground Service registry.
+  Future<void> syncNativeDownloads() async {
+    if (!Platform.isAndroid) return;
+    final nativeList = await platform.getAndroidBackgroundDownloads();
+    var changed = false;
+    for (final raw in nativeList) {
+      final rec = DownloadRecord.fromJson(raw);
+      if (rec.key.isEmpty) continue;
+      if (rec.status == DownloadStatus.completed && !File(rec.localPath).existsSync()) {
+        continue;
+      }
+      if (rec.isSelfUpdate || rec.key.startsWith('self::')) {
+        _selfUpdateDownload = rec;
+        _selfUpdateInFlight = rec.status == DownloadStatus.downloading;
+      } else {
+        _downloads[rec.key] = rec;
+        if (rec.status == DownloadStatus.downloading) {
+          _inFlightDownloadKeys.add(rec.key);
+        } else {
+          _inFlightDownloadKeys.remove(rec.key);
+        }
+        if (rec.status == DownloadStatus.completed &&
+            rec.repoName.isNotEmpty &&
+            rec.tagName.isNotEmpty) {
+          _installedTags[rec.repoName] = rec.tagName;
+        }
+      }
+      changed = true;
+    }
+    if (changed) {
+      _persistDownloads();
+      _prefs?.setString(_kInstalledTags, jsonEncode(_installedTags));
+      notifyListeners();
+    }
+  }
+
+  Future<void> refreshAndroidPermissions() async {
+    if (!Platform.isAndroid) return;
+    _notificationsEnabled = await platform.areNotificationsEnabled();
+    _canInstallPackages = await platform.canInstallPackages();
+    notifyListeners();
+  }
+
+  Future<bool> requestAndroidNotifications() async {
+    if (!Platform.isAndroid) return true;
+    suppressAutoLockTemporarily();
+    final granted = await platform.requestNotificationPermission();
+    _notificationsEnabled = granted || await platform.areNotificationsEnabled();
+    notifyListeners();
+    return _notificationsEnabled;
+  }
+
+  Future<void> refreshDownloadsStorage() async {
+    _downloadsStorageBytes = await platform.calculateDownloadsStorageBytes();
+    notifyListeners();
+  }
+
+  void suppressAutoLockTemporarily({Duration duration = const Duration(seconds: 25)}) {
+    _suppressAutoLockUntil = DateTime.now().add(duration);
   }
 
   void _loadJsonPrefs() {
@@ -456,20 +647,28 @@ class HubController extends ChangeNotifier {
 
   /// Called by `WidgetsBindingObserver` when app goes to background or resumes.
   void handleLifecycleChanged(bool isPaused) {
+    final suppressed =
+        _suppressAutoLockUntil != null && DateTime.now().isBefore(_suppressAutoLockUntil!);
+
     if (isPaused) {
       _backgroundedAt = DateTime.now();
-      if (_lockEnabled && _autoLockSeconds == 0 && canLockWithAuth) {
+      if (!suppressed && _lockEnabled && _autoLockSeconds == 0 && canLockWithAuth) {
         lockVault();
       }
     } else {
       final bg = _backgroundedAt;
       _backgroundedAt = null;
-      if (bg != null &&
+      if (!suppressed &&
+          bg != null &&
           _lockEnabled &&
           _autoLockSeconds >= 0 &&
           canLockWithAuth &&
           DateTime.now().difference(bg).inSeconds >= _autoLockSeconds) {
         lockVault();
+      }
+      if (Platform.isAndroid) {
+        unawaited(syncNativeDownloads());
+        unawaited(refreshAndroidPermissions());
       }
       // Gently refresh on resume if stale > 5 minutes
       if (_lastSyncedAt == null ||
@@ -482,6 +681,7 @@ class HubController extends ChangeNotifier {
   // ---------- Biometric & PIN Lock ----------
 
   Future<({bool ok, String? message})> unlockWithBiometrics() async {
+    suppressAutoLockTemporarily();
     final res = await auth.authenticateBiometric(
       reason: 'Unlock DaliHub Vault to access private releases',
     );
@@ -606,6 +806,79 @@ class HubController extends ChangeNotifier {
     notifyListeners();
   }
 
+  Future<void> setAutoInstallOnAndroid(bool enabled) async {
+    _autoInstallOnAndroid = enabled;
+    await _prefs?.setBool(_kAutoInstallApk, enabled);
+    notifyListeners();
+  }
+
+  /// Exports non-secret preferences, pinned repos, and tracked versions for safe backup/transfer.
+  String exportPreferencesBackupJson() {
+    return const JsonEncoder.withIndent('  ').convert({
+      'schema': 'dalihub_backup_v1',
+      'exportedAt': DateTime.now().toUtc().toIso8601String(),
+      'appVersion': kAppVersion,
+      'pinnedRepos': _pinnedRepos.toList()..sort(),
+      'installedTags': _installedTags,
+      'settings': {
+        'lockEnabled': _lockEnabled,
+        'lockMode': _lockMode.name,
+        'autoLockSeconds': _autoLockSeconds,
+        'autoSyncMinutes': _autoSyncMinutes,
+        'secureScreenEnabled': _secureScreenEnabled,
+        'autoInstallOnAndroid': _autoInstallOnAndroid,
+      },
+    });
+  }
+
+  /// Restores pinned repos, tracked versions, and preferences from a JSON backup string.
+  Future<String> importPreferencesBackupJson(String rawJson) async {
+    final decoded = jsonDecode(rawJson);
+    if (decoded is! Map<String, dynamic> || decoded['schema'] != 'dalihub_backup_v1') {
+      throw const FormatException('Invalid DaliHub backup JSON format.');
+    }
+
+    final pinned = ((decoded['pinnedRepos'] as List?) ?? const [])
+        .map((e) => e.toString())
+        .where((s) => s.isNotEmpty)
+        .toSet();
+    if (pinned.isNotEmpty) {
+      _pinnedRepos = {..._pinnedRepos, ...pinned};
+      await _prefs?.setStringList(_kPinned, _pinnedRepos.toList());
+    }
+
+    final instRaw = decoded['installedTags'];
+    if (instRaw is Map) {
+      for (final entry in instRaw.entries) {
+        _installedTags[entry.key.toString()] = entry.value.toString();
+      }
+      await _prefs?.setString(_kInstalledTags, jsonEncode(_installedTags));
+    }
+
+    final settings = decoded['settings'];
+    if (settings is Map) {
+      if (settings['autoLockSeconds'] is int) {
+        await setAutoLockSeconds(settings['autoLockSeconds'] as int);
+      }
+      if (settings['autoSyncMinutes'] is int) {
+        await setAutoSyncMinutes(settings['autoSyncMinutes'] as int);
+      }
+      if (settings['secureScreenEnabled'] is bool) {
+        await setSecureScreenEnabled(settings['secureScreenEnabled'] as bool);
+      }
+      if (settings['autoInstallOnAndroid'] is bool) {
+        await setAutoInstallOnAndroid(settings['autoInstallOnAndroid'] as bool);
+      }
+      if (settings['lockMode'] is String) {
+        final mode = LockMode.values.where((m) => m.name == settings['lockMode']).firstOrNull;
+        if (mode != null) await setLockMode(mode);
+      }
+    }
+
+    notifyListeners();
+    return 'Restored ${_pinnedRepos.length} pinned repos & ${_installedTags.length} version records.';
+  }
+
   // ---------- GitHub Sync & Diff Radar ----------
 
   Future<void> syncNow({bool silent = false}) async {
@@ -714,101 +987,242 @@ class HubController extends ChangeNotifier {
 
   // ---------- Direct Asset Downloads & Install ----------
 
+  Future<String> installApkWithAutoLockGrace(String filePath, {String? key}) async {
+    suppressAutoLockTemporarily();
+    final res = await platform.installApk(filePath);
+    if (key != null && _downloads.containsKey(key)) {
+      _downloads[key] = _downloads[key]!.copyWith(pendingInstall: false);
+      notifyListeners();
+    }
+    if (_selfUpdateDownload != null &&
+        (_selfUpdateDownload!.localPath == filePath || _selfUpdateDownload!.key == key)) {
+      _selfUpdateDownload = _selfUpdateDownload!.copyWith(pendingInstall: false);
+      notifyListeners();
+    }
+    return res;
+  }
+
   Future<DownloadRecord> downloadAsset(
     RepoApp app,
     AppRelease release,
     ReleaseAsset asset, {
-    bool autoInstallOnAndroid = true,
+    bool? autoInstallOverride,
   }) async {
     final key = '${app.name}::${asset.name}';
     final existing = _downloads[key];
-    if (existing != null && existing.status == DownloadStatus.downloading) {
-      return existing;
+    // Synchronous lock prevents duplicate clicks from starting overlapping jobs!
+    if (_inFlightDownloadKeys.contains(key) ||
+        (existing != null && existing.status == DownloadStatus.downloading)) {
+      return existing ??
+          DownloadRecord(
+            key: key,
+            repoName: app.name,
+            appTitle: app.displayName,
+            tagName: release.tagName,
+            assetName: asset.name,
+            localPath: '',
+            receivedBytes: 0,
+            totalBytes: asset.size,
+            status: DownloadStatus.downloading,
+            updatedAt: DateTime.now(),
+            isPrivate: app.isPrivate,
+          );
     }
+    _inFlightDownloadKeys.add(key);
 
-    final destPath = await platform.buildAssetDestPath(app.name, asset.name);
-    final cancelToken = DownloadCancelToken();
-    _cancelTokens[key] = cancelToken;
-
-    var rec = DownloadRecord(
-      key: key,
-      repoName: app.name,
-      appTitle: app.displayName,
-      tagName: release.tagName,
-      assetName: asset.name,
-      localPath: destPath,
-      receivedBytes: 0,
-      totalBytes: asset.size,
-      status: DownloadStatus.downloading,
-      updatedAt: DateTime.now(),
-      isPrivate: app.isPrivate,
-    );
-    _downloads[key] = rec;
-    notifyListeners();
+    final shouldAutoInstall = autoInstallOverride ?? _autoInstallOnAndroid;
 
     try {
+      final destPath = await platform.buildAssetDestPath(app.name, asset.name);
+      var rec = DownloadRecord(
+        key: key,
+        repoName: app.name,
+        appTitle: app.displayName,
+        tagName: release.tagName,
+        assetName: asset.name,
+        localPath: destPath,
+        receivedBytes: 0,
+        totalBytes: asset.size,
+        status: DownloadStatus.downloading,
+        updatedAt: DateTime.now(),
+        isPrivate: app.isPrivate,
+      );
+      _downloads[key] = rec;
+      notifyListeners();
+
       final token = app.isPrivate
           ? (_sessionToken ?? (isVaultUnlocked ? await auth.readToken() : null))
           : null;
 
-      await github.downloadReleaseAsset(
-        repoFullName: app.fullName,
-        tagName: release.tagName,
-        asset: asset,
-        isPrivate: app.isPrivate,
-        destPath: destPath,
-        token: token,
-        cancelToken: cancelToken,
-        onProgress: (received, total, bps) {
-          rec = rec.copyWith(
-            receivedBytes: received,
-            totalBytes: total,
-            bytesPerSec: bps,
-            updatedAt: DateTime.now(),
-          );
-          _downloads[key] = rec;
-          notifyListeners();
-        },
-      );
-
-      final actualSize = await File(destPath).length();
-      rec = rec.copyWith(
-        receivedBytes: actualSize,
-        totalBytes: actualSize,
-        status: DownloadStatus.completed,
-        bytesPerSec: 0,
-        updatedAt: DateTime.now(),
-      );
-      _downloads[key] = rec;
-      _installedTags[app.name] = release.tagName;
-      _prefs?.setString(_kInstalledTags, jsonEncode(_installedTags));
-      _persistDownloads();
-      notifyListeners();
-
-      if (autoInstallOnAndroid &&
-          Platform.isAndroid &&
-          asset.name.toLowerCase().endsWith('.apk')) {
-        await platform.installApk(destPath);
+      if (app.isPrivate && (token == null || token.trim().isEmpty)) {
+        throw StateError('Unlock Vault with a GitHub token to download private release files.');
       }
-      return rec;
+
+      // On Android, run inside the dedicated Foreground Service so downloads NEVER stop
+      // when switching to another app or turning off the screen!
+      if (Platform.isAndroid) {
+        if (!_askedNotifPermThisSession && !_notificationsEnabled) {
+          _askedNotifPermThisSession = true;
+          await requestAndroidNotifications();
+        }
+
+        final downloadUrl = app.isPrivate
+            ? (asset.apiUrl.isNotEmpty
+                ? asset.apiUrl
+                : await github.resolvePrivateAssetApiUrl(
+                    fullName: app.fullName,
+                    tagName: release.tagName,
+                    assetName: asset.name,
+                    token: token!,
+                  ))
+            : asset.downloadUrl;
+
+        final completer = Completer<DownloadRecord>();
+        _androidDownloadCompleters[key] = completer;
+
+        final started = await platform.startAndroidBackgroundDownload(
+          key: key,
+          repoName: app.name,
+          appTitle: app.displayName,
+          tagName: release.tagName,
+          assetName: asset.name,
+          destPath: destPath,
+          url: downloadUrl,
+          totalBytes: asset.size,
+          isPrivate: app.isPrivate,
+          isSelfUpdate: false,
+          autoInstall: shouldAutoInstall,
+          token: token,
+        );
+        if (!started) {
+          _androidDownloadCompleters.remove(key);
+          throw StateError('Could not start Android background download service.');
+        }
+
+        return await completer.future;
+      }
+
+      // Desktop / non-Android direct stream with resume & rolling speed
+      final cancelToken = DownloadCancelToken();
+      _cancelTokens[key] = cancelToken;
+
+      try {
+        await github.downloadReleaseAsset(
+          repoFullName: app.fullName,
+          tagName: release.tagName,
+          asset: asset,
+          isPrivate: app.isPrivate,
+          destPath: destPath,
+          token: token,
+          cancelToken: cancelToken,
+          onProgress: (received, total, bps) {
+            rec = rec.copyWith(
+              receivedBytes: received,
+              totalBytes: total,
+              bytesPerSec: bps,
+              updatedAt: DateTime.now(),
+            );
+            _downloads[key] = rec;
+            notifyListeners();
+          },
+        );
+
+        final actualSize = await File(destPath).length();
+        rec = rec.copyWith(
+          receivedBytes: actualSize,
+          totalBytes: actualSize,
+          status: DownloadStatus.completed,
+          bytesPerSec: 0,
+          updatedAt: DateTime.now(),
+          clearError: true,
+        );
+        _downloads[key] = rec;
+        _installedTags[app.name] = release.tagName;
+        _prefs?.setString(_kInstalledTags, jsonEncode(_installedTags));
+        _persistDownloads();
+        unawaited(refreshDownloadsStorage());
+        notifyListeners();
+        return rec;
+      } finally {
+        _cancelTokens.remove(key);
+      }
     } catch (e) {
-      final cancelled = cancelToken.isCancelled;
-      rec = rec.copyWith(
+      final cancelled = _cancelTokens[key]?.isCancelled == true ||
+          e.toString().toLowerCase().contains('cancelled');
+      final prev = _downloads[key];
+      final failed = (prev ??
+              DownloadRecord(
+                key: key,
+                repoName: app.name,
+                appTitle: app.displayName,
+                tagName: release.tagName,
+                assetName: asset.name,
+                localPath: '',
+                receivedBytes: 0,
+                totalBytes: asset.size,
+                status: DownloadStatus.failed,
+                updatedAt: DateTime.now(),
+                isPrivate: app.isPrivate,
+              ))
+          .copyWith(
         status: cancelled ? DownloadStatus.cancelled : DownloadStatus.failed,
-        errorMessage: cancelled ? 'Cancelled' : e.toString(),
+        errorMessage: cancelled ? 'Cancelled' : e.toString().replaceFirst('HttpException: ', ''),
         bytesPerSec: 0,
         updatedAt: DateTime.now(),
       );
-      _downloads[key] = rec;
+      _downloads[key] = failed;
+      _inFlightDownloadKeys.remove(key);
+      _androidDownloadCompleters.remove(key);
       notifyListeners();
-      return rec;
+      return failed;
     } finally {
-      _cancelTokens.remove(key);
+      if (!Platform.isAndroid) {
+        _inFlightDownloadKeys.remove(key);
+      }
     }
   }
 
+  /// Retries a previously failed or cancelled download if its release metadata is in the catalog.
+  Future<DownloadRecord?> retryDownload(DownloadRecord record) async {
+    final pool = [..._allVaultApps, ..._publicApps];
+    final app = pool.where((a) => a.name == record.repoName).firstOrNull;
+    if (app == null) return null;
+    final rel = app.releases.where((r) => r.tagName == record.tagName).firstOrNull ??
+        app.latestRelease;
+    if (rel == null) return null;
+    final asset = rel.assets.where((a) => a.name == record.assetName).firstOrNull ??
+        rel.pickPrimaryAsset();
+    if (asset == null) return null;
+    return downloadAsset(app, rel, asset);
+  }
+
   void cancelDownload(String key) {
+    if (Platform.isAndroid) {
+      unawaited(platform.cancelAndroidBackgroundDownload(key));
+    }
     _cancelTokens[key]?.cancel();
+    if (_selfUpdateDownload?.key == key) {
+      _selfUpdateCancelToken?.cancel();
+      _selfUpdateInFlight = false;
+    }
+  }
+
+  void cancelSelfUpdate() {
+    final key = _selfUpdateDownload?.key;
+    if (Platform.isAndroid && key != null) {
+      unawaited(platform.cancelAndroidBackgroundDownload(key));
+    }
+    _selfUpdateCancelToken?.cancel();
+    _selfUpdateInFlight = false;
+    if (_selfUpdateDownload != null &&
+        _selfUpdateDownload!.status == DownloadStatus.downloading) {
+      _selfUpdateDownload = _selfUpdateDownload!.copyWith(
+        status: DownloadStatus.cancelled,
+        errorMessage: 'Update cancelled',
+        bytesPerSec: 0,
+      );
+      notifyListeners();
+    }
   }
 
   Future<void> deleteDownload(String key) async {
@@ -818,9 +1232,28 @@ class HubController extends ChangeNotifier {
       if (await f.exists()) {
         await f.delete().catchError((_) => f);
       }
+      final part = File('${rec.localPath}.part');
+      if (await part.exists()) {
+        await part.delete().catchError((_) => part);
+      }
+    }
+    if (Platform.isAndroid) {
+      await platform.clearAndroidBackgroundDownloadRecord(key);
     }
     _persistDownloads();
+    await refreshDownloadsStorage();
     notifyListeners();
+  }
+
+  Future<int> clearCompletedDownloads() async {
+    final toRemove = _downloads.entries
+        .where((e) => e.value.status != DownloadStatus.downloading)
+        .map((e) => e.key)
+        .toList();
+    for (final k in toRemove) {
+      await deleteDownload(k);
+    }
+    return toRemove.length;
   }
 
   // ---------- Self-Updater ----------
@@ -843,51 +1276,106 @@ class HubController extends ChangeNotifier {
   }
 
   Future<String> downloadAndApplySelfUpdate() async {
+    if (_selfUpdateInFlight || _selfUpdateDownload?.status == DownloadStatus.downloading) {
+      return 'DaliHub update is already downloading.';
+    }
     final info = _selfUpdate;
     final asset = info?.asset;
     if (info == null || asset == null) {
       return 'No compatible release asset found for this platform.';
     }
 
-    final destPath = await platform.buildAssetDestPath(kSelfRepo, asset.name);
-    var rec = DownloadRecord(
-      key: 'self::${asset.name}',
-      repoName: kSelfRepo,
-      appTitle: 'DaliHub Update',
-      tagName: info.latestTag,
-      assetName: asset.name,
-      localPath: destPath,
-      receivedBytes: 0,
-      totalBytes: asset.size,
-      status: DownloadStatus.downloading,
-      updatedAt: DateTime.now(),
-    );
-    _selfUpdateDownload = rec;
-    notifyListeners();
+    _selfUpdateInFlight = true;
+    final key = 'self::${asset.name}';
 
     try {
+      final destPath = await platform.buildAssetDestPath(kSelfRepo, asset.name);
+      var rec = DownloadRecord(
+        key: key,
+        repoName: kSelfRepo,
+        appTitle: 'DaliHub Update',
+        tagName: info.latestTag,
+        assetName: asset.name,
+        localPath: destPath,
+        receivedBytes: 0,
+        totalBytes: asset.size,
+        status: DownloadStatus.downloading,
+        updatedAt: DateTime.now(),
+        isSelfUpdate: true,
+      );
+      _selfUpdateDownload = rec;
+      notifyListeners();
+
+      // On Android, run self-update through DownloadForegroundService too so switching apps
+      // never interrupts the APK update!
+      if (Platform.isAndroid) {
+        if (!_askedNotifPermThisSession && !_notificationsEnabled) {
+          _askedNotifPermThisSession = true;
+          await requestAndroidNotifications();
+        }
+        final completer = Completer<DownloadRecord>();
+        _androidDownloadCompleters[key] = completer;
+
+        final started = await platform.startAndroidBackgroundDownload(
+          key: key,
+          repoName: kSelfRepo,
+          appTitle: 'DaliHub',
+          tagName: info.latestTag,
+          assetName: asset.name,
+          destPath: destPath,
+          url: asset.downloadUrl,
+          totalBytes: asset.size,
+          isPrivate: false,
+          isSelfUpdate: true,
+          autoInstall: true,
+        );
+        if (!started) {
+          _androidDownloadCompleters.remove(key);
+          throw StateError('Could not start background update service.');
+        }
+
+        final done = await completer.future;
+        _selfUpdateInFlight = false;
+        if (done.status == DownloadStatus.cancelled) {
+          return 'Update cancelled.';
+        }
+        if (done.status != DownloadStatus.completed) {
+          return 'Update failed: ${done.errorMessage ?? 'unknown error'}';
+        }
+        return 'DaliHub ${info.latestTag} downloaded — ready to install.';
+      }
+
+      // Windows / Desktop self-update with cancel support
+      final cancelToken = DownloadCancelToken();
+      _selfUpdateCancelToken = cancelToken;
+
       await github.downloadReleaseAsset(
         repoFullName: '$kDefaultOwner/$kSelfRepo',
         tagName: info.latestTag,
         asset: asset,
         isPrivate: false,
         destPath: destPath,
+        cancelToken: cancelToken,
         onProgress: (r, t, bps) {
           rec = rec.copyWith(receivedBytes: r, totalBytes: t, bytesPerSec: bps);
           _selfUpdateDownload = rec;
           notifyListeners();
         },
       );
-      rec = rec.copyWith(status: DownloadStatus.completed, bytesPerSec: 0);
+      rec = rec.copyWith(
+        receivedBytes: await File(destPath).length(),
+        totalBytes: await File(destPath).length(),
+        status: DownloadStatus.completed,
+        bytesPerSec: 0,
+        clearError: true,
+      );
       _selfUpdateDownload = rec;
+      _selfUpdateInFlight = false;
       notifyListeners();
 
-      if (Platform.isAndroid && asset.name.toLowerCase().endsWith('.apk')) {
-        final status = await platform.installApk(destPath);
-        if (status == 'permission_required') {
-          return 'Allow "Install unknown apps" for DaliHub, then tap Install again.';
-        }
-        return 'Android installer launched for ${info.latestTag}.';
+      if (Platform.isWindows && asset.name.toLowerCase().endsWith('.exe')) {
+        await platform.launchWindowsSetupInstaller(destPath);
+        return 'Launching DaliHub ${info.latestTag} Setup installer…';
       }
       if (Platform.isWindows && asset.name.toLowerCase().endsWith('.zip')) {
         await platform.applyWindowsSelfUpdate(destPath);
@@ -896,10 +1384,21 @@ class HubController extends ChangeNotifier {
       await platform.openDownloadedFile(destPath);
       return 'Downloaded ${asset.name}.';
     } catch (e) {
-      rec = rec.copyWith(status: DownloadStatus.failed, errorMessage: e.toString());
-      _selfUpdateDownload = rec;
+      final cancelled = _selfUpdateCancelToken?.isCancelled == true;
+      _selfUpdateDownload = _selfUpdateDownload?.copyWith(
+        status: cancelled ? DownloadStatus.cancelled : DownloadStatus.failed,
+        errorMessage: cancelled ? 'Cancelled' : e.toString(),
+        bytesPerSec: 0,
+      );
+      _selfUpdateInFlight = false;
+      _androidDownloadCompleters.remove(key);
       notifyListeners();
-      return 'Update failed: $e';
+      return cancelled ? 'Update cancelled.' : 'Update failed: $e';
+    } finally {
+      _selfUpdateCancelToken = null;
+      if (!Platform.isAndroid) {
+        _selfUpdateInFlight = false;
+      }
     }
   }
 
@@ -961,9 +1460,11 @@ class HubController extends ChangeNotifier {
   @override
   void dispose() {
     _syncTimer?.cancel();
+    _bgDownloadSub?.cancel();
     for (final ct in _cancelTokens.values) {
       ct.cancel();
     }
+    _selfUpdateCancelToken?.cancel();
     super.dispose();
   }
 }

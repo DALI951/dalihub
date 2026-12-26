@@ -32,11 +32,29 @@ class HomeScreen extends StatefulWidget {
 
 class _HomeScreenState extends State<HomeScreen> {
   int _tab = 0; // 0: Portfolio, 1: Vault, 2: Radar & Downloads, 3: Settings
+  int _lastOpenDownloadsSignal = 0;
   final _pubSearchCtrl = TextEditingController();
   final _vaultSearchCtrl = TextEditingController();
 
   @override
+  void initState() {
+    super.initState();
+    _lastOpenDownloadsSignal = widget.controller.openDownloadsSignal;
+    widget.controller.addListener(_handleControllerSignals);
+  }
+
+  void _handleControllerSignals() {
+    if (!mounted) return;
+    final sig = widget.controller.openDownloadsSignal;
+    if (sig != _lastOpenDownloadsSignal) {
+      _lastOpenDownloadsSignal = sig;
+      setState(() => _tab = 2);
+    }
+  }
+
+  @override
   void dispose() {
+    widget.controller.removeListener(_handleControllerSignals);
     _pubSearchCtrl.dispose();
     _vaultSearchCtrl.dispose();
     super.dispose();
@@ -55,12 +73,23 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   Future<void> _quickDownload(RepoApp app, AppRelease rel, ReleaseAsset asset) async {
-    _snack('Downloading ${asset.name}…');
+    final key = '${app.name}::${asset.name}';
+    if (widget.controller.isDownloadInFlight(key)) {
+      _snack('${asset.name} is already downloading.');
+      return;
+    }
+    _snack(
+      Platform.isAndroid
+          ? 'Downloading ${asset.name} in background…'
+          : 'Downloading ${asset.name}…',
+    );
     final rec = await widget.controller.downloadAsset(app, rel, asset);
     if (!mounted) return;
     if (rec.status == DownloadStatus.completed) {
       if (Platform.isAndroid && asset.name.toLowerCase().endsWith('.apk')) {
-        _snack('Downloaded ${asset.name} — opening installer.');
+        if (!rec.pendingInstall) {
+          _snack('Downloaded ${asset.name} — opening installer.');
+        }
       } else {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
@@ -148,6 +177,8 @@ class _HomeScreenState extends State<HomeScreen> {
                             _buildTopBar(ctrl, isDesktop),
                             if (ctrl.selfUpdate?.hasUpdate == true)
                               _buildUpdateBanner(ctrl),
+                            if (ctrl.pendingInstallDownloads.isNotEmpty)
+                              _buildPendingInstallBanner(ctrl),
                             Expanded(
                               child: IndexedStack(
                                 index: _tab,
@@ -159,6 +190,8 @@ class _HomeScreenState extends State<HomeScreen> {
                                 ],
                               ),
                             ),
+                            if (ctrl.activeDownloads.isNotEmpty)
+                              _buildActiveDownloadDock(ctrl),
                           ],
                         ),
                       ),
@@ -493,7 +526,10 @@ class _HomeScreenState extends State<HomeScreen> {
   Widget _buildUpdateBanner(HubController ctrl) {
     final upd = ctrl.selfUpdate!;
     final dl = ctrl.selfUpdateDownload;
-    final busy = dl?.status == DownloadStatus.downloading;
+    final busy = ctrl.isSelfUpdating;
+    final ready = dl != null &&
+        dl.status == DownloadStatus.completed &&
+        File(dl.localPath).existsSync();
     return Container(
       width: double.infinity,
       padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
@@ -506,34 +542,211 @@ class _HomeScreenState extends State<HomeScreen> {
         ),
         border: const Border(bottom: BorderSide(color: CinemaColors.borderBright)),
       ),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Row(
+            children: [
+              const Icon(Icons.system_update_rounded, size: 18, color: CinemaColors.gold),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Text(
+                  busy
+                      ? 'Downloading DaliHub ${upd.latestTag} (${((dl?.progress ?? 0) * 100).toStringAsFixed(0)}%)'
+                          '${(dl?.bytesPerSec ?? 0) > 0 ? ' · ${formatBytes(dl!.bytesPerSec.round())}/s' : ''}'
+                          '${(dl?.etaLabel ?? '').isNotEmpty ? ' · ${dl!.etaLabel}' : ''}'
+                      : ready
+                          ? 'DaliHub ${upd.latestTag} downloaded — ready to install!'
+                          : 'DaliHub ${upd.latestTag} is available (you have v$kAppVersion)',
+                  style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600),
+                ),
+              ),
+              if (busy)
+                TextButton.icon(
+                  onPressed: ctrl.cancelSelfUpdate,
+                  style: TextButton.styleFrom(
+                    foregroundColor: const Color(0xFFFECDD3),
+                    visualDensity: VisualDensity.compact,
+                  ),
+                  icon: const Icon(Icons.stop_circle_outlined, size: 15),
+                  label: const Text('Stop', style: TextStyle(fontSize: 12)),
+                )
+              else if (ready && Platform.isAndroid)
+                FilledButton.icon(
+                  onPressed: () async {
+                    final r = await ctrl.installApkWithAutoLockGrace(dl.localPath, key: dl.key);
+                    if (r == 'permission_required') {
+                      _snack('Allow "Install unknown apps" for DaliHub, then tap Install again.');
+                    }
+                  },
+                  style: FilledButton.styleFrom(
+                    backgroundColor: CinemaColors.mint,
+                    foregroundColor: const Color(0xFF032117),
+                    visualDensity: VisualDensity.compact,
+                    shape: const StadiumBorder(),
+                  ),
+                  icon: const Icon(Icons.install_mobile_rounded, size: 15),
+                  label: const Text('Install Now', style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700)),
+                )
+              else
+                FilledButton(
+                  onPressed: busy
+                      ? null
+                      : () async {
+                          final msg = await ctrl.downloadAndApplySelfUpdate();
+                          _snack(msg);
+                        },
+                  style: FilledButton.styleFrom(
+                    backgroundColor: CinemaColors.crimson,
+                    foregroundColor: Colors.white,
+                    visualDensity: VisualDensity.compact,
+                    shape: const StadiumBorder(),
+                  ),
+                  child: const Text('Update Now', style: TextStyle(fontSize: 12)),
+                ),
+            ],
+          ),
+          if (busy) ...[
+            const SizedBox(height: 6),
+            ClipRRect(
+              borderRadius: BorderRadius.circular(99),
+              child: LinearProgressIndicator(
+                value: (dl != null && dl.totalBytes > 0) ? dl.progress : null,
+                minHeight: 3.5,
+                color: CinemaColors.gold,
+                backgroundColor: Colors.white.withValues(alpha: 0.12),
+              ),
+            ),
+          ],
+        ],
+      ),
+    );
+  }
+
+  Widget _buildPendingInstallBanner(HubController ctrl) {
+    final pending = ctrl.pendingInstallDownloads;
+    if (pending.isEmpty) return const SizedBox.shrink();
+    final first = pending.first;
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
+      decoration: BoxDecoration(
+        color: CinemaColors.mint.withValues(alpha: 0.14),
+        border: Border(bottom: BorderSide(color: CinemaColors.mint.withValues(alpha: 0.4))),
+      ),
       child: Row(
         children: [
-          const Icon(Icons.system_update_rounded, size: 18, color: CinemaColors.gold),
+          const Icon(Icons.install_mobile_rounded, size: 18, color: CinemaColors.mint),
           const SizedBox(width: 10),
           Expanded(
             child: Text(
-              busy
-                  ? 'Downloading DaliHub ${upd.latestTag} (${(dl!.progress * 100).toStringAsFixed(0)}%)…'
-                  : 'DaliHub ${upd.latestTag} is available (you have v$kAppVersion)',
+              pending.length == 1
+                  ? '${first.appTitle} ${first.tagName} finished downloading in background'
+                  : '${pending.length} APKs finished downloading in background',
               style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600),
             ),
           ),
           FilledButton(
-            onPressed: busy
-                ? null
-                : () async {
-                    final msg = await ctrl.downloadAndApplySelfUpdate();
-                    _snack(msg);
-                  },
+            onPressed: () async {
+              final r = await ctrl.installApkWithAutoLockGrace(first.localPath, key: first.key);
+              if (r == 'permission_required') {
+                _snack('Enable "Install unknown apps" for DaliHub, then tap Install again.');
+              }
+            },
             style: FilledButton.styleFrom(
-              backgroundColor: CinemaColors.crimson,
-              foregroundColor: Colors.white,
+              backgroundColor: CinemaColors.mint,
+              foregroundColor: const Color(0xFF032117),
               visualDensity: VisualDensity.compact,
               shape: const StadiumBorder(),
             ),
-            child: Text(busy ? 'Updating…' : 'Update Now', style: const TextStyle(fontSize: 12)),
+            child: const Text('Install APK', style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700)),
           ),
         ],
+      ),
+    );
+  }
+
+  Widget _buildActiveDownloadDock(HubController ctrl) {
+    final active = ctrl.activeDownloads;
+    if (active.isEmpty) return const SizedBox.shrink();
+    final primary = active.first;
+    final pct = (primary.progress * 100).toStringAsFixed(0);
+    final speed = primary.bytesPerSec > 0 ? ' · ${formatBytes(primary.bytesPerSec.round())}/s' : '';
+    final eta = primary.etaLabel.isNotEmpty ? ' · ${primary.etaLabel}' : '';
+
+    return InkWell(
+      onTap: () => setState(() => _tab = 2),
+      child: Container(
+        width: double.infinity,
+        padding: const EdgeInsets.fromLTRB(16, 10, 12, 10),
+        decoration: const BoxDecoration(
+          color: Color(0xF010101A),
+          border: Border(top: BorderSide(color: CinemaColors.borderBright)),
+        ),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Row(
+              children: [
+                const SizedBox(
+                  width: 15,
+                  height: 15,
+                  child: CircularProgressIndicator(
+                    strokeWidth: 2,
+                    color: CinemaColors.mint,
+                  ),
+                ),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        active.length == 1
+                            ? 'Downloading ${primary.appTitle} ${primary.tagName}'
+                            : 'Downloading ${active.length} files · ${primary.appTitle}',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700),
+                      ),
+                      const SizedBox(height: 1),
+                      Text(
+                        '$pct% · ${formatBytes(primary.receivedBytes)} / ${formatBytes(primary.totalBytes)}$speed$eta'
+                        '${Platform.isAndroid ? ' · Active in background' : ''}',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(
+                          fontFamily: 'monospace',
+                          fontSize: 10.5,
+                          color: CinemaColors.textMuted,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                TextButton.icon(
+                  onPressed: () => ctrl.cancelDownload(primary.key),
+                  style: TextButton.styleFrom(
+                    foregroundColor: CinemaColors.crimson,
+                    visualDensity: VisualDensity.compact,
+                  ),
+                  icon: const Icon(Icons.stop_circle_outlined, size: 15),
+                  label: const Text('Stop', style: TextStyle(fontSize: 11.5)),
+                ),
+              ],
+            ),
+            const SizedBox(height: 6),
+            ClipRRect(
+              borderRadius: BorderRadius.circular(99),
+              child: LinearProgressIndicator(
+                value: primary.totalBytes > 0 ? primary.progress : null,
+                minHeight: 3.5,
+                color: CinemaColors.mint,
+                backgroundColor: Colors.white.withValues(alpha: 0.08),
+              ),
+            ),
+          ],
+        ),
       ),
     );
   }
@@ -912,11 +1125,12 @@ class _HomeScreenState extends State<HomeScreen> {
         // Downloads Manager
         Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          crossAxisAlignment: CrossAxisAlignment.end,
           children: [
-            const Column(
+            Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(
+                const Text(
                   'LOCAL BINARIES',
                   style: TextStyle(
                     fontFamily: 'monospace',
@@ -926,23 +1140,57 @@ class _HomeScreenState extends State<HomeScreen> {
                     fontWeight: FontWeight.w700,
                   ),
                 ),
-                SizedBox(height: 3),
-                Text(
+                const SizedBox(height: 3),
+                const Text(
                   'Downloads & Installers',
                   style: TextStyle(fontSize: 22, fontWeight: FontWeight.w900),
                 ),
+                if (ctrl.downloadsStorageBytes > 0)
+                  Padding(
+                    padding: const EdgeInsets.only(top: 2),
+                    child: Text(
+                      'Cached on device: ${formatBytes(ctrl.downloadsStorageBytes)}'
+                      '${Platform.isAndroid ? ' · Background service enabled' : ''}',
+                      style: const TextStyle(
+                        fontFamily: 'monospace',
+                        fontSize: 11,
+                        color: CinemaColors.textDim,
+                      ),
+                    ),
+                  ),
               ],
             ),
-            if (Platform.isWindows)
-              OutlinedButton.icon(
-                onPressed: () async {
-                  final dir = await ctrl.platform.getDownloadsRoot();
-                  await Process.start('explorer.exe', [dir.path], mode: ProcessStartMode.detached);
-                },
-                style: OutlinedButton.styleFrom(shape: const StadiumBorder()),
-                icon: const Icon(Icons.folder_open_rounded, size: 16),
-                label: const Text('Open Folder'),
-              ),
+            Wrap(
+              spacing: 8,
+              children: [
+                if (downloads.any((d) => d.status != DownloadStatus.downloading))
+                  OutlinedButton.icon(
+                    onPressed: () async {
+                      final count = await ctrl.clearCompletedDownloads();
+                      _snack('Cleared $count downloaded ${count == 1 ? 'file' : 'files'}.');
+                    },
+                    style: OutlinedButton.styleFrom(
+                      visualDensity: VisualDensity.compact,
+                      shape: const StadiumBorder(),
+                    ),
+                    icon: const Icon(Icons.cleaning_services_outlined, size: 15),
+                    label: const Text('Clear'),
+                  ),
+                if (Platform.isWindows)
+                  OutlinedButton.icon(
+                    onPressed: () async {
+                      final dir = await ctrl.platform.getDownloadsRoot();
+                      await Process.start('explorer.exe', [dir.path], mode: ProcessStartMode.detached);
+                    },
+                    style: OutlinedButton.styleFrom(
+                      visualDensity: VisualDensity.compact,
+                      shape: const StadiumBorder(),
+                    ),
+                    icon: const Icon(Icons.folder_open_rounded, size: 16),
+                    label: const Text('Open Folder'),
+                  ),
+              ],
+            ),
           ],
         ),
         const SizedBox(height: 12),
@@ -950,19 +1198,30 @@ class _HomeScreenState extends State<HomeScreen> {
           _EmptyBox(
             icon: Icons.download_for_offline_outlined,
             title: 'No downloaded files yet',
-            subtitle: 'Tap any release file on Portfolio or Vault to download & install directly here.',
+            subtitle: Platform.isAndroid
+                ? 'Tap any release APK on Portfolio or Vault — downloads continue safely in the background even if you switch apps.'
+                : 'Tap any release file on Portfolio or Vault to download & install directly here.',
           )
         else
           ...downloads.map((d) {
             final isDl = d.status == DownloadStatus.downloading;
             final isOk = d.status == DownloadStatus.completed;
+            final isFailed = d.status == DownloadStatus.failed;
+            final isCancelled = d.status == DownloadStatus.cancelled;
+            final isApk = d.assetName.toLowerCase().endsWith('.apk');
             return Container(
               margin: const EdgeInsets.only(bottom: 10),
               padding: const EdgeInsets.all(14),
               decoration: BoxDecoration(
                 borderRadius: BorderRadius.circular(18),
                 color: CinemaColors.surface,
-                border: Border.all(color: CinemaColors.border),
+                border: Border.all(
+                  color: d.pendingInstall
+                      ? CinemaColors.mint.withValues(alpha: 0.55)
+                      : isFailed
+                          ? CinemaColors.crimson.withValues(alpha: 0.45)
+                          : CinemaColors.border,
+                ),
               ),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
@@ -973,18 +1232,35 @@ class _HomeScreenState extends State<HomeScreen> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Row(
+                            Wrap(
+                              spacing: 6,
+                              runSpacing: 4,
+                              crossAxisAlignment: WrapCrossAlignment.center,
                               children: [
                                 Text(
                                   d.appTitle,
                                   style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15),
                                 ),
-                                const SizedBox(width: 8),
                                 StatusPill(label: d.tagName, color: Colors.white),
-                                if (d.isPrivate) ...[
-                                  const SizedBox(width: 6),
+                                if (d.pendingInstall)
+                                  const StatusPill(
+                                    label: 'READY TO INSTALL',
+                                    color: CinemaColors.mint,
+                                    filled: true,
+                                  )
+                                else if (isFailed)
+                                  const StatusPill(
+                                    label: 'FAILED',
+                                    color: CinemaColors.crimson,
+                                    filled: true,
+                                  )
+                                else if (isCancelled)
+                                  const StatusPill(
+                                    label: 'CANCELLED',
+                                    color: CinemaColors.textDim,
+                                  ),
+                                if (d.isPrivate)
                                   const Icon(Icons.lock_rounded, size: 13, color: CinemaColors.gold),
-                                ],
                               ],
                             ),
                             const SizedBox(height: 3),
@@ -1000,30 +1276,64 @@ class _HomeScreenState extends State<HomeScreen> {
                         ),
                       ),
                       if (isDl)
-                        IconButton(
-                          tooltip: 'Cancel',
+                        TextButton.icon(
                           onPressed: () => ctrl.cancelDownload(d.key),
-                          icon: const Icon(Icons.close_rounded, color: CinemaColors.crimson),
+                          style: TextButton.styleFrom(
+                            foregroundColor: CinemaColors.crimson,
+                            visualDensity: VisualDensity.compact,
+                          ),
+                          icon: const Icon(Icons.stop_circle_outlined, size: 16),
+                          label: const Text('Stop'),
                         )
                       else ...[
                         if (isOk)
                           FilledButton.tonal(
                             onPressed: () async {
                               try {
-                                await ctrl.platform.openDownloadedFile(d.localPath);
+                                if (Platform.isAndroid && isApk) {
+                                  final r = await ctrl.installApkWithAutoLockGrace(
+                                    d.localPath,
+                                    key: d.key,
+                                  );
+                                  if (r == 'permission_required') {
+                                    _snack('Enable "Install unknown apps" for DaliHub, then tap Install again.');
+                                  }
+                                } else {
+                                  await ctrl.platform.openDownloadedFile(d.localPath);
+                                }
                               } catch (e) {
                                 _snack('Could not open file: $e');
+                              }
+                            },
+                            style: FilledButton.styleFrom(
+                              backgroundColor: d.pendingInstall
+                                  ? CinemaColors.mint
+                                  : null,
+                              foregroundColor: d.pendingInstall
+                                  ? const Color(0xFF032117)
+                                  : null,
+                              visualDensity: VisualDensity.compact,
+                              shape: const StadiumBorder(),
+                            ),
+                            child: Text(
+                              Platform.isAndroid && isApk ? 'Install APK' : 'Open',
+                              style: const TextStyle(fontWeight: FontWeight.w700),
+                            ),
+                          ),
+                        if (isFailed || isCancelled)
+                          FilledButton.tonalIcon(
+                            onPressed: () async {
+                              final retried = await ctrl.retryDownload(d);
+                              if (retried == null) {
+                                _snack('Could not locate release to retry. Sync catalog first.');
                               }
                             },
                             style: FilledButton.styleFrom(
                               visualDensity: VisualDensity.compact,
                               shape: const StadiumBorder(),
                             ),
-                            child: Text(
-                              Platform.isAndroid && d.assetName.toLowerCase().endsWith('.apk')
-                                  ? 'Install'
-                                  : 'Open',
-                            ),
+                            icon: const Icon(Icons.refresh_rounded, size: 15),
+                            label: const Text('Retry'),
                           ),
                         if (isOk && Platform.isWindows)
                           IconButton(
@@ -1041,10 +1351,33 @@ class _HomeScreenState extends State<HomeScreen> {
                   ),
                   if (isDl) ...[
                     const SizedBox(height: 8),
-                    LinearProgressIndicator(
-                      value: d.totalBytes > 0 ? d.progress : null,
-                      color: CinemaColors.crimson,
-                      backgroundColor: Colors.white.withValues(alpha: 0.08),
+                    ClipRRect(
+                      borderRadius: BorderRadius.circular(99),
+                      child: LinearProgressIndicator(
+                        value: d.totalBytes > 0 ? d.progress : null,
+                        minHeight: 5,
+                        color: CinemaColors.mint,
+                        backgroundColor: Colors.white.withValues(alpha: 0.08),
+                      ),
+                    ),
+                    const SizedBox(height: 5),
+                    Text(
+                      '${(d.progress * 100).toStringAsFixed(0)}% · ${formatBytes(d.receivedBytes)} / ${formatBytes(d.totalBytes)}'
+                      '${d.bytesPerSec > 0 ? ' · ${formatBytes(d.bytesPerSec.round())}/s' : ''}'
+                      '${d.etaLabel.isNotEmpty ? ' · ${d.etaLabel}' : ''}'
+                      '${Platform.isAndroid ? ' · Continues in background' : ''}',
+                      style: const TextStyle(
+                        fontFamily: 'monospace',
+                        fontSize: 10.5,
+                        color: CinemaColors.textMuted,
+                      ),
+                    ),
+                  ],
+                  if (isFailed && d.errorMessage != null && d.errorMessage!.isNotEmpty) ...[
+                    const SizedBox(height: 6),
+                    Text(
+                      d.errorMessage!,
+                      style: const TextStyle(fontSize: 11.5, color: Color(0xFFFDA4AF)),
                     ),
                   ],
                 ],
@@ -1197,7 +1530,7 @@ class _HomeScreenState extends State<HomeScreen> {
   Widget _buildSettingsTab(HubController ctrl) {
     final upd = ctrl.selfUpdate;
     final updDl = ctrl.selfUpdateDownload;
-    final updating = updDl?.status == DownloadStatus.downloading;
+    final updating = ctrl.isSelfUpdating;
 
     return Center(
       child: ConstrainedBox(
@@ -1356,6 +1689,118 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
             const SizedBox(height: 16),
 
+            // Background Downloads & Permissions Card
+            _SettingsSection(
+              title: 'Downloads & Storage',
+              icon: Icons.downloading_rounded,
+              children: [
+                if (Platform.isAndroid) ...[
+                  SwitchListTile(
+                    value: ctrl.autoInstallOnAndroid,
+                    activeThumbColor: CinemaColors.crimson,
+                    title: const Text('Auto-Open APK Installer'),
+                    subtitle: const Text(
+                      'Opens Android installer right away when DaliHub is on screen; in background, posts a tap-to-install notification',
+                    ),
+                    onChanged: (v) => ctrl.setAutoInstallOnAndroid(v),
+                  ),
+                  const Divider(height: 1, color: CinemaColors.border),
+                  ListTile(
+                    title: const Text('Background Download Notifications'),
+                    subtitle: Text(
+                      ctrl.notificationsEnabled
+                          ? 'Active — live progress bar and completion alerts enabled'
+                          : 'Disabled — enable so Android shows live progress and install alerts',
+                    ),
+                    trailing: ctrl.notificationsEnabled
+                        ? const StatusPill(label: 'ENABLED', color: CinemaColors.mint)
+                        : FilledButton.tonal(
+                            onPressed: () async {
+                              final ok = await ctrl.requestAndroidNotifications();
+                              if (!ok) {
+                                await ctrl.platform.openNotificationSettings();
+                              }
+                            },
+                            child: const Text('Enable'),
+                          ),
+                  ),
+                  const Divider(height: 1, color: CinemaColors.border),
+                  ListTile(
+                    title: const Text('Install Unknown Apps Permission'),
+                    subtitle: Text(
+                      ctrl.canInstallPackages
+                          ? 'Allowed — one-tap APK installs ready'
+                          : 'Required by Android to install downloaded APKs',
+                    ),
+                    trailing: ctrl.canInstallPackages
+                        ? const StatusPill(label: 'ALLOWED', color: CinemaColors.mint)
+                        : FilledButton.tonal(
+                            onPressed: () async {
+                              ctrl.suppressAutoLockTemporarily();
+                              await ctrl.platform.openInstallPermissionSettings();
+                            },
+                            child: const Text('Allow'),
+                          ),
+                  ),
+                  const Divider(height: 1, color: CinemaColors.border),
+                ],
+                ListTile(
+                  title: const Text('Downloaded Files Cache'),
+                  subtitle: Text(
+                    'Currently using ${formatBytes(ctrl.downloadsStorageBytes)} on this device',
+                  ),
+                  trailing: OutlinedButton.icon(
+                    onPressed: ctrl.downloadsStorageBytes == 0
+                        ? null
+                        : () async {
+                            final count = await ctrl.clearCompletedDownloads();
+                            _snack('Cleared $count downloaded ${count == 1 ? 'file' : 'files'}.');
+                          },
+                    style: OutlinedButton.styleFrom(shape: const StadiumBorder()),
+                    icon: const Icon(Icons.cleaning_services_outlined, size: 15),
+                    label: const Text('Clear Cache'),
+                  ),
+                ),
+              ],
+            ),
+            const SizedBox(height: 16),
+
+            // Backup & Restore Card
+            _SettingsSection(
+              title: 'Metadata Backup & Restore',
+              icon: Icons.backup_rounded,
+              children: [
+                ListTile(
+                  title: const Text('Pinned Apps, Versions & Preferences'),
+                  subtitle: const Text(
+                    'Export or restore pins, tracked versions, and settings (GitHub token & PIN are never included)',
+                  ),
+                  trailing: Wrap(
+                    spacing: 8,
+                    children: [
+                      OutlinedButton.icon(
+                        onPressed: () async {
+                          final json = ctrl.exportPreferencesBackupJson();
+                          await Clipboard.setData(ClipboardData(text: json));
+                          _snack('Backup JSON copied to clipboard.');
+                        },
+                        style: OutlinedButton.styleFrom(shape: const StadiumBorder()),
+                        icon: const Icon(Icons.copy_rounded, size: 15),
+                        label: const Text('Export'),
+                      ),
+                      FilledButton.tonalIcon(
+                        onPressed: () => _showBackupImportDialog(ctrl),
+                        style: FilledButton.styleFrom(shape: const StadiumBorder()),
+                        icon: const Icon(Icons.restore_rounded, size: 15),
+                        label: const Text('Restore'),
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+            ),
+            const SizedBox(height: 16),
+
             // Self-Updater Card
             _SettingsSection(
               title: 'DaliHub App Updates',
@@ -1399,9 +1844,38 @@ class _HomeScreenState extends State<HomeScreen> {
                       ),
                       if (updating) ...[
                         const SizedBox(height: 12),
-                        LinearProgressIndicator(
-                          value: updDl!.totalBytes > 0 ? updDl.progress : null,
-                          color: CinemaColors.crimson,
+                        ClipRRect(
+                          borderRadius: BorderRadius.circular(99),
+                          child: LinearProgressIndicator(
+                            value: updDl != null && updDl.totalBytes > 0 ? updDl.progress : null,
+                            minHeight: 5,
+                            color: CinemaColors.crimson,
+                          ),
+                        ),
+                        const SizedBox(height: 6),
+                        Row(
+                          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                          children: [
+                            Text(
+                              '${((updDl?.progress ?? 0) * 100).toStringAsFixed(0)}%'
+                              '${(updDl?.bytesPerSec ?? 0) > 0 ? ' · ${formatBytes(updDl!.bytesPerSec.round())}/s' : ''}'
+                              '${(updDl?.etaLabel ?? '').isNotEmpty ? ' · ${updDl!.etaLabel}' : ''}',
+                              style: const TextStyle(
+                                fontFamily: 'monospace',
+                                fontSize: 11,
+                                color: CinemaColors.textMuted,
+                              ),
+                            ),
+                            TextButton.icon(
+                              onPressed: ctrl.cancelSelfUpdate,
+                              style: TextButton.styleFrom(
+                                foregroundColor: CinemaColors.crimson,
+                                visualDensity: VisualDensity.compact,
+                              ),
+                              icon: const Icon(Icons.stop_circle_outlined, size: 15),
+                              label: const Text('Stop'),
+                            ),
+                          ],
                         ),
                       ],
                       const SizedBox(height: 14),
@@ -1468,6 +1942,65 @@ class _HomeScreenState extends State<HomeScreen> {
         ),
       ),
     );
+  }
+
+  Future<void> _showBackupImportDialog(HubController ctrl) async {
+    final textCtrl = TextEditingController();
+    final imported = await showDialog<String>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        backgroundColor: CinemaColors.surfaceSolid,
+        title: const Text('Restore Backup JSON'),
+        content: SizedBox(
+          width: 440,
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              const Text(
+                'Paste previously exported DaliHub backup JSON below.',
+                style: TextStyle(fontSize: 12.5, color: CinemaColors.textMuted),
+              ),
+              const SizedBox(height: 10),
+              TextField(
+                controller: textCtrl,
+                maxLines: 7,
+                style: const TextStyle(fontFamily: 'monospace', fontSize: 11.5),
+                decoration: const InputDecoration(
+                  hintText: '{"schema": "dalihub_backup_v1", ...}',
+                ),
+              ),
+              const SizedBox(height: 8),
+              TextButton.icon(
+                onPressed: () async {
+                  final clip = await Clipboard.getData(Clipboard.kTextPlain);
+                  if (clip?.text != null) textCtrl.text = clip!.text!;
+                },
+                icon: const Icon(Icons.content_paste_rounded, size: 15),
+                label: const Text('Paste from Clipboard'),
+              ),
+            ],
+          ),
+        ),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(ctx), child: const Text('Cancel')),
+          FilledButton(
+            onPressed: () => Navigator.pop(ctx, textCtrl.text.trim()),
+            style: FilledButton.styleFrom(backgroundColor: CinemaColors.crimson),
+            child: const Text('Restore'),
+          ),
+        ],
+      ),
+    );
+    textCtrl.dispose();
+    if (imported != null && imported.isNotEmpty) {
+      try {
+        final msg = await ctrl.importPreferencesBackupJson(imported);
+        _snack(msg);
+      } catch (e) {
+        _snack('Restore failed: $e');
+      }
+    }
   }
 
   Future<void> _showPinEditor(HubController ctrl) async {
@@ -1649,9 +2182,19 @@ class _HomeScreenState extends State<HomeScreen> {
               activeDownload: dl,
               onTap: () => showAppDetailSheet(context, controller: ctrl, app: app),
               onQuickDownload: (rel, asset) => _quickDownload(app, rel, asset),
+              onCancelDownload: (key) => ctrl.cancelDownload(key),
               onTogglePin: allowPin ? () => ctrl.togglePin(app.name) : null,
               onOpenDownloaded: dl != null && dl.status == DownloadStatus.completed
-                  ? () => ctrl.platform.openDownloadedFile(dl.localPath)
+                  ? () async {
+                      if (Platform.isAndroid && dl.assetName.toLowerCase().endsWith('.apk')) {
+                        final r = await ctrl.installApkWithAutoLockGrace(dl.localPath, key: dl.key);
+                        if (r == 'permission_required') {
+                          _snack('Enable "Install unknown apps" for DaliHub, then tap Install again.');
+                        }
+                      } else {
+                        await ctrl.platform.openDownloadedFile(dl.localPath);
+                      }
+                    }
                   : null,
             );
           },

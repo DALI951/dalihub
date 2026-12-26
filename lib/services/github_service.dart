@@ -490,7 +490,8 @@ class GitHubService {
     throw HttpException('Asset "$assetName" not found in release $tagName.');
   }
 
-  /// Streams a release binary (PUBLIC or PRIVATE!) to [destPath] with progress & cancel support.
+  /// Streams a release binary (PUBLIC or PRIVATE!) to [destPath] with progress, HTTP Range
+  /// resume/retry, rolling speed calculation, and cancel support.
   /// Handles HTTP 301/302/303/307/308 redirects manually so `Authorization` is NEVER forwarded
   /// to GitHub's signed Azure/S3 blob CDN (which rejects auth headers with 400/401!).
   Future<File> downloadReleaseAsset({
@@ -503,7 +504,7 @@ class GitHubService {
     DownloadCancelToken? cancelToken,
     void Function(int received, int total, double bytesPerSec)? onProgress,
   }) async {
-    Uri currentUri;
+    Uri initialUri;
     var useGitHubApiAuth = false;
 
     if (isPrivate) {
@@ -518,104 +519,191 @@ class GitHubService {
               assetName: asset.name,
               token: token,
             );
-      currentUri = Uri.parse(apiUrl);
+      initialUri = Uri.parse(apiUrl);
       useGitHubApiAuth = true;
     } else {
-      currentUri = Uri.parse(asset.downloadUrl);
+      initialUri = Uri.parse(asset.downloadUrl);
     }
 
-    final httpClient = HttpClient()
-      ..connectionTimeout = const Duration(seconds: 25)
-      ..userAgent = _userAgent;
-    cancelToken?.attach(httpClient);
+    final destFile = File(destPath);
+    await destFile.parent.create(recursive: true);
+    final tmpFile = File('$destPath.part');
 
-    try {
-      HttpClientResponse? response;
-      for (var hop = 0; hop < 8; hop++) {
+    const maxRetries = 3;
+    Object? lastError;
+
+    for (var attempt = 0; attempt <= maxRetries; attempt++) {
+      if (cancelToken?.isCancelled == true) {
+        await _safeDelete(tmpFile);
+        throw StateError('Download cancelled.');
+      }
+      if (attempt > 0) {
+        await Future<void>.delayed(Duration(milliseconds: 1200 * attempt));
         if (cancelToken?.isCancelled == true) {
+          await _safeDelete(tmpFile);
           throw StateError('Download cancelled.');
         }
-        final req = await httpClient.getUrl(currentUri);
-        req.followRedirects = false;
-        req.headers.set(HttpHeaders.userAgentHeader, _userAgent);
-
-        // Only attach GitHub Bearer token to api.github.com — never to redirected CDN URLs!
-        if (useGitHubApiAuth && currentUri.host == 'api.github.com') {
-          req.headers.set(HttpHeaders.authorizationHeader, 'Bearer ${token!.trim()}');
-          req.headers.set(HttpHeaders.acceptHeader, 'application/octet-stream');
-        } else {
-          req.headers.set(HttpHeaders.acceptHeader, '*/*');
-        }
-
-        final res = await req.close();
-        if (res.statusCode == 301 ||
-            res.statusCode == 302 ||
-            res.statusCode == 303 ||
-            res.statusCode == 307 ||
-            res.statusCode == 308) {
-          final loc = res.headers.value(HttpHeaders.locationHeader);
-          await res.drain<void>();
-          if (loc == null || loc.isEmpty) {
-            throw HttpException('Redirect missing Location header.');
-          }
-          currentUri = currentUri.resolve(loc);
-          continue;
-        }
-        response = res;
-        break;
       }
 
-      if (response == null) {
-        throw const HttpException('Too many redirects while downloading file.');
-      }
-      if (response.statusCode != 200) {
-        await response.drain<void>();
-        throw HttpException('Download failed (HTTP ${response.statusCode}).');
-      }
-
-      final destFile = File(destPath);
-      await destFile.parent.create(recursive: true);
-      final tmpFile = File('$destPath.part');
-      final sink = tmpFile.openWrite();
-
-      final total = response.contentLength > 0 ? response.contentLength : asset.size;
-      var received = 0;
-      final sw = Stopwatch()..start();
-      var lastEmitMs = 0;
+      final httpClient = HttpClient()
+        ..connectionTimeout = const Duration(seconds: 25)
+        ..idleTimeout = const Duration(seconds: 30)
+        ..userAgent = _userAgent;
+      cancelToken?.attach(httpClient);
 
       try {
-        await for (final chunk in response) {
+        var currentUri = initialUri;
+        var resumeFrom = await tmpFile.exists() ? await tmpFile.length() : 0;
+        HttpClientResponse? response;
+
+        for (var hop = 0; hop < 10; hop++) {
           if (cancelToken?.isCancelled == true) {
             throw StateError('Download cancelled.');
           }
-          sink.add(chunk);
-          received += chunk.length;
-          final elapsed = sw.elapsedMilliseconds;
-          if (elapsed - lastEmitMs >= 100) {
-            lastEmitMs = elapsed;
-            final bps = elapsed > 0 ? (received * 1000.0 / elapsed) : 0.0;
-            onProgress?.call(received, total, bps);
-          }
-        }
-        await sink.flush();
-        await sink.close();
-      } catch (e) {
-        await sink.close();
-        if (await tmpFile.exists()) {
-          await tmpFile.delete().catchError((_) => tmpFile);
-        }
-        rethrow;
-      }
+          final req = await httpClient.getUrl(currentUri);
+          req.followRedirects = false;
+          req.headers.set(HttpHeaders.userAgentHeader, _userAgent);
 
-      if (await destFile.exists()) {
-        await destFile.delete();
+          final isApiHost = currentUri.host == 'api.github.com';
+          if (useGitHubApiAuth && isApiHost) {
+            req.headers.set(HttpHeaders.authorizationHeader, 'Bearer ${token!.trim()}');
+            req.headers.set(HttpHeaders.acceptHeader, 'application/octet-stream');
+          } else {
+            req.headers.set(HttpHeaders.acceptHeader, '*/*');
+            if (resumeFrom > 0) {
+              req.headers.set(HttpHeaders.rangeHeader, 'bytes=$resumeFrom-');
+            }
+          }
+
+          final res = await req.close();
+          if (res.statusCode == 301 ||
+              res.statusCode == 302 ||
+              res.statusCode == 303 ||
+              res.statusCode == 307 ||
+              res.statusCode == 308) {
+            final loc = res.headers.value(HttpHeaders.locationHeader);
+            await res.drain<void>();
+            if (loc == null || loc.isEmpty) {
+              throw const HttpException('Redirect missing Location header.');
+            }
+            currentUri = currentUri.resolve(loc);
+            continue;
+          }
+          response = res;
+          break;
+        }
+
+        if (response == null) {
+          throw const HttpException('Too many redirects while downloading file.');
+        }
+        if (response.statusCode == 416 && resumeFrom > 0) {
+          await response.drain<void>();
+          await _safeDelete(tmpFile);
+          throw const HttpException('Range mismatch; retrying from start.');
+        }
+        if (response.statusCode == 401 ||
+            response.statusCode == 403 ||
+            response.statusCode == 404) {
+          await response.drain<void>();
+          await _safeDelete(tmpFile);
+          throw HttpException('Download failed (HTTP ${response.statusCode}).');
+        }
+        if (response.statusCode != 200 && response.statusCode != 206) {
+          await response.drain<void>();
+          throw HttpException('Download failed (HTTP ${response.statusCode}).');
+        }
+
+        final isResume = response.statusCode == 206 && resumeFrom > 0;
+        if (!isResume) {
+          resumeFrom = 0;
+        }
+
+        final contentLen = response.contentLength;
+        final total = isResume && contentLen > 0
+            ? resumeFrom + contentLen
+            : (contentLen > 0 ? contentLen : asset.size);
+
+        final sink = tmpFile.openWrite(mode: isResume ? FileMode.append : FileMode.write);
+        var received = resumeFrom;
+        final sw = Stopwatch()..start();
+        var lastEmitMs = 0;
+        var winStartMs = 0;
+        var winBytes = 0;
+        var smoothedBps = 0.0;
+
+        try {
+          await for (final chunk in response) {
+            if (cancelToken?.isCancelled == true) {
+              throw StateError('Download cancelled.');
+            }
+            sink.add(chunk);
+            received += chunk.length;
+            winBytes += chunk.length;
+
+            final elapsed = sw.elapsedMilliseconds;
+            final winElapsed = elapsed - winStartMs;
+            if (winElapsed >= 450) {
+              final instant = winBytes * 1000.0 / winElapsed;
+              smoothedBps = smoothedBps <= 0 ? instant : (smoothedBps * 0.65 + instant * 0.35);
+              winStartMs = elapsed;
+              winBytes = 0;
+            }
+            if (elapsed - lastEmitMs >= 120) {
+              lastEmitMs = elapsed;
+              onProgress?.call(received, total, smoothedBps);
+            }
+          }
+          await sink.flush();
+          await sink.close();
+        } catch (e) {
+          await sink.close();
+          if (cancelToken?.isCancelled == true) {
+            await _safeDelete(tmpFile);
+          }
+          rethrow;
+        }
+
+        if (total > 0 && received < total) {
+          throw HttpException('Connection closed early ($received / $total bytes).');
+        }
+
+        if (await destFile.exists()) {
+          await destFile.delete();
+        }
+        await tmpFile.rename(destPath);
+        onProgress?.call(received, total > 0 ? total : received, 0);
+        return destFile;
+      } catch (e) {
+        lastError = e;
+        if (cancelToken?.isCancelled == true) {
+          await _safeDelete(tmpFile);
+          rethrow;
+        }
+        // Do not retry auth/not-found errors
+        final msg = e.toString();
+        if (msg.contains('HTTP 401') || msg.contains('HTTP 403') || msg.contains('HTTP 404')) {
+          await _safeDelete(tmpFile);
+          rethrow;
+        }
+        if (attempt == maxRetries) {
+          await _safeDelete(tmpFile);
+          rethrow;
+        }
+      } finally {
+        httpClient.close(force: false);
       }
-      await tmpFile.rename(destPath);
-      onProgress?.call(received, total > 0 ? total : received, 0);
-      return destFile;
-    } finally {
-      httpClient.close(force: false);
     }
+
+    await _safeDelete(tmpFile);
+    throw lastError ?? const HttpException('Download failed.');
+  }
+
+  static Future<void> _safeDelete(File file) async {
+    try {
+      if (await file.exists()) {
+        await file.delete();
+      }
+    } catch (_) {}
   }
 
   static List<RepoApp> _sortApps(List<RepoApp> list) {

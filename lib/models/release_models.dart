@@ -1,7 +1,7 @@
 import 'dart:io' show Platform;
 import 'package:flutter/foundation.dart' show kIsWeb;
 
-const String kAppVersion = '1.0.0';
+const String kAppVersion = '1.1.0';
 const String kDefaultOwner = 'DALI951';
 const String kSelfRepo = 'dalihub';
 const String kPagesCatalogUrl = 'https://dali951.github.io/dalihub/catalog.json';
@@ -382,6 +382,8 @@ class DownloadRecord {
     required this.status,
     required this.updatedAt,
     this.isPrivate = false,
+    this.isSelfUpdate = false,
+    this.pendingInstall = false,
     this.errorMessage,
     this.bytesPerSec = 0,
   });
@@ -397,18 +399,25 @@ class DownloadRecord {
   final DownloadStatus status;
   final DateTime updatedAt;
   final bool isPrivate;
+  final bool isSelfUpdate;
+  final bool pendingInstall;
   final String? errorMessage;
   final double bytesPerSec;
 
   double get progress =>
       totalBytes > 0 ? (receivedBytes / totalBytes).clamp(0.0, 1.0) : 0.0;
 
+  String get etaLabel => formatEta(receivedBytes, totalBytes, bytesPerSec);
+
   DownloadRecord copyWith({
     int? receivedBytes,
     int? totalBytes,
     DownloadStatus? status,
     DateTime? updatedAt,
+    bool? isSelfUpdate,
+    bool? pendingInstall,
     String? errorMessage,
+    bool clearError = false,
     double? bytesPerSec,
   }) =>
       DownloadRecord(
@@ -423,26 +432,37 @@ class DownloadRecord {
         status: status ?? this.status,
         updatedAt: updatedAt ?? this.updatedAt,
         isPrivate: isPrivate,
-        errorMessage: errorMessage ?? this.errorMessage,
+        isSelfUpdate: isSelfUpdate ?? this.isSelfUpdate,
+        pendingInstall: pendingInstall ?? this.pendingInstall,
+        errorMessage: clearError ? null : (errorMessage ?? this.errorMessage),
         bytesPerSec: bytesPerSec ?? this.bytesPerSec,
       );
 
-  factory DownloadRecord.fromJson(Map<String, dynamic> j) => DownloadRecord(
-        key: (j['key'] ?? '').toString(),
-        repoName: (j['repoName'] ?? '').toString(),
-        appTitle: (j['appTitle'] ?? '').toString(),
-        tagName: (j['tagName'] ?? '').toString(),
-        assetName: (j['assetName'] ?? '').toString(),
-        localPath: (j['localPath'] ?? '').toString(),
-        receivedBytes: (j['receivedBytes'] as num?)?.toInt() ?? 0,
-        totalBytes: (j['totalBytes'] as num?)?.toInt() ?? 0,
-        status: DownloadStatus.values.firstWhere(
-          (s) => s.name == j['status'],
-          orElse: () => DownloadStatus.completed,
-        ),
-        updatedAt: DateTime.tryParse('${j['updatedAt'] ?? ''}') ?? DateTime.now(),
-        isPrivate: j['isPrivate'] == true,
-      );
+  factory DownloadRecord.fromJson(Map<String, dynamic> j) {
+    final updatedMs = (j['updatedAtMs'] as num?)?.toInt();
+    return DownloadRecord(
+      key: (j['key'] ?? '').toString(),
+      repoName: (j['repoName'] ?? '').toString(),
+      appTitle: (j['appTitle'] ?? '').toString(),
+      tagName: (j['tagName'] ?? '').toString(),
+      assetName: (j['assetName'] ?? '').toString(),
+      localPath: (j['localPath'] ?? '').toString(),
+      receivedBytes: (j['receivedBytes'] as num?)?.toInt() ?? 0,
+      totalBytes: (j['totalBytes'] as num?)?.toInt() ?? 0,
+      bytesPerSec: (j['bytesPerSec'] as num?)?.toDouble() ?? 0,
+      status: DownloadStatus.values.firstWhere(
+        (s) => s.name == j['status'],
+        orElse: () => DownloadStatus.completed,
+      ),
+      updatedAt: updatedMs != null
+          ? DateTime.fromMillisecondsSinceEpoch(updatedMs)
+          : (DateTime.tryParse('${j['updatedAt'] ?? ''}') ?? DateTime.now()),
+      isPrivate: j['isPrivate'] == true,
+      isSelfUpdate: j['isSelfUpdate'] == true,
+      pendingInstall: j['pendingInstall'] == true,
+      errorMessage: j['errorMessage']?.toString(),
+    );
+  }
 
   Map<String, dynamic> toJson() => {
         'key': key,
@@ -456,6 +476,9 @@ class DownloadRecord {
         'status': status.name,
         'updatedAt': updatedAt.toUtc().toIso8601String(),
         'isPrivate': isPrivate,
+        'isSelfUpdate': isSelfUpdate,
+        'pendingInstall': pendingInstall,
+        if (errorMessage != null) 'errorMessage': errorMessage,
       };
 }
 
@@ -615,6 +638,18 @@ String formatBytes(int bytes) {
   }
   final decimals = (value >= 10 || idx == 0) ? 0 : 1;
   return '${value.toStringAsFixed(decimals)} ${units[idx]}';
+}
+
+String formatEta(int receivedBytes, int totalBytes, double bytesPerSec) {
+  if (totalBytes <= 0 || receivedBytes >= totalBytes || bytesPerSec <= 1024) {
+    return '';
+  }
+  final remainingSec = ((totalBytes - receivedBytes) / bytesPerSec).round();
+  if (remainingSec <= 0 || remainingSec > 36000) return '';
+  if (remainingSec < 60) return '~${remainingSec}s left';
+  final m = remainingSec ~/ 60;
+  final s = remainingSec % 60;
+  return '~${m}m ${s}s left';
 }
 
 String formatRelativeTime(DateTime? dt) {

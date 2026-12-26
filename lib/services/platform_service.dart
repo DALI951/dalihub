@@ -4,8 +4,39 @@ import 'package:flutter/services.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../models/release_models.dart';
+
+class ApkInfo {
+  const ApkInfo({
+    required this.packageName,
+    required this.versionName,
+    required this.versionCode,
+    required this.sizeBytes,
+  });
+
+  final String packageName;
+  final String versionName;
+  final int versionCode;
+  final int sizeBytes;
+}
+
 class PlatformService {
   static const _channel = MethodChannel('com.dali951.dalihub/platform');
+  static const _downloadEventsChannel = EventChannel('com.dali951.dalihub/download_events');
+
+  Stream<Map<String, dynamic>>? _downloadEventsStream;
+
+  /// Stream of live Android native foreground-service download events.
+  Stream<Map<String, dynamic>> get androidDownloadEvents {
+    if (!Platform.isAndroid) {
+      return const Stream.empty();
+    }
+    _downloadEventsStream ??= _downloadEventsChannel
+        .receiveBroadcastStream()
+        .where((e) => e is Map)
+        .map((e) => Map<String, dynamic>.from(e as Map));
+    return _downloadEventsStream!;
+  }
 
   Future<Directory> getDownloadsRoot() async {
     if (Platform.isWindows) {
@@ -36,6 +67,144 @@ class PlatformService {
     final dir = Directory('${root.path}${Platform.pathSeparator}$safeRepo');
     await dir.create(recursive: true);
     return '${dir.path}${Platform.pathSeparator}$safeFile';
+  }
+
+  Future<int> calculateDownloadsStorageBytes() async {
+    try {
+      final root = await getDownloadsRoot();
+      if (!await root.exists()) return 0;
+      var total = 0;
+      await for (final entity in root.list(recursive: true, followLinks: false)) {
+        if (entity is File) {
+          try {
+            total += await entity.length();
+          } catch (_) {}
+        }
+      }
+      return total;
+    } catch (_) {
+      return 0;
+    }
+  }
+
+  /// Starts a persistent Android Foreground Service download that keeps running
+  /// uninterrupted even when the user switches to another app or turns off the screen.
+  Future<bool> startAndroidBackgroundDownload({
+    required String key,
+    required String repoName,
+    required String appTitle,
+    required String tagName,
+    required String assetName,
+    required String destPath,
+    required String url,
+    required int totalBytes,
+    required bool isPrivate,
+    required bool isSelfUpdate,
+    required bool autoInstall,
+    String? token,
+  }) async {
+    if (!Platform.isAndroid) return false;
+    final ok = await _channel.invokeMethod<bool>('startBackgroundDownload', {
+      'key': key,
+      'repoName': repoName,
+      'appTitle': appTitle,
+      'tagName': tagName,
+      'assetName': assetName,
+      'destPath': destPath,
+      'url': url,
+      'totalBytes': totalBytes,
+      'isPrivate': isPrivate,
+      'isSelfUpdate': isSelfUpdate,
+      'autoInstall': autoInstall,
+      'token': token,
+      'userAgent': 'DaliHub/$kAppVersion (DALI951)',
+    });
+    return ok == true;
+  }
+
+  Future<void> cancelAndroidBackgroundDownload(String? key) async {
+    if (!Platform.isAndroid) return;
+    try {
+      await _channel.invokeMethod('cancelBackgroundDownload', {'key': key});
+    } catch (_) {}
+  }
+
+  Future<List<Map<String, dynamic>>> getAndroidBackgroundDownloads() async {
+    if (!Platform.isAndroid) return const [];
+    try {
+      final list = await _channel.invokeMethod<List<dynamic>>('getBackgroundDownloads');
+      if (list == null) return const [];
+      return list
+          .whereType<Map>()
+          .map((e) => Map<String, dynamic>.from(e))
+          .toList();
+    } catch (_) {
+      return const [];
+    }
+  }
+
+  Future<void> clearAndroidBackgroundDownloadRecord(String key) async {
+    if (!Platform.isAndroid) return;
+    try {
+      await _channel.invokeMethod('clearBackgroundDownloadRecord', {'key': key});
+    } catch (_) {}
+  }
+
+  Future<bool> canInstallPackages() async {
+    if (!Platform.isAndroid) return true;
+    try {
+      return (await _channel.invokeMethod<bool>('canInstallPackages')) == true;
+    } catch (_) {
+      return true;
+    }
+  }
+
+  Future<bool> areNotificationsEnabled() async {
+    if (!Platform.isAndroid) return true;
+    try {
+      return (await _channel.invokeMethod<bool>('areNotificationsEnabled')) == true;
+    } catch (_) {
+      return true;
+    }
+  }
+
+  Future<bool> requestNotificationPermission() async {
+    if (!Platform.isAndroid) return true;
+    try {
+      return (await _channel.invokeMethod<bool>('requestNotificationPermission')) == true;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  Future<void> openNotificationSettings() async {
+    if (!Platform.isAndroid) return;
+    try {
+      await _channel.invokeMethod('openNotificationSettings');
+    } catch (_) {}
+  }
+
+  Future<void> openInstallPermissionSettings() async {
+    if (!Platform.isAndroid) return;
+    try {
+      await _channel.invokeMethod('openInstallPermissionSettings');
+    } catch (_) {}
+  }
+
+  Future<ApkInfo?> inspectApk(String filePath) async {
+    if (!Platform.isAndroid) return null;
+    try {
+      final raw = await _channel.invokeMethod<Map<dynamic, dynamic>>('inspectApk', {'path': filePath});
+      if (raw == null) return null;
+      return ApkInfo(
+        packageName: (raw['packageName'] ?? '').toString(),
+        versionName: (raw['versionName'] ?? '').toString(),
+        versionCode: (raw['versionCode'] as num?)?.toInt() ?? 0,
+        sizeBytes: (raw['sizeBytes'] as num?)?.toInt() ?? 0,
+      );
+    } catch (_) {
+      return null;
+    }
   }
 
   /// Installs APK on Android (returns 'launched' or 'permission_required').
@@ -92,6 +261,17 @@ class PlatformService {
     }
     await Process.start('explorer.exe', [outDir], mode: ProcessStartMode.detached);
     return outDir;
+  }
+
+  /// Launches a downloaded Windows Setup `.exe` installer and closes DaliHub cleanly so files can update.
+  Future<void> launchWindowsSetupInstaller(String exePath) async {
+    if (!Platform.isWindows) return;
+    await Process.start(
+      exePath,
+      const ['/CLOSEAPPLICATIONS', '/RESTARTAPPLICATIONS'],
+      mode: ProcessStartMode.detached,
+    );
+    exit(0);
   }
 
   /// Applies an in-place Windows update from a downloaded `dalihub-windows-x64.zip`,

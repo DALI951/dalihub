@@ -5,6 +5,7 @@ import 'package:flutter/services.dart';
 import '../models/release_models.dart';
 import '../state/hub_controller.dart';
 import '../theme/cinema_theme.dart';
+import 'cinema_markdown.dart';
 
 Future<void> showAppDetailSheet(
   BuildContext context, {
@@ -339,15 +340,12 @@ class _AppDetailBodyState extends State<_AppDetailBody> {
                           color: Colors.white.withValues(alpha: 0.03),
                           border: Border.all(color: CinemaColors.border),
                         ),
-                        child: SelectableText(
-                          rel.body.trim().isEmpty
+                        child: CinemaMarkdown(
+                          data: rel.body.trim().isEmpty
                               ? 'No release notes published for ${rel.tagName}.'
                               : rel.body.trim(),
-                          style: const TextStyle(
-                            fontSize: 13.5,
-                            color: CinemaColors.textMuted,
-                            height: 1.56,
-                          ),
+                          accentColor: accent,
+                          onTapLink: (url) => widget.controller.platform.openExternalUrl(url),
                         ),
                       ),
                     ],
@@ -455,24 +453,40 @@ class _AssetTile extends StatelessWidget {
             ),
             const SizedBox(height: 6),
             Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
-                Text(
-                  '${(dl.progress * 100).toStringAsFixed(0)}% · ${formatBytes(dl.receivedBytes)} / ${formatBytes(dl.totalBytes)}'
-                  '${dl.bytesPerSec > 0 ? ' · ${formatBytes(dl.bytesPerSec.round())}/s' : ''}',
-                  style: const TextStyle(
-                    fontFamily: 'monospace',
-                    fontSize: 10.5,
-                    color: CinemaColors.textMuted,
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        '${(dl.progress * 100).toStringAsFixed(0)}% · ${formatBytes(dl.receivedBytes)} / ${formatBytes(dl.totalBytes)}'
+                        '${dl.bytesPerSec > 0 ? ' · ${formatBytes(dl.bytesPerSec.round())}/s' : ''}'
+                        '${dl.etaLabel.isNotEmpty ? ' · ${dl.etaLabel}' : ''}',
+                        style: const TextStyle(
+                          fontFamily: 'monospace',
+                          fontSize: 10.5,
+                          color: CinemaColors.textMuted,
+                        ),
+                      ),
+                      if (Platform.isAndroid)
+                        const Padding(
+                          padding: EdgeInsets.only(top: 2),
+                          child: Text(
+                            'Continues in background if you switch apps',
+                            style: TextStyle(fontSize: 10.5, color: CinemaColors.mint),
+                          ),
+                        ),
+                    ],
                   ),
                 ),
-                TextButton(
+                TextButton.icon(
                   onPressed: () => controller.cancelDownload(dl.key),
                   style: TextButton.styleFrom(
                     foregroundColor: CinemaColors.crimson,
                     visualDensity: VisualDensity.compact,
                   ),
-                  child: const Text('Cancel'),
+                  icon: const Icon(Icons.stop_circle_outlined, size: 15),
+                  label: const Text('Stop'),
                 ),
               ],
             ),
@@ -487,7 +501,10 @@ class _AssetTile extends StatelessWidget {
                     onPressed: () async {
                       try {
                         if (Platform.isAndroid && isApk) {
-                          final r = await controller.platform.installApk(dl.localPath);
+                          final r = await controller.installApkWithAutoLockGrace(
+                            dl.localPath,
+                            key: dl.key,
+                          );
                           if (r == 'permission_required') {
                             onMessage('Enable "Install unknown apps" for DaliHub, then tap Install again.');
                           }
@@ -544,25 +561,36 @@ class _AssetTile extends StatelessWidget {
                     ),
                 ],
                 FilledButton.icon(
-                  onPressed: () async {
-                    final res = await controller.downloadAsset(app, release, asset);
-                    if (res.status == DownloadStatus.completed) {
-                      onMessage('Saved ${asset.name}');
-                    } else if (res.status == DownloadStatus.failed) {
-                      onMessage(res.errorMessage ?? 'Download failed.');
-                    }
-                  },
+                  onPressed: controller.isDownloadInFlight('${app.name}::${asset.name}')
+                      ? null
+                      : () async {
+                          final res = await controller.downloadAsset(app, release, asset);
+                          if (res.status == DownloadStatus.completed) {
+                            onMessage('Saved ${asset.name}');
+                          } else if (res.status == DownloadStatus.failed) {
+                            onMessage(res.errorMessage ?? 'Download failed.');
+                          }
+                        },
                   style: FilledButton.styleFrom(
                     backgroundColor: exists
                         ? Colors.white.withValues(alpha: 0.08)
-                        : accent,
+                        : (dl?.status == DownloadStatus.failed ? CinemaColors.crimson : accent),
                     foregroundColor: Colors.white,
                     visualDensity: VisualDensity.compact,
                     shape: const StadiumBorder(),
                   ),
-                  icon: const Icon(Icons.download_rounded, size: 15),
+                  icon: Icon(
+                    dl?.status == DownloadStatus.failed
+                        ? Icons.refresh_rounded
+                        : Icons.download_rounded,
+                    size: 15,
+                  ),
                   label: Text(
-                    exists ? 'Re-download' : (app.isPrivate ? 'Private Download' : 'Download'),
+                    exists
+                        ? 'Re-download'
+                        : dl?.status == DownloadStatus.failed
+                            ? 'Retry Download'
+                            : (app.isPrivate ? 'Private Download' : 'Download'),
                     style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 12),
                   ),
                 ),
