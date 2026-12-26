@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T06:41:25.492Z",
+  "generatedAt": "2026-12-26T06:47:50.847Z",
   "owner": {
     "login": "DALI951",
     "name": "Mohamed Ali Othman",
@@ -12,12 +12,286 @@
   "stats": {
     "publicRepos": 84,
     "releasedApps": 47,
-    "latestBinaryAssets": 103,
+    "latestBinaryAssets": 105,
     "totalDownloads": 688,
     "androidApps": 39,
     "windowsApps": 14
   },
   "apps": [
+    {
+      "id": 1485962595,
+      "name": "dalihub",
+      "fullName": "DALI951/dalihub",
+      "displayName": "DaliHub",
+      "description": "Cinema-grade portfolio & biometric-locked GitHub release vault for Android and Windows.",
+      "rawDescription": "Cinema-grade portfolio & biometric-locked GitHub release vault for Web, Android (APK) and Windows (x64 EXE).",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "Dart",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/dalihub",
+      "homepage": "https://dali951.github.io/dalihub/",
+      "hasPages": true,
+      "pushedAt": "2026-12-26T06:41:26Z",
+      "updatedAt": "2026-12-06T16:14:38Z",
+      "createdAt": "2026-12-06T16:14:27Z",
+      "category": "Utilities",
+      "accent": "#f43f5e",
+      "featured": true,
+      "priority": 100,
+      "platforms": [
+        "android",
+        "windows"
+      ],
+      "totalDownloads": 7,
+      "hasRelease": true,
+      "latestRelease": {
+        "id": 498128176,
+        "tagName": "v1.1.0",
+        "name": "DaliHub v1.1.0 — Android & Windows",
+        "body": "**Full Changelog**: https://github.com/DALI951/dalihub/commits/v1.1.0",
+        "prerelease": false,
+        "publishedAt": "2026-12-26T06:47:18Z",
+        "htmlUrl": "https://github.com/DALI951/dalihub/releases/tag/v1.1.0",
+        "assets": [
+          {
+            "id": 944952024,
+            "name": "dalihub-android.apk",
+            "size": 58988375,
+            "downloadCount": 0,
+            "contentType": "application/vnd.android.package-archive",
+            "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.1.0/dalihub-android.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/944952024",
+            "platform": "android",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 944952018,
+            "name": "DaliHub-Setup-v1.1.0.exe",
+            "size": 10997348,
+            "downloadCount": 0,
+            "contentType": "application/x-msdos-program",
+            "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.1.0/DaliHub-Setup-v1.1.0.exe",
+            "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/944952018",
+            "platform": "windows",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 944952025,
+            "name": "DaliHub-Setup.exe",
+            "size": 10997348,
+            "downloadCount": 0,
+            "contentType": "application/x-msdos-program",
+            "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.1.0/DaliHub-Setup.exe",
+            "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/944952025",
+            "platform": "windows",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 944952022,
+            "name": "dalihub-v1.1.0.apk",
+            "size": 58988375,
+            "downloadCount": 0,
+            "contentType": "application/vnd.android.package-archive",
+            "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.1.0/dalihub-v1.1.0.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/944952022",
+            "platform": "android",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 944952021,
+            "name": "dalihub-windows-v1.1.0.zip",
+            "size": 12671886,
+            "downloadCount": 0,
+            "contentType": "application/zip",
+            "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.1.0/dalihub-windows-v1.1.0.zip",
+            "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/944952021",
+            "platform": "windows",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 944952023,
+            "name": "dalihub-windows-x64.zip",
+            "size": 12671886,
+            "downloadCount": 0,
+            "contentType": "application/zip",
+            "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.1.0/dalihub-windows-x64.zip",
+            "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/944952023",
+            "platform": "windows",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 944952020,
+            "name": "SHA256SUMS.txt",
+            "size": 529,
+            "downloadCount": 0,
+            "contentType": "text/plain",
+            "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.1.0/SHA256SUMS.txt",
+            "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/944952020",
+            "platform": "other",
+            "isPrimaryCandidate": true
+          }
+        ]
+      },
+      "releases": [
+        {
+          "id": 498128176,
+          "tagName": "v1.1.0",
+          "name": "DaliHub v1.1.0 — Android & Windows",
+          "body": "**Full Changelog**: https://github.com/DALI951/dalihub/commits/v1.1.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-26T06:47:18Z",
+          "htmlUrl": "https://github.com/DALI951/dalihub/releases/tag/v1.1.0",
+          "assets": [
+            {
+              "id": 944952024,
+              "name": "dalihub-android.apk",
+              "size": 58988375,
+              "downloadCount": 0,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.1.0/dalihub-android.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/944952024",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 944952018,
+              "name": "DaliHub-Setup-v1.1.0.exe",
+              "size": 10997348,
+              "downloadCount": 0,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.1.0/DaliHub-Setup-v1.1.0.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/944952018",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 944952025,
+              "name": "DaliHub-Setup.exe",
+              "size": 10997348,
+              "downloadCount": 0,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.1.0/DaliHub-Setup.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/944952025",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 944952022,
+              "name": "dalihub-v1.1.0.apk",
+              "size": 58988375,
+              "downloadCount": 0,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.1.0/dalihub-v1.1.0.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/944952022",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 944952021,
+              "name": "dalihub-windows-v1.1.0.zip",
+              "size": 12671886,
+              "downloadCount": 0,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.1.0/dalihub-windows-v1.1.0.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/944952021",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 944952023,
+              "name": "dalihub-windows-x64.zip",
+              "size": 12671886,
+              "downloadCount": 0,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.1.0/dalihub-windows-x64.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/944952023",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 944952020,
+              "name": "SHA256SUMS.txt",
+              "size": 529,
+              "downloadCount": 0,
+              "contentType": "text/plain",
+              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.1.0/SHA256SUMS.txt",
+              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/944952020",
+              "platform": "other",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 471343926,
+          "tagName": "v1.0.0",
+          "name": "DaliHub v1.0.0 — Android & Windows",
+          "body": "**Full Changelog**: https://github.com/DALI951/dalihub/commits/v1.0.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-06T16:27:43Z",
+          "htmlUrl": "https://github.com/DALI951/dalihub/releases/tag/v1.0.0",
+          "assets": [
+            {
+              "id": 841667618,
+              "name": "dalihub-android.apk",
+              "size": 58741447,
+              "downloadCount": 3,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-android.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667618",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 841667625,
+              "name": "dalihub-v1.0.0.apk",
+              "size": 58741447,
+              "downloadCount": 0,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-v1.0.0.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667625",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 841667619,
+              "name": "dalihub-windows-v1.0.0.zip",
+              "size": 12616466,
+              "downloadCount": 2,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-windows-v1.0.0.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667619",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 841667624,
+              "name": "dalihub-windows-x64.zip",
+              "size": 12616466,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-windows-x64.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667624",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 841667617,
+              "name": "SHA256SUMS.txt",
+              "size": 354,
+              "downloadCount": 1,
+              "contentType": "text/plain",
+              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/SHA256SUMS.txt",
+              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667617",
+              "platform": "other",
+              "isPrimaryCandidate": true
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": 1485963336,
       "name": "lyricstage",
@@ -1415,7 +1689,7 @@
       "htmlUrl": "https://github.com/DALI951/solo-system",
       "homepage": "",
       "hasPages": false,
-      "pushedAt": "2026-12-25T17:00:03Z",
+      "pushedAt": "2026-12-26T06:43:11Z",
       "updatedAt": "2026-12-25T17:41:14Z",
       "createdAt": "2026-12-25T14:12:53Z",
       "category": "AI & Voice",
@@ -4242,170 +4516,6 @@
               "contentType": "text/plain; charset=utf-8",
               "downloadUrl": "https://github.com/DALI951/pc-remote/releases/download/v1.0.0/SHA256SUMS.txt",
               "apiUrl": "https://api.github.com/repos/DALI951/pc-remote/releases/assets/857385759",
-              "platform": "other",
-              "isPrimaryCandidate": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1485962595,
-      "name": "dalihub",
-      "fullName": "DALI951/dalihub",
-      "displayName": "DaliHub",
-      "description": "Cinema-grade portfolio & biometric-locked GitHub release vault for Android and Windows.",
-      "rawDescription": "Cinema-grade portfolio & biometric-locked GitHub release vault for Web, Android (APK) and Windows (x64 EXE).",
-      "isPrivate": false,
-      "isArchived": false,
-      "language": "Dart",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "htmlUrl": "https://github.com/DALI951/dalihub",
-      "homepage": "https://dali951.github.io/dalihub/",
-      "hasPages": true,
-      "pushedAt": "2026-12-26T06:41:10Z",
-      "updatedAt": "2026-12-06T16:14:38Z",
-      "createdAt": "2026-12-06T16:14:27Z",
-      "category": "Utilities",
-      "accent": "#f43f5e",
-      "featured": true,
-      "priority": 100,
-      "platforms": [
-        "android",
-        "windows"
-      ],
-      "totalDownloads": 7,
-      "hasRelease": true,
-      "latestRelease": {
-        "id": 471343926,
-        "tagName": "v1.0.0",
-        "name": "DaliHub v1.0.0 — Android & Windows",
-        "body": "**Full Changelog**: https://github.com/DALI951/dalihub/commits/v1.0.0",
-        "prerelease": false,
-        "publishedAt": "2026-12-06T16:27:43Z",
-        "htmlUrl": "https://github.com/DALI951/dalihub/releases/tag/v1.0.0",
-        "assets": [
-          {
-            "id": 841667618,
-            "name": "dalihub-android.apk",
-            "size": 58741447,
-            "downloadCount": 3,
-            "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-android.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667618",
-            "platform": "android",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 841667625,
-            "name": "dalihub-v1.0.0.apk",
-            "size": 58741447,
-            "downloadCount": 0,
-            "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-v1.0.0.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667625",
-            "platform": "android",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 841667619,
-            "name": "dalihub-windows-v1.0.0.zip",
-            "size": 12616466,
-            "downloadCount": 2,
-            "contentType": "application/zip",
-            "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-windows-v1.0.0.zip",
-            "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667619",
-            "platform": "windows",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 841667624,
-            "name": "dalihub-windows-x64.zip",
-            "size": 12616466,
-            "downloadCount": 1,
-            "contentType": "application/zip",
-            "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-windows-x64.zip",
-            "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667624",
-            "platform": "windows",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 841667617,
-            "name": "SHA256SUMS.txt",
-            "size": 354,
-            "downloadCount": 1,
-            "contentType": "text/plain",
-            "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/SHA256SUMS.txt",
-            "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667617",
-            "platform": "other",
-            "isPrimaryCandidate": true
-          }
-        ]
-      },
-      "releases": [
-        {
-          "id": 471343926,
-          "tagName": "v1.0.0",
-          "name": "DaliHub v1.0.0 — Android & Windows",
-          "body": "**Full Changelog**: https://github.com/DALI951/dalihub/commits/v1.0.0",
-          "prerelease": false,
-          "publishedAt": "2026-12-06T16:27:43Z",
-          "htmlUrl": "https://github.com/DALI951/dalihub/releases/tag/v1.0.0",
-          "assets": [
-            {
-              "id": 841667618,
-              "name": "dalihub-android.apk",
-              "size": 58741447,
-              "downloadCount": 3,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-android.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667618",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 841667625,
-              "name": "dalihub-v1.0.0.apk",
-              "size": 58741447,
-              "downloadCount": 0,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-v1.0.0.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667625",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 841667619,
-              "name": "dalihub-windows-v1.0.0.zip",
-              "size": 12616466,
-              "downloadCount": 2,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-windows-v1.0.0.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667619",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 841667624,
-              "name": "dalihub-windows-x64.zip",
-              "size": 12616466,
-              "downloadCount": 1,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/dalihub-windows-x64.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667624",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 841667617,
-              "name": "SHA256SUMS.txt",
-              "size": 354,
-              "downloadCount": 1,
-              "contentType": "text/plain",
-              "downloadUrl": "https://github.com/DALI951/dalihub/releases/download/v1.0.0/SHA256SUMS.txt",
-              "apiUrl": "https://api.github.com/repos/DALI951/dalihub/releases/assets/841667617",
               "platform": "other",
               "isPrimaryCandidate": true
             }
