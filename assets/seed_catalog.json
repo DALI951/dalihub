@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T03:38:13.805Z",
+  "generatedAt": "2026-12-26T06:41:25.492Z",
   "owner": {
     "login": "DALI951",
     "name": "Mohamed Ali Othman",
@@ -13,11 +13,964 @@
     "publicRepos": 84,
     "releasedApps": 47,
     "latestBinaryAssets": 103,
-    "totalDownloads": 699,
+    "totalDownloads": 688,
     "androidApps": 39,
     "windowsApps": 14
   },
   "apps": [
+    {
+      "id": 1485963336,
+      "name": "lyricstage",
+      "fullName": "DALI951/lyricstage",
+      "displayName": "LyricStage",
+      "description": "Mood-adaptive karaoke & lyric studio for Suno AI, YouTube & local audio with phonetic sing-along.",
+      "rawDescription": "Mood-adaptive BYOK karaoke & lyric studio for Suno AI, YouTube & local audio — vocal remover, 5-band EQ, phonetic sing-along, HD lyric posters & AI insights.",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/lyricstage",
+      "homepage": "",
+      "hasPages": false,
+      "pushedAt": "2026-12-26T06:28:06Z",
+      "updatedAt": "2026-12-14T13:02:25Z",
+      "createdAt": "2026-12-06T16:15:09Z",
+      "category": "Music & Media",
+      "accent": "#ff7ac6",
+      "featured": true,
+      "priority": 99,
+      "platforms": [
+        "android",
+        "extension",
+        "windows"
+      ],
+      "totalDownloads": 41,
+      "hasRelease": true,
+      "latestRelease": {
+        "id": 498120016,
+        "tagName": "v2.6.8",
+        "name": "LyricStage v2.6.8 — Karaoke Studio, Extension & Android APK",
+        "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.6.7...v2.6.8",
+        "prerelease": false,
+        "publishedAt": "2026-12-26T06:34:30Z",
+        "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.6.8",
+        "assets": [
+          {
+            "id": 944906533,
+            "name": "lyricstage-android-v2.6.8.apk",
+            "size": 94722279,
+            "downloadCount": 0,
+            "contentType": "application/vnd.android.package-archive",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.8/lyricstage-android-v2.6.8.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/944906533",
+            "platform": "android",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 944906530,
+            "name": "lyricstage-android.apk",
+            "size": 94722279,
+            "downloadCount": 0,
+            "contentType": "application/vnd.android.package-archive",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.8/lyricstage-android.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/944906530",
+            "platform": "android",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 944906527,
+            "name": "lyricstage-extension.crx",
+            "size": 27219,
+            "downloadCount": 0,
+            "contentType": "application/x-chrome-extension",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.8/lyricstage-extension.crx",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/944906527",
+            "platform": "extension",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 944906528,
+            "name": "lyricstage-extension.zip",
+            "size": 26803,
+            "downloadCount": 0,
+            "contentType": "application/zip",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.8/lyricstage-extension.zip",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/944906528",
+            "platform": "extension",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 944906531,
+            "name": "LyricStage-Portable-2.6.8.exe",
+            "size": 132582964,
+            "downloadCount": 0,
+            "contentType": "application/x-msdos-program",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.8/LyricStage-Portable-2.6.8.exe",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/944906531",
+            "platform": "windows",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 944906534,
+            "name": "LyricStage-Setup-2.6.8.exe",
+            "size": 144829385,
+            "downloadCount": 0,
+            "contentType": "application/x-msdos-program",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.8/LyricStage-Setup-2.6.8.exe",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/944906534",
+            "platform": "windows",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 944906532,
+            "name": "lyricstage-windows-portable.zip",
+            "size": 493894,
+            "downloadCount": 0,
+            "contentType": "application/zip",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.8/lyricstage-windows-portable.zip",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/944906532",
+            "platform": "windows",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 944906529,
+            "name": "SHA256SUMS.txt",
+            "size": 654,
+            "downloadCount": 0,
+            "contentType": "text/plain",
+            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.8/SHA256SUMS.txt",
+            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/944906529",
+            "platform": "other",
+            "isPrimaryCandidate": true
+          }
+        ]
+      },
+      "releases": [
+        {
+          "id": 498120016,
+          "tagName": "v2.6.8",
+          "name": "LyricStage v2.6.8 — Karaoke Studio, Extension & Android APK",
+          "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.6.7...v2.6.8",
+          "prerelease": false,
+          "publishedAt": "2026-12-26T06:34:30Z",
+          "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.6.8",
+          "assets": [
+            {
+              "id": 944906533,
+              "name": "lyricstage-android-v2.6.8.apk",
+              "size": 94722279,
+              "downloadCount": 0,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.8/lyricstage-android-v2.6.8.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/944906533",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 944906530,
+              "name": "lyricstage-android.apk",
+              "size": 94722279,
+              "downloadCount": 0,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.8/lyricstage-android.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/944906530",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 944906527,
+              "name": "lyricstage-extension.crx",
+              "size": 27219,
+              "downloadCount": 0,
+              "contentType": "application/x-chrome-extension",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.8/lyricstage-extension.crx",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/944906527",
+              "platform": "extension",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 944906528,
+              "name": "lyricstage-extension.zip",
+              "size": 26803,
+              "downloadCount": 0,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.8/lyricstage-extension.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/944906528",
+              "platform": "extension",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 944906531,
+              "name": "LyricStage-Portable-2.6.8.exe",
+              "size": 132582964,
+              "downloadCount": 0,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.8/LyricStage-Portable-2.6.8.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/944906531",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 944906534,
+              "name": "LyricStage-Setup-2.6.8.exe",
+              "size": 144829385,
+              "downloadCount": 0,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.8/LyricStage-Setup-2.6.8.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/944906534",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 944906532,
+              "name": "lyricstage-windows-portable.zip",
+              "size": 493894,
+              "downloadCount": 0,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.8/lyricstage-windows-portable.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/944906532",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 944906529,
+              "name": "SHA256SUMS.txt",
+              "size": 654,
+              "downloadCount": 0,
+              "contentType": "text/plain",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.8/SHA256SUMS.txt",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/944906529",
+              "platform": "other",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 490364027,
+          "tagName": "v2.6.7",
+          "name": "LyricStage v2.6.7 — Karaoke Studio, Extension & Android APK",
+          "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.6.6...v2.6.7",
+          "prerelease": false,
+          "publishedAt": "2026-12-20T20:08:31Z",
+          "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.6.7",
+          "assets": [
+            {
+              "id": 912356021,
+              "name": "lyricstage-android-v2.6.7.apk",
+              "size": 94638743,
+              "downloadCount": 0,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/lyricstage-android-v2.6.7.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356021",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 912356017,
+              "name": "lyricstage-android.apk",
+              "size": 94638743,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/lyricstage-android.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356017",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 912356020,
+              "name": "lyricstage-extension.crx",
+              "size": 27219,
+              "downloadCount": 1,
+              "contentType": "application/x-chrome-extension",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/lyricstage-extension.crx",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356020",
+              "platform": "extension",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 912356023,
+              "name": "lyricstage-extension.zip",
+              "size": 26803,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/lyricstage-extension.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356023",
+              "platform": "extension",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 912356022,
+              "name": "LyricStage-Portable-2.6.7.exe",
+              "size": 132590253,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/LyricStage-Portable-2.6.7.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356022",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 912356019,
+              "name": "LyricStage-Setup-2.6.7.exe",
+              "size": 144827169,
+              "downloadCount": 4,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/LyricStage-Setup-2.6.7.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356019",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 912356016,
+              "name": "lyricstage-windows-portable.zip",
+              "size": 489949,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/lyricstage-windows-portable.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356016",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 912356018,
+              "name": "SHA256SUMS.txt",
+              "size": 654,
+              "downloadCount": 3,
+              "contentType": "text/plain",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/SHA256SUMS.txt",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356018",
+              "platform": "other",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 485602739,
+          "tagName": "v2.6.6",
+          "name": "LyricStage v2.6.6 — Karaoke Studio, Extension & Android APK",
+          "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.6.5...v2.6.6",
+          "prerelease": false,
+          "publishedAt": "2026-12-16T23:30:17Z",
+          "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.6.6",
+          "assets": [
+            {
+              "id": 892980221,
+              "name": "lyricstage-android-v2.6.6.apk",
+              "size": 94638831,
+              "downloadCount": 1,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.6/lyricstage-android-v2.6.6.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/892980221",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 892980227,
+              "name": "lyricstage-android.apk",
+              "size": 94638831,
+              "downloadCount": 1,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.6/lyricstage-android.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/892980227",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 892980219,
+              "name": "lyricstage-extension.crx",
+              "size": 27219,
+              "downloadCount": 1,
+              "contentType": "application/x-chrome-extension",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.6/lyricstage-extension.crx",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/892980219",
+              "platform": "extension",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 892980215,
+              "name": "lyricstage-extension.zip",
+              "size": 26803,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.6/lyricstage-extension.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/892980215",
+              "platform": "extension",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 892980217,
+              "name": "LyricStage-Portable-2.6.6.exe",
+              "size": 132569354,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.6/LyricStage-Portable-2.6.6.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/892980217",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 892980220,
+              "name": "LyricStage-Setup-2.6.6.exe",
+              "size": 144818969,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.6/LyricStage-Setup-2.6.6.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/892980220",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 892980216,
+              "name": "lyricstage-windows-portable.zip",
+              "size": 479621,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.6/lyricstage-windows-portable.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/892980216",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 892980214,
+              "name": "SHA256SUMS.txt",
+              "size": 654,
+              "downloadCount": 2,
+              "contentType": "text/plain",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.6/SHA256SUMS.txt",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/892980214",
+              "platform": "other",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 482048770,
+          "tagName": "v2.6.5",
+          "name": "LyricStage v2.6.5 — Karaoke Studio, Extension & Android APK",
+          "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.6.4...v2.6.5",
+          "prerelease": false,
+          "publishedAt": "2026-12-14T17:41:21Z",
+          "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.6.5",
+          "assets": [
+            {
+              "id": 880916079,
+              "name": "lyricstage-android-v2.6.5.apk",
+              "size": 94603923,
+              "downloadCount": 0,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/lyricstage-android-v2.6.5.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916079",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880916078,
+              "name": "lyricstage-android.apk",
+              "size": 94603923,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/lyricstage-android.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916078",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880916080,
+              "name": "lyricstage-extension.crx",
+              "size": 27219,
+              "downloadCount": 1,
+              "contentType": "application/x-chrome-extension",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/lyricstage-extension.crx",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916080",
+              "platform": "extension",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880916073,
+              "name": "lyricstage-extension.zip",
+              "size": 26803,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/lyricstage-extension.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916073",
+              "platform": "extension",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880916083,
+              "name": "LyricStage-Portable-2.6.5.exe",
+              "size": 132572021,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/LyricStage-Portable-2.6.5.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916083",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880916081,
+              "name": "LyricStage-Setup-2.6.5.exe",
+              "size": 144819008,
+              "downloadCount": 2,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/LyricStage-Setup-2.6.5.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916081",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880916075,
+              "name": "lyricstage-windows-portable.zip",
+              "size": 479620,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/lyricstage-windows-portable.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916075",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880916074,
+              "name": "SHA256SUMS.txt",
+              "size": 654,
+              "downloadCount": 2,
+              "contentType": "text/plain",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/SHA256SUMS.txt",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916074",
+              "platform": "other",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 482017214,
+          "tagName": "v2.6.4",
+          "name": "LyricStage v2.6.4 — Karaoke Studio, Extension & Android APK",
+          "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.6.3...v2.6.4",
+          "prerelease": false,
+          "publishedAt": "2026-12-14T17:17:32Z",
+          "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.6.4",
+          "assets": [
+            {
+              "id": 880814632,
+              "name": "lyricstage-android-v2.6.4.apk",
+              "size": 94603983,
+              "downloadCount": 1,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.4/lyricstage-android-v2.6.4.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880814632",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880814633,
+              "name": "lyricstage-android.apk",
+              "size": 94603983,
+              "downloadCount": 1,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.4/lyricstage-android.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880814633",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880814627,
+              "name": "lyricstage-extension.crx",
+              "size": 27219,
+              "downloadCount": 1,
+              "contentType": "application/x-chrome-extension",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.4/lyricstage-extension.crx",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880814627",
+              "platform": "extension",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880814636,
+              "name": "lyricstage-extension.zip",
+              "size": 26803,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.4/lyricstage-extension.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880814636",
+              "platform": "extension",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880814626,
+              "name": "LyricStage-Portable-2.6.4.exe",
+              "size": 132570385,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.4/LyricStage-Portable-2.6.4.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880814626",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880814630,
+              "name": "LyricStage-Setup-2.6.4.exe",
+              "size": 144818942,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.4/LyricStage-Setup-2.6.4.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880814630",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880814629,
+              "name": "lyricstage-windows-portable.zip",
+              "size": 479620,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.4/lyricstage-windows-portable.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880814629",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 880814635,
+              "name": "SHA256SUMS.txt",
+              "size": 654,
+              "downloadCount": 2,
+              "contentType": "text/plain",
+              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.4/SHA256SUMS.txt",
+              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880814635",
+              "platform": "other",
+              "isPrimaryCandidate": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1479873646,
+      "name": "daymark",
+      "fullName": "DALI951/daymark",
+      "displayName": "DayMark",
+      "description": "Offline-first native Android habit tracker with Jetpack Compose, Room, biometrics & Glance widgets.",
+      "rawDescription": "DayMark - 100% offline-first native Android Habit Tracker built with Jetpack Compose, Room, Biometrics & Glance Widgets",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/daymark",
+      "homepage": "",
+      "hasPages": false,
+      "pushedAt": "2026-12-26T06:09:33Z",
+      "updatedAt": "2026-12-01T21:03:45Z",
+      "createdAt": "2026-12-01T20:57:16Z",
+      "category": "Focus & Habits",
+      "accent": "#34d399",
+      "featured": true,
+      "priority": 86,
+      "platforms": [
+        "android"
+      ],
+      "totalDownloads": 18,
+      "hasRelease": true,
+      "latestRelease": {
+        "id": 498106534,
+        "tagName": "v1.7.9",
+        "name": "DayMark v1.7.9",
+        "body": "## Social Media Detox Screen Time Fix\n- **Accurate Per-Activity Usage Tracking**: Fixed a bug where delayed `ACTIVITY_STOPPED` events from previous screens inside Instagram or TikTok stopped tracking the active session, and merged overlapping activity intervals so time is never double-counted.\n- **No More Phantom / Yesterday Data**: Removed the rolling `INTERVAL_DAILY` fallback that could pull yesterday's screen time into today when today's usage was `0m`, and closed open sessions on screen-off (`SCREEN_NON_INTERACTIVE`), lock screen (`KEYGUARD_SHOWN`), device shutdown, or app switch.\n- **Exact Midnight & Epoch-Day Alignment**: Added a 12-hour pre-midnight lookback clamped strictly to `[00:00, endOfWindow]` and aligned all live and background sync reads to the server's exact `epochDay`.\n",
+        "prerelease": false,
+        "publishedAt": "2026-12-26T06:14:07Z",
+        "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.7.9",
+        "assets": [
+          {
+            "id": 944828179,
+            "name": "DayMark-v1.7.9.apk",
+            "size": 16563410,
+            "downloadCount": 1,
+            "contentType": "application/vnd.android.package-archive",
+            "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.9/DayMark-v1.7.9.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/944828179",
+            "platform": "android",
+            "isPrimaryCandidate": true
+          }
+        ]
+      },
+      "releases": [
+        {
+          "id": 498106534,
+          "tagName": "v1.7.9",
+          "name": "DayMark v1.7.9",
+          "body": "## Social Media Detox Screen Time Fix\n- **Accurate Per-Activity Usage Tracking**: Fixed a bug where delayed `ACTIVITY_STOPPED` events from previous screens inside Instagram or TikTok stopped tracking the active session, and merged overlapping activity intervals so time is never double-counted.\n- **No More Phantom / Yesterday Data**: Removed the rolling `INTERVAL_DAILY` fallback that could pull yesterday's screen time into today when today's usage was `0m`, and closed open sessions on screen-off (`SCREEN_NON_INTERACTIVE`), lock screen (`KEYGUARD_SHOWN`), device shutdown, or app switch.\n- **Exact Midnight & Epoch-Day Alignment**: Added a 12-hour pre-midnight lookback clamped strictly to `[00:00, endOfWindow]` and aligned all live and background sync reads to the server's exact `epochDay`.\n",
+          "prerelease": false,
+          "publishedAt": "2026-12-26T06:14:07Z",
+          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.7.9",
+          "assets": [
+            {
+              "id": 944828179,
+              "name": "DayMark-v1.7.9.apk",
+              "size": 16563410,
+              "downloadCount": 1,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.9/DayMark-v1.7.9.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/944828179",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 494900513,
+          "tagName": "v1.7.8",
+          "name": "DayMark v1.7.8",
+          "body": "## Percentage Progress Fill for Checklist Habits (Web & Android)\n- **Proportional Check-Circle Progress Ring**: Checklist, count, and timer habits now fill the check circle ring proportionally to how much you've completed (e.g., 3/8 checked fills 38% of the ring) instead of all-or-nothing.\n- **Day Progress Ring Ribbon**: Daily progress rings at the top now count fractional completion across checklist and count habits so every step you check off visibly fills today's circle.\n- **Heatmap Shading & Percentage Labels**: Heatmap cells shade proportionally for partially completed days, checklist cards display completion percentages (e.g., `3/8 (38%)`), and the web app Habit Score and PC sidebar progress bar reflect fractional progress.\n",
+          "prerelease": false,
+          "publishedAt": "2026-12-23T16:39:47Z",
+          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.7.8",
+          "assets": [
+            {
+              "id": 929170134,
+              "name": "DayMark-v1.7.8.apk",
+              "size": 16560681,
+              "downloadCount": 11,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.8/DayMark-v1.7.8.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/929170134",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 494825212,
+          "tagName": "v1.7.7",
+          "name": "DayMark v1.7.7",
+          "body": "## Full Color Picker for Categories & Habits\n- **46-Color Palette + Custom Color Picker**: Upgraded Category Add/Edit and Habit Create/Edit modals on the web app with the full 46-color Material palette plus a native custom color picker (`<input type=\"color\">`) so you can pick any exact color.\n- **Version**: Updated web app version to `1.7.7` (`daymark-pwa-v9`).\n",
+          "prerelease": false,
+          "publishedAt": "2026-12-23T15:44:52Z",
+          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.7.7",
+          "assets": [
+            {
+              "id": 928888415,
+              "name": "DayMark-v1.7.7.apk",
+              "size": 16560528,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.7/DayMark-v1.7.7.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/928888415",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 494807412,
+          "tagName": "v1.7.6",
+          "name": "DayMark v1.7.6",
+          "body": "## Two-Way Categories Sync & Web Habit Detail View\n- **Two-Way Categories Sync (Android ↔ Server ↔ Web)**:\n  - Added `dm_categories` table and `dm_habits.category_client_uuid` column (auto-upgraded idempotently via `SchemaUpgrader.php` and documented in `sql/migrations/2026-12-23-categories-sync.sql`).\n  - Upgraded Android Room database `v3 -> v4` (`MIGRATION_3_4`) to preserve all existing local categories (like **Sports**!) and assign stable sync UUIDs.\n  - Updated `SyncManager`, `SyncController`, `ApiModels`, `AuthSessionStore`, `HabitRepository`, and `DayMarkViewModel` for full two-way create/edit/delete/assignment sync of categories.\n  - Added Android-style category filter chips, Settings → **Categories** manager, and a Category selector inside New/Edit Habit on the web app.\n- **Press-Habit Inline Checklist View (Web)**:\n  - Clicking any habit card now opens a **Habit Detail** view showing schedule, category badge, description, cue/trigger, streak stats, and inline interactive checklist items (with live progress bar & Check All / Uncheck All), inline count controls, timer/tick toggle, private note, edit, and archive.\n  - Fixed web app versioning to `1.7.6` (`daymark-pwa-v8`).\n",
+          "prerelease": false,
+          "publishedAt": "2026-12-23T15:32:13Z",
+          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.7.6",
+          "assets": [
+            {
+              "id": 928825483,
+              "name": "DayMark-v1.7.6.apk",
+              "size": 16560535,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.6/DayMark-v1.7.6.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/928825483",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 494786733,
+          "tagName": "v1.7.5",
+          "name": "DayMark v1.7.5",
+          "body": "## Web App Cache Fix & Checklist Check-In\n- **Fixed Stale Cache Bug**: Added `.htaccess` (`Cache-Control: no-cache, must-revalidate` for HTML/CSS/JS/webmanifest), versioned asset URLs (`?v=1.7.5`), and updated `sw.js` (`daymark-pwa-v7` with `cache: 'no-cache'` and `updateViaCache: 'none'`) so browsers and installed PWAs always load the latest build immediately.\n- **Interactive Checklist & Count Check-Ins**: Clicking a checklist habit's check button now opens a live step-by-step checklist modal (with Check All / Uncheck All and instant sync); count habits open a `−` / `+` counter modal.\n- **Version Display**: Updated web app Settings version label to `1.7.5`.\n",
+          "prerelease": false,
+          "publishedAt": "2026-12-23T15:17:45Z",
+          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.7.5",
+          "assets": [
+            {
+              "id": 928750221,
+              "name": "DayMark-v1.7.5.apk",
+              "size": 16553159,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.5/DayMark-v1.7.5.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/928750221",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1349991117,
+      "name": "quran-grandma",
+      "fullName": "DALI951/quran-grandma",
+      "displayName": "Quran Grandma",
+      "description": "Accessible, large-type, effortless Quran audio & reading app built with love for elders.",
+      "rawDescription": "مصحف بسيط لجدتي — Quran reader for grandma (offline PWA + Android APK)",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/quran-grandma",
+      "homepage": "https://dali951.github.io/quran-grandma/",
+      "hasPages": true,
+      "pushedAt": "2026-12-26T06:02:15Z",
+      "updatedAt": "2026-11-19T18:49:17Z",
+      "createdAt": "2026-08-28T20:02:18Z",
+      "category": "Social & Mobile",
+      "accent": "#2dd4bf",
+      "featured": false,
+      "priority": 77,
+      "platforms": [
+        "android"
+      ],
+      "totalDownloads": 18,
+      "hasRelease": true,
+      "latestRelease": {
+        "id": 498100033,
+        "tagName": "v3.0.0",
+        "name": "مصحف قالون v3.0.0 — Authentic 604-Page Qaloon Mushaf",
+        "body": "## What's New in v3.0.0\n\n- **Authentic رواية قالون عن نافع (604 Pages · 6,214 Ayahs · Madani Akhir)**: Replaced the old Hafs text & arbitrary 18-verse slicing with official KFGQPC Uthmanic Qaloon data, bundled official \\qaloon.10.woff2\\ font, exact 15-line printed page breaks, all 30 Juz, 60 Hizb, 11 Maliki/Qaloon Sajdahs, and the 4 split-page verses (\\4:44\\, \\20:86\\, \\24:36\\, \\24:42\\).\n- **True Partial Surah Pages**: Opening any Surah strictly follows its real Qaloon Mushaf pages. Partial first/last/single pages (e.g., Al-Kahf p.293 verses 1–4, Al-Mulk p.564 verses 28–31, Al-Ikhlas p.604 verses 1–4) are displayed honestly as partial pages with exact line-range info and a one-tap option to view the complete Mushaf page.\n- **No Yellow Highlight Mode**: Added a dedicated **تظليل الآية** toggle in both the Reader toolbar and Settings (OFF by default for clean, distraction-free reading).\n- **Everyday User Experience**: Refreshed UI & universal Arabic copy for all readers (plus an opt-in Large UI comfort mode in Settings), 4 themes (ورقي / بني دافئ / ليلي / واضح), 3 reading layouts (15-line printed, flowing justified, verse-by-verse), swipe & keyboard page flipping, and Focus Mode.\n- **New Features**: Offline full-text search across all 6,214 verses & 114 surahs, multi-bookmarks with notes, Khatmah & Daily Wird tracker with دعاء ختم القرآن, verse copy/share, on-demand Qaloon audio recitation (Al-Husary, Al-Hudhaify, Al-Dokali, Al-Tarabulsi), JSON backup export/import, and Android background APK updates with notifications & cancel support.",
+        "prerelease": false,
+        "publishedAt": "2026-12-26T06:03:53Z",
+        "htmlUrl": "https://github.com/DALI951/quran-grandma/releases/tag/v3.0.0",
+        "assets": [
+          {
+            "id": 944789938,
+            "name": "mushaf-qaloon-v3.0.0.apk",
+            "size": 647490,
+            "downloadCount": 3,
+            "contentType": "application/vnd.android.package-archive",
+            "downloadUrl": "https://github.com/DALI951/quran-grandma/releases/download/v3.0.0/mushaf-qaloon-v3.0.0.apk",
+            "apiUrl": "https://api.github.com/repos/DALI951/quran-grandma/releases/assets/944789938",
+            "platform": "android",
+            "isPrimaryCandidate": true
+          }
+        ]
+      },
+      "releases": [
+        {
+          "id": 498100033,
+          "tagName": "v3.0.0",
+          "name": "مصحف قالون v3.0.0 — Authentic 604-Page Qaloon Mushaf",
+          "body": "## What's New in v3.0.0\n\n- **Authentic رواية قالون عن نافع (604 Pages · 6,214 Ayahs · Madani Akhir)**: Replaced the old Hafs text & arbitrary 18-verse slicing with official KFGQPC Uthmanic Qaloon data, bundled official \\qaloon.10.woff2\\ font, exact 15-line printed page breaks, all 30 Juz, 60 Hizb, 11 Maliki/Qaloon Sajdahs, and the 4 split-page verses (\\4:44\\, \\20:86\\, \\24:36\\, \\24:42\\).\n- **True Partial Surah Pages**: Opening any Surah strictly follows its real Qaloon Mushaf pages. Partial first/last/single pages (e.g., Al-Kahf p.293 verses 1–4, Al-Mulk p.564 verses 28–31, Al-Ikhlas p.604 verses 1–4) are displayed honestly as partial pages with exact line-range info and a one-tap option to view the complete Mushaf page.\n- **No Yellow Highlight Mode**: Added a dedicated **تظليل الآية** toggle in both the Reader toolbar and Settings (OFF by default for clean, distraction-free reading).\n- **Everyday User Experience**: Refreshed UI & universal Arabic copy for all readers (plus an opt-in Large UI comfort mode in Settings), 4 themes (ورقي / بني دافئ / ليلي / واضح), 3 reading layouts (15-line printed, flowing justified, verse-by-verse), swipe & keyboard page flipping, and Focus Mode.\n- **New Features**: Offline full-text search across all 6,214 verses & 114 surahs, multi-bookmarks with notes, Khatmah & Daily Wird tracker with دعاء ختم القرآن, verse copy/share, on-demand Qaloon audio recitation (Al-Husary, Al-Hudhaify, Al-Dokali, Al-Tarabulsi), JSON backup export/import, and Android background APK updates with notifications & cancel support.",
+          "prerelease": false,
+          "publishedAt": "2026-12-26T06:03:53Z",
+          "htmlUrl": "https://github.com/DALI951/quran-grandma/releases/tag/v3.0.0",
+          "assets": [
+            {
+              "id": 944789938,
+              "name": "mushaf-qaloon-v3.0.0.apk",
+              "size": 647490,
+              "downloadCount": 3,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/quran-grandma/releases/download/v3.0.0/mushaf-qaloon-v3.0.0.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/quran-grandma/releases/assets/944789938",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 451712990,
+          "tagName": "v2.0.0",
+          "name": "v2.0.0",
+          "body": "**Full Changelog**: https://github.com/DALI951/quran-grandma/compare/v1.0.2...v2.0.0",
+          "prerelease": false,
+          "publishedAt": "2026-11-19T17:53:01Z",
+          "htmlUrl": "https://github.com/DALI951/quran-grandma/releases/tag/v2.0.0",
+          "assets": [
+            {
+              "id": 768673875,
+              "name": "quran-grandma-v2.0.0.apk",
+              "size": 474627,
+              "downloadCount": 7,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/quran-grandma/releases/download/v2.0.0/quran-grandma-v2.0.0.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/quran-grandma/releases/assets/768673875",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 378873715,
+          "tagName": "v1.0.2",
+          "name": "v1.0.2",
+          "body": "**Full Changelog**: https://github.com/DALI951/quran-grandma/compare/v1.0.1...v1.0.2",
+          "prerelease": false,
+          "publishedAt": "2026-08-29T04:26:58Z",
+          "htmlUrl": "https://github.com/DALI951/quran-grandma/releases/tag/v1.0.2",
+          "assets": [
+            {
+              "id": 534749115,
+              "name": "quran-grandma-v1.0.2.apk",
+              "size": 378606,
+              "downloadCount": 4,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/quran-grandma/releases/download/v1.0.2/quran-grandma-v1.0.2.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/quran-grandma/releases/assets/534749115",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 378865871,
+          "tagName": "v1.0.1",
+          "name": "v1.0.1",
+          "body": "**Full Changelog**: https://github.com/DALI951/quran-grandma/compare/v1.0.0...v1.0.1\n\n**Full Changelog**: https://github.com/DALI951/quran-grandma/compare/v1.0.0...v1.0.1",
+          "prerelease": false,
+          "publishedAt": "2026-08-29T03:44:53Z",
+          "htmlUrl": "https://github.com/DALI951/quran-grandma/releases/tag/v1.0.1",
+          "assets": [
+            {
+              "id": 534695704,
+              "name": "quran-grandma-v1.0.1.apk",
+              "size": 378323,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/quran-grandma/releases/download/v1.0.1/quran-grandma-v1.0.1.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/quran-grandma/releases/assets/534695704",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 378739131,
+          "tagName": "v1.0.0",
+          "name": "v1.0.0",
+          "body": "**Full Changelog**: https://github.com/DALI951/quran-grandma/commits/v1.0.0",
+          "prerelease": false,
+          "publishedAt": "2026-08-28T20:09:08Z",
+          "htmlUrl": "https://github.com/DALI951/quran-grandma/releases/tag/v1.0.0",
+          "assets": [
+            {
+              "id": 534291029,
+              "name": "quran-grandma-v1.0.0.apk",
+              "size": 377442,
+              "downloadCount": 2,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadUrl": "https://github.com/DALI951/quran-grandma/releases/download/v1.0.0/quran-grandma-v1.0.0.apk",
+              "apiUrl": "https://api.github.com/repos/DALI951/quran-grandma/releases/assets/534291029",
+              "platform": "android",
+              "isPrimaryCandidate": true
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": 1504759473,
       "name": "reelstory-studio",
@@ -45,7 +998,7 @@
         "android",
         "windows"
       ],
-      "totalDownloads": 26,
+      "totalDownloads": 27,
       "hasRelease": true,
       "latestRelease": {
         "id": 497651676,
@@ -104,7 +1057,7 @@
             "id": 942366642,
             "name": "ReelStory-Studio-v1.2.2.apk",
             "size": 25017342,
-            "downloadCount": 1,
+            "downloadCount": 2,
             "contentType": "application/vnd.android.package-archive",
             "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.2/ReelStory-Studio-v1.2.2.apk",
             "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/942366642",
@@ -171,7 +1124,7 @@
               "id": 942366642,
               "name": "ReelStory-Studio-v1.2.2.apk",
               "size": 25017342,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/reelstory-studio/releases/download/v1.2.2/ReelStory-Studio-v1.2.2.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/reelstory-studio/releases/assets/942366642",
@@ -472,7 +1425,7 @@
       "platforms": [
         "android"
       ],
-      "totalDownloads": 12,
+      "totalDownloads": 14,
       "hasRelease": true,
       "latestRelease": {
         "id": 497531864,
@@ -487,7 +1440,7 @@
             "id": 941716109,
             "name": "SoloSystem-v1.2.0-android.apk",
             "size": 61065784,
-            "downloadCount": 7,
+            "downloadCount": 9,
             "contentType": "application/vnd.android.package-archive",
             "downloadUrl": "https://github.com/DALI951/solo-system/releases/download/v1.2.0/SoloSystem-v1.2.0-android.apk",
             "apiUrl": "https://api.github.com/repos/DALI951/solo-system/releases/assets/941716109",
@@ -510,7 +1463,7 @@
               "id": 941716109,
               "name": "SoloSystem-v1.2.0-android.apk",
               "size": 61065784,
-              "downloadCount": 7,
+              "downloadCount": 9,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/solo-system/releases/download/v1.2.0/SoloSystem-v1.2.0-android.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/solo-system/releases/assets/941716109",
@@ -558,169 +1511,6 @@
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/solo-system/releases/download/v1.0.0/SoloSystem-v1.0.0-android.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/solo-system/releases/assets/941209228",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1479873646,
-      "name": "daymark",
-      "fullName": "DALI951/daymark",
-      "displayName": "DayMark",
-      "description": "Offline-first native Android habit tracker with Jetpack Compose, Room, biometrics & Glance widgets.",
-      "rawDescription": "DayMark - 100% offline-first native Android Habit Tracker built with Jetpack Compose, Room, Biometrics & Glance Widgets",
-      "isPrivate": false,
-      "isArchived": false,
-      "language": "Kotlin",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "htmlUrl": "https://github.com/DALI951/daymark",
-      "homepage": "",
-      "hasPages": false,
-      "pushedAt": "2026-12-23T16:35:03Z",
-      "updatedAt": "2026-12-01T21:03:45Z",
-      "createdAt": "2026-12-01T20:57:16Z",
-      "category": "Focus & Habits",
-      "accent": "#34d399",
-      "featured": true,
-      "priority": 86,
-      "platforms": [
-        "android"
-      ],
-      "totalDownloads": 19,
-      "hasRelease": true,
-      "latestRelease": {
-        "id": 494900513,
-        "tagName": "v1.7.8",
-        "name": "DayMark v1.7.8",
-        "body": "## Percentage Progress Fill for Checklist Habits (Web & Android)\n- **Proportional Check-Circle Progress Ring**: Checklist, count, and timer habits now fill the check circle ring proportionally to how much you've completed (e.g., 3/8 checked fills 38% of the ring) instead of all-or-nothing.\n- **Day Progress Ring Ribbon**: Daily progress rings at the top now count fractional completion across checklist and count habits so every step you check off visibly fills today's circle.\n- **Heatmap Shading & Percentage Labels**: Heatmap cells shade proportionally for partially completed days, checklist cards display completion percentages (e.g., `3/8 (38%)`), and the web app Habit Score and PC sidebar progress bar reflect fractional progress.\n",
-        "prerelease": false,
-        "publishedAt": "2026-12-23T16:39:47Z",
-        "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.7.8",
-        "assets": [
-          {
-            "id": 929170134,
-            "name": "DayMark-v1.7.8.apk",
-            "size": 16560681,
-            "downloadCount": 11,
-            "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.8/DayMark-v1.7.8.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/929170134",
-            "platform": "android",
-            "isPrimaryCandidate": true
-          }
-        ]
-      },
-      "releases": [
-        {
-          "id": 494900513,
-          "tagName": "v1.7.8",
-          "name": "DayMark v1.7.8",
-          "body": "## Percentage Progress Fill for Checklist Habits (Web & Android)\n- **Proportional Check-Circle Progress Ring**: Checklist, count, and timer habits now fill the check circle ring proportionally to how much you've completed (e.g., 3/8 checked fills 38% of the ring) instead of all-or-nothing.\n- **Day Progress Ring Ribbon**: Daily progress rings at the top now count fractional completion across checklist and count habits so every step you check off visibly fills today's circle.\n- **Heatmap Shading & Percentage Labels**: Heatmap cells shade proportionally for partially completed days, checklist cards display completion percentages (e.g., `3/8 (38%)`), and the web app Habit Score and PC sidebar progress bar reflect fractional progress.\n",
-          "prerelease": false,
-          "publishedAt": "2026-12-23T16:39:47Z",
-          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.7.8",
-          "assets": [
-            {
-              "id": 929170134,
-              "name": "DayMark-v1.7.8.apk",
-              "size": 16560681,
-              "downloadCount": 11,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.8/DayMark-v1.7.8.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/929170134",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 494825212,
-          "tagName": "v1.7.7",
-          "name": "DayMark v1.7.7",
-          "body": "## Full Color Picker for Categories & Habits\n- **46-Color Palette + Custom Color Picker**: Upgraded Category Add/Edit and Habit Create/Edit modals on the web app with the full 46-color Material palette plus a native custom color picker (`<input type=\"color\">`) so you can pick any exact color.\n- **Version**: Updated web app version to `1.7.7` (`daymark-pwa-v9`).\n",
-          "prerelease": false,
-          "publishedAt": "2026-12-23T15:44:52Z",
-          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.7.7",
-          "assets": [
-            {
-              "id": 928888415,
-              "name": "DayMark-v1.7.7.apk",
-              "size": 16560528,
-              "downloadCount": 2,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.7/DayMark-v1.7.7.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/928888415",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 494807412,
-          "tagName": "v1.7.6",
-          "name": "DayMark v1.7.6",
-          "body": "## Two-Way Categories Sync & Web Habit Detail View\n- **Two-Way Categories Sync (Android ↔ Server ↔ Web)**:\n  - Added `dm_categories` table and `dm_habits.category_client_uuid` column (auto-upgraded idempotently via `SchemaUpgrader.php` and documented in `sql/migrations/2026-12-23-categories-sync.sql`).\n  - Upgraded Android Room database `v3 -> v4` (`MIGRATION_3_4`) to preserve all existing local categories (like **Sports**!) and assign stable sync UUIDs.\n  - Updated `SyncManager`, `SyncController`, `ApiModels`, `AuthSessionStore`, `HabitRepository`, and `DayMarkViewModel` for full two-way create/edit/delete/assignment sync of categories.\n  - Added Android-style category filter chips, Settings → **Categories** manager, and a Category selector inside New/Edit Habit on the web app.\n- **Press-Habit Inline Checklist View (Web)**:\n  - Clicking any habit card now opens a **Habit Detail** view showing schedule, category badge, description, cue/trigger, streak stats, and inline interactive checklist items (with live progress bar & Check All / Uncheck All), inline count controls, timer/tick toggle, private note, edit, and archive.\n  - Fixed web app versioning to `1.7.6` (`daymark-pwa-v8`).\n",
-          "prerelease": false,
-          "publishedAt": "2026-12-23T15:32:13Z",
-          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.7.6",
-          "assets": [
-            {
-              "id": 928825483,
-              "name": "DayMark-v1.7.6.apk",
-              "size": 16560535,
-              "downloadCount": 2,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.6/DayMark-v1.7.6.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/928825483",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 494786733,
-          "tagName": "v1.7.5",
-          "name": "DayMark v1.7.5",
-          "body": "## Web App Cache Fix & Checklist Check-In\n- **Fixed Stale Cache Bug**: Added `.htaccess` (`Cache-Control: no-cache, must-revalidate` for HTML/CSS/JS/webmanifest), versioned asset URLs (`?v=1.7.5`), and updated `sw.js` (`daymark-pwa-v7` with `cache: 'no-cache'` and `updateViaCache: 'none'`) so browsers and installed PWAs always load the latest build immediately.\n- **Interactive Checklist & Count Check-Ins**: Clicking a checklist habit's check button now opens a live step-by-step checklist modal (with Check All / Uncheck All and instant sync); count habits open a `−` / `+` counter modal.\n- **Version Display**: Updated web app Settings version label to `1.7.5`.\n",
-          "prerelease": false,
-          "publishedAt": "2026-12-23T15:17:45Z",
-          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.7.5",
-          "assets": [
-            {
-              "id": 928750221,
-              "name": "DayMark-v1.7.5.apk",
-              "size": 16553159,
-              "downloadCount": 2,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.5/DayMark-v1.7.5.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/928750221",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 494768502,
-          "tagName": "v1.7.4",
-          "name": "DayMark v1.7.4",
-          "body": "## Web App Heatmap Year Pill, Auto-Focus & Full Habit Customization\n- **Year Selector on Heatmaps**: Every habit heatmap now shows the `< 2026 >` year selector pill (matching the Android app) so you can view and switch across years.\n- **Auto-Scroll to Last Submission & Top-Left Layout**: Heatmaps automatically scroll horizontally to focus on each habit's latest submission (or today's date if none yet) so you never need to scroll manually to find your recent progress, and habit cards align cleanly from the top-left.\n- **Full Habit Customization (Create & Edit)**: Upgraded the web Habit creator/editor to match Android's `AddEditHabitScreen` — Title, Description, Build/Quit type, Time of Day (`Anytime`, `Morning`, `Afternoon`, `Evening`), all 4 Schedule modes (`Every Day`, `Specific Days of Week`, `Specific Days of Month` 1–31 grid, `X Days per Week/Month`), all 4 Tracking modes (`Tick`, `Daily Count + Unit`, `Checklist` with dynamic steps, `Focus Timer`), Cue/Trigger, 24 Material Rounded icons, 16 accent color swatches, plus click-any-habit to edit or archive.\n",
-          "prerelease": false,
-          "publishedAt": "2026-12-23T15:05:15Z",
-          "htmlUrl": "https://github.com/DALI951/daymark/releases/tag/v1.7.4",
-          "assets": [
-            {
-              "id": 928685522,
-              "name": "DayMark-v1.7.4.apk",
-              "size": 16553149,
-              "downloadCount": 2,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.7.4/DayMark-v1.7.4.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/928685522",
               "platform": "android",
               "isPrimaryCandidate": true
             }
@@ -2500,633 +3290,6 @@
       ]
     },
     {
-      "id": 1485963336,
-      "name": "lyricstage",
-      "fullName": "DALI951/lyricstage",
-      "displayName": "LyricStage",
-      "description": "Mood-adaptive karaoke & lyric studio for Suno AI, YouTube & local audio with phonetic sing-along.",
-      "rawDescription": "Mood-adaptive BYOK karaoke & lyric studio for Suno AI, YouTube & local audio — vocal remover, 5-band EQ, phonetic sing-along, HD lyric posters & AI insights.",
-      "isPrivate": false,
-      "isArchived": false,
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "htmlUrl": "https://github.com/DALI951/lyricstage",
-      "homepage": "",
-      "hasPages": false,
-      "pushedAt": "2026-12-20T20:01:06Z",
-      "updatedAt": "2026-12-14T13:02:25Z",
-      "createdAt": "2026-12-06T16:15:09Z",
-      "category": "Music & Media",
-      "accent": "#ff7ac6",
-      "featured": true,
-      "priority": 99,
-      "platforms": [
-        "android",
-        "extension",
-        "windows"
-      ],
-      "totalDownloads": 57,
-      "hasRelease": true,
-      "latestRelease": {
-        "id": 490364027,
-        "tagName": "v2.6.7",
-        "name": "LyricStage v2.6.7 — Karaoke Studio, Extension & Android APK",
-        "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.6.6...v2.6.7",
-        "prerelease": false,
-        "publishedAt": "2026-12-20T20:08:31Z",
-        "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.6.7",
-        "assets": [
-          {
-            "id": 912356021,
-            "name": "lyricstage-android-v2.6.7.apk",
-            "size": 94638743,
-            "downloadCount": 0,
-            "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/lyricstage-android-v2.6.7.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356021",
-            "platform": "android",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 912356017,
-            "name": "lyricstage-android.apk",
-            "size": 94638743,
-            "downloadCount": 2,
-            "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/lyricstage-android.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356017",
-            "platform": "android",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 912356020,
-            "name": "lyricstage-extension.crx",
-            "size": 27219,
-            "downloadCount": 1,
-            "contentType": "application/x-chrome-extension",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/lyricstage-extension.crx",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356020",
-            "platform": "extension",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 912356023,
-            "name": "lyricstage-extension.zip",
-            "size": 26803,
-            "downloadCount": 1,
-            "contentType": "application/zip",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/lyricstage-extension.zip",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356023",
-            "platform": "extension",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 912356022,
-            "name": "LyricStage-Portable-2.6.7.exe",
-            "size": 132590253,
-            "downloadCount": 1,
-            "contentType": "application/x-msdos-program",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/LyricStage-Portable-2.6.7.exe",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356022",
-            "platform": "windows",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 912356019,
-            "name": "LyricStage-Setup-2.6.7.exe",
-            "size": 144827169,
-            "downloadCount": 4,
-            "contentType": "application/x-msdos-program",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/LyricStage-Setup-2.6.7.exe",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356019",
-            "platform": "windows",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 912356016,
-            "name": "lyricstage-windows-portable.zip",
-            "size": 489949,
-            "downloadCount": 1,
-            "contentType": "application/zip",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/lyricstage-windows-portable.zip",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356016",
-            "platform": "windows",
-            "isPrimaryCandidate": true
-          },
-          {
-            "id": 912356018,
-            "name": "SHA256SUMS.txt",
-            "size": 654,
-            "downloadCount": 3,
-            "contentType": "text/plain",
-            "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/SHA256SUMS.txt",
-            "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356018",
-            "platform": "other",
-            "isPrimaryCandidate": true
-          }
-        ]
-      },
-      "releases": [
-        {
-          "id": 490364027,
-          "tagName": "v2.6.7",
-          "name": "LyricStage v2.6.7 — Karaoke Studio, Extension & Android APK",
-          "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.6.6...v2.6.7",
-          "prerelease": false,
-          "publishedAt": "2026-12-20T20:08:31Z",
-          "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.6.7",
-          "assets": [
-            {
-              "id": 912356021,
-              "name": "lyricstage-android-v2.6.7.apk",
-              "size": 94638743,
-              "downloadCount": 0,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/lyricstage-android-v2.6.7.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356021",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 912356017,
-              "name": "lyricstage-android.apk",
-              "size": 94638743,
-              "downloadCount": 2,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/lyricstage-android.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356017",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 912356020,
-              "name": "lyricstage-extension.crx",
-              "size": 27219,
-              "downloadCount": 1,
-              "contentType": "application/x-chrome-extension",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/lyricstage-extension.crx",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356020",
-              "platform": "extension",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 912356023,
-              "name": "lyricstage-extension.zip",
-              "size": 26803,
-              "downloadCount": 1,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/lyricstage-extension.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356023",
-              "platform": "extension",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 912356022,
-              "name": "LyricStage-Portable-2.6.7.exe",
-              "size": 132590253,
-              "downloadCount": 1,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/LyricStage-Portable-2.6.7.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356022",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 912356019,
-              "name": "LyricStage-Setup-2.6.7.exe",
-              "size": 144827169,
-              "downloadCount": 4,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/LyricStage-Setup-2.6.7.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356019",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 912356016,
-              "name": "lyricstage-windows-portable.zip",
-              "size": 489949,
-              "downloadCount": 1,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/lyricstage-windows-portable.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356016",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 912356018,
-              "name": "SHA256SUMS.txt",
-              "size": 654,
-              "downloadCount": 3,
-              "contentType": "text/plain",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.7/SHA256SUMS.txt",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/912356018",
-              "platform": "other",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 485602739,
-          "tagName": "v2.6.6",
-          "name": "LyricStage v2.6.6 — Karaoke Studio, Extension & Android APK",
-          "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.6.5...v2.6.6",
-          "prerelease": false,
-          "publishedAt": "2026-12-16T23:30:17Z",
-          "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.6.6",
-          "assets": [
-            {
-              "id": 892980221,
-              "name": "lyricstage-android-v2.6.6.apk",
-              "size": 94638831,
-              "downloadCount": 1,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.6/lyricstage-android-v2.6.6.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/892980221",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 892980227,
-              "name": "lyricstage-android.apk",
-              "size": 94638831,
-              "downloadCount": 1,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.6/lyricstage-android.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/892980227",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 892980219,
-              "name": "lyricstage-extension.crx",
-              "size": 27219,
-              "downloadCount": 1,
-              "contentType": "application/x-chrome-extension",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.6/lyricstage-extension.crx",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/892980219",
-              "platform": "extension",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 892980215,
-              "name": "lyricstage-extension.zip",
-              "size": 26803,
-              "downloadCount": 1,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.6/lyricstage-extension.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/892980215",
-              "platform": "extension",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 892980217,
-              "name": "LyricStage-Portable-2.6.6.exe",
-              "size": 132569354,
-              "downloadCount": 1,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.6/LyricStage-Portable-2.6.6.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/892980217",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 892980220,
-              "name": "LyricStage-Setup-2.6.6.exe",
-              "size": 144818969,
-              "downloadCount": 1,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.6/LyricStage-Setup-2.6.6.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/892980220",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 892980216,
-              "name": "lyricstage-windows-portable.zip",
-              "size": 479621,
-              "downloadCount": 1,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.6/lyricstage-windows-portable.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/892980216",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 892980214,
-              "name": "SHA256SUMS.txt",
-              "size": 654,
-              "downloadCount": 2,
-              "contentType": "text/plain",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.6/SHA256SUMS.txt",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/892980214",
-              "platform": "other",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 482048770,
-          "tagName": "v2.6.5",
-          "name": "LyricStage v2.6.5 — Karaoke Studio, Extension & Android APK",
-          "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.6.4...v2.6.5",
-          "prerelease": false,
-          "publishedAt": "2026-12-14T17:41:21Z",
-          "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.6.5",
-          "assets": [
-            {
-              "id": 880916079,
-              "name": "lyricstage-android-v2.6.5.apk",
-              "size": 94603923,
-              "downloadCount": 0,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/lyricstage-android-v2.6.5.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916079",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 880916078,
-              "name": "lyricstage-android.apk",
-              "size": 94603923,
-              "downloadCount": 2,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/lyricstage-android.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916078",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 880916080,
-              "name": "lyricstage-extension.crx",
-              "size": 27219,
-              "downloadCount": 1,
-              "contentType": "application/x-chrome-extension",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/lyricstage-extension.crx",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916080",
-              "platform": "extension",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 880916073,
-              "name": "lyricstage-extension.zip",
-              "size": 26803,
-              "downloadCount": 1,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/lyricstage-extension.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916073",
-              "platform": "extension",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 880916083,
-              "name": "LyricStage-Portable-2.6.5.exe",
-              "size": 132572021,
-              "downloadCount": 1,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/LyricStage-Portable-2.6.5.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916083",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 880916081,
-              "name": "LyricStage-Setup-2.6.5.exe",
-              "size": 144819008,
-              "downloadCount": 2,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/LyricStage-Setup-2.6.5.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916081",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 880916075,
-              "name": "lyricstage-windows-portable.zip",
-              "size": 479620,
-              "downloadCount": 1,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/lyricstage-windows-portable.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916075",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 880916074,
-              "name": "SHA256SUMS.txt",
-              "size": 654,
-              "downloadCount": 2,
-              "contentType": "text/plain",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.5/SHA256SUMS.txt",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880916074",
-              "platform": "other",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 482017214,
-          "tagName": "v2.6.4",
-          "name": "LyricStage v2.6.4 — Karaoke Studio, Extension & Android APK",
-          "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.6.3...v2.6.4",
-          "prerelease": false,
-          "publishedAt": "2026-12-14T17:17:32Z",
-          "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.6.4",
-          "assets": [
-            {
-              "id": 880814632,
-              "name": "lyricstage-android-v2.6.4.apk",
-              "size": 94603983,
-              "downloadCount": 1,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.4/lyricstage-android-v2.6.4.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880814632",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 880814633,
-              "name": "lyricstage-android.apk",
-              "size": 94603983,
-              "downloadCount": 1,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.4/lyricstage-android.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880814633",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 880814627,
-              "name": "lyricstage-extension.crx",
-              "size": 27219,
-              "downloadCount": 1,
-              "contentType": "application/x-chrome-extension",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.4/lyricstage-extension.crx",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880814627",
-              "platform": "extension",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 880814636,
-              "name": "lyricstage-extension.zip",
-              "size": 26803,
-              "downloadCount": 1,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.4/lyricstage-extension.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880814636",
-              "platform": "extension",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 880814626,
-              "name": "LyricStage-Portable-2.6.4.exe",
-              "size": 132570385,
-              "downloadCount": 1,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.4/LyricStage-Portable-2.6.4.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880814626",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 880814630,
-              "name": "LyricStage-Setup-2.6.4.exe",
-              "size": 144818942,
-              "downloadCount": 1,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.4/LyricStage-Setup-2.6.4.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880814630",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 880814629,
-              "name": "lyricstage-windows-portable.zip",
-              "size": 479620,
-              "downloadCount": 1,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.4/lyricstage-windows-portable.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880814629",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 880814635,
-              "name": "SHA256SUMS.txt",
-              "size": 654,
-              "downloadCount": 2,
-              "contentType": "text/plain",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.4/SHA256SUMS.txt",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/880814635",
-              "platform": "other",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 480738008,
-          "tagName": "v2.6.3",
-          "name": "LyricStage v2.6.3 — Karaoke Studio, Extension & Android APK",
-          "body": "**Full Changelog**: https://github.com/DALI951/lyricstage/compare/v2.6.2...v2.6.3",
-          "prerelease": false,
-          "publishedAt": "2026-12-13T19:32:01Z",
-          "htmlUrl": "https://github.com/DALI951/lyricstage/releases/tag/v2.6.3",
-          "assets": [
-            {
-              "id": 876067866,
-              "name": "lyricstage-android-v2.6.3.apk",
-              "size": 94597927,
-              "downloadCount": 1,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.3/lyricstage-android-v2.6.3.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/876067866",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 876067871,
-              "name": "lyricstage-android.apk",
-              "size": 94597927,
-              "downloadCount": 2,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.3/lyricstage-android.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/876067871",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 876067867,
-              "name": "lyricstage-extension.crx",
-              "size": 27219,
-              "downloadCount": 1,
-              "contentType": "application/x-chrome-extension",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.3/lyricstage-extension.crx",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/876067867",
-              "platform": "extension",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 876067869,
-              "name": "lyricstage-extension.zip",
-              "size": 26803,
-              "downloadCount": 1,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.3/lyricstage-extension.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/876067869",
-              "platform": "extension",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 876067868,
-              "name": "LyricStage-Portable-2.6.3.exe",
-              "size": 132573328,
-              "downloadCount": 1,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.3/LyricStage-Portable-2.6.3.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/876067868",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 876067873,
-              "name": "LyricStage-Setup-2.6.3.exe",
-              "size": 144819073,
-              "downloadCount": 6,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.3/LyricStage-Setup-2.6.3.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/876067873",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 876067865,
-              "name": "lyricstage-windows-portable.zip",
-              "size": 479623,
-              "downloadCount": 1,
-              "contentType": "application/zip",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.3/lyricstage-windows-portable.zip",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/876067865",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            },
-            {
-              "id": 876067870,
-              "name": "SHA256SUMS.txt",
-              "size": 654,
-              "downloadCount": 3,
-              "contentType": "text/plain",
-              "downloadUrl": "https://github.com/DALI951/lyricstage/releases/download/v2.6.3/SHA256SUMS.txt",
-              "apiUrl": "https://api.github.com/repos/DALI951/lyricstage/releases/assets/876067870",
-              "platform": "other",
-              "isPrimaryCandidate": true
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": 1393258458,
       "name": "calisthenics_app",
       "fullName": "DALI951/calisthenics_app",
@@ -4102,7 +4265,7 @@
       "htmlUrl": "https://github.com/DALI951/dalihub",
       "homepage": "https://dali951.github.io/dalihub/",
       "hasPages": true,
-      "pushedAt": "2026-12-25T22:15:36Z",
+      "pushedAt": "2026-12-26T06:41:10Z",
       "updatedAt": "2026-12-06T16:14:38Z",
       "createdAt": "2026-12-06T16:14:27Z",
       "category": "Utilities",
@@ -6015,147 +6178,6 @@
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/study-sessions/releases/download/v1.0.0/study-sessions-v1.0.0.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/study-sessions/releases/assets/776486355",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1349991117,
-      "name": "quran-grandma",
-      "fullName": "DALI951/quran-grandma",
-      "displayName": "Quran Grandma",
-      "description": "Accessible, large-type, effortless Quran audio & reading app built with love for elders.",
-      "rawDescription": "مصحف بسيط لجدتي — Quran reader for grandma (offline PWA + Android APK)",
-      "isPrivate": false,
-      "isArchived": false,
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "htmlUrl": "https://github.com/DALI951/quran-grandma",
-      "homepage": "https://dali951.github.io/quran-grandma/",
-      "hasPages": true,
-      "pushedAt": "2026-11-19T17:51:00Z",
-      "updatedAt": "2026-11-19T18:49:17Z",
-      "createdAt": "2026-08-28T20:02:18Z",
-      "category": "Social & Mobile",
-      "accent": "#2dd4bf",
-      "featured": false,
-      "priority": 77,
-      "platforms": [
-        "android"
-      ],
-      "totalDownloads": 15,
-      "hasRelease": true,
-      "latestRelease": {
-        "id": 451712990,
-        "tagName": "v2.0.0",
-        "name": "v2.0.0",
-        "body": "**Full Changelog**: https://github.com/DALI951/quran-grandma/compare/v1.0.2...v2.0.0",
-        "prerelease": false,
-        "publishedAt": "2026-11-19T17:53:01Z",
-        "htmlUrl": "https://github.com/DALI951/quran-grandma/releases/tag/v2.0.0",
-        "assets": [
-          {
-            "id": 768673875,
-            "name": "quran-grandma-v2.0.0.apk",
-            "size": 474627,
-            "downloadCount": 7,
-            "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/DALI951/quran-grandma/releases/download/v2.0.0/quran-grandma-v2.0.0.apk",
-            "apiUrl": "https://api.github.com/repos/DALI951/quran-grandma/releases/assets/768673875",
-            "platform": "android",
-            "isPrimaryCandidate": true
-          }
-        ]
-      },
-      "releases": [
-        {
-          "id": 451712990,
-          "tagName": "v2.0.0",
-          "name": "v2.0.0",
-          "body": "**Full Changelog**: https://github.com/DALI951/quran-grandma/compare/v1.0.2...v2.0.0",
-          "prerelease": false,
-          "publishedAt": "2026-11-19T17:53:01Z",
-          "htmlUrl": "https://github.com/DALI951/quran-grandma/releases/tag/v2.0.0",
-          "assets": [
-            {
-              "id": 768673875,
-              "name": "quran-grandma-v2.0.0.apk",
-              "size": 474627,
-              "downloadCount": 7,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/quran-grandma/releases/download/v2.0.0/quran-grandma-v2.0.0.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/quran-grandma/releases/assets/768673875",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 378873715,
-          "tagName": "v1.0.2",
-          "name": "v1.0.2",
-          "body": "**Full Changelog**: https://github.com/DALI951/quran-grandma/compare/v1.0.1...v1.0.2",
-          "prerelease": false,
-          "publishedAt": "2026-08-29T04:26:58Z",
-          "htmlUrl": "https://github.com/DALI951/quran-grandma/releases/tag/v1.0.2",
-          "assets": [
-            {
-              "id": 534749115,
-              "name": "quran-grandma-v1.0.2.apk",
-              "size": 378606,
-              "downloadCount": 4,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/quran-grandma/releases/download/v1.0.2/quran-grandma-v1.0.2.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/quran-grandma/releases/assets/534749115",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 378865871,
-          "tagName": "v1.0.1",
-          "name": "v1.0.1",
-          "body": "**Full Changelog**: https://github.com/DALI951/quran-grandma/compare/v1.0.0...v1.0.1\n\n**Full Changelog**: https://github.com/DALI951/quran-grandma/compare/v1.0.0...v1.0.1",
-          "prerelease": false,
-          "publishedAt": "2026-08-29T03:44:53Z",
-          "htmlUrl": "https://github.com/DALI951/quran-grandma/releases/tag/v1.0.1",
-          "assets": [
-            {
-              "id": 534695704,
-              "name": "quran-grandma-v1.0.1.apk",
-              "size": 378323,
-              "downloadCount": 2,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/quran-grandma/releases/download/v1.0.1/quran-grandma-v1.0.1.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/quran-grandma/releases/assets/534695704",
-              "platform": "android",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 378739131,
-          "tagName": "v1.0.0",
-          "name": "v1.0.0",
-          "body": "**Full Changelog**: https://github.com/DALI951/quran-grandma/commits/v1.0.0",
-          "prerelease": false,
-          "publishedAt": "2026-08-28T20:09:08Z",
-          "htmlUrl": "https://github.com/DALI951/quran-grandma/releases/tag/v1.0.0",
-          "assets": [
-            {
-              "id": 534291029,
-              "name": "quran-grandma-v1.0.0.apk",
-              "size": 377442,
-              "downloadCount": 2,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadUrl": "https://github.com/DALI951/quran-grandma/releases/download/v1.0.0/quran-grandma-v1.0.0.apk",
-              "apiUrl": "https://api.github.com/repos/DALI951/quran-grandma/releases/assets/534291029",
               "platform": "android",
               "isPrimaryCandidate": true
             }
