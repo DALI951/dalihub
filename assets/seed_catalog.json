@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:06:55.498Z",
+  "generatedAt": "2026-12-29T22:54:56.812Z",
   "owner": {
     "login": "DALI951",
     "name": "Mohamed Ali Othman",
@@ -12,12 +12,264 @@
   "stats": {
     "publicRepos": 85,
     "releasedApps": 48,
-    "latestBinaryAssets": 110,
-    "totalDownloads": 892,
+    "latestBinaryAssets": 112,
+    "totalDownloads": 908,
     "androidApps": 39,
     "windowsApps": 15
   },
   "apps": [
+    {
+      "id": 1506339531,
+      "name": "ember-player",
+      "fullName": "DALI951/ember-player",
+      "displayName": "Ember Player",
+      "description": "Ember Player - Dark-orange Windows media player with AI watermark removal and automatic anime/series intro skipping",
+      "rawDescription": "Ember Player - Dark-orange Windows media player with AI watermark removal and automatic anime/series intro skipping",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/ember-player",
+      "homepage": "",
+      "hasPages": false,
+      "pushedAt": "2026-12-29T19:12:51Z",
+      "updatedAt": "2026-12-21T23:48:01Z",
+      "createdAt": "2026-12-21T23:47:51Z",
+      "category": "AI & Voice",
+      "accent": "#a78bfa",
+      "featured": false,
+      "priority": 0,
+      "platforms": [
+        "archive",
+        "windows"
+      ],
+      "totalDownloads": 18,
+      "hasRelease": true,
+      "latestRelease": {
+        "id": 502895130,
+        "tagName": "v2.6.1",
+        "name": "v2.6.1",
+        "body": "**Full Changelog**: https://github.com/DALI951/ember-player/compare/v2.6.0...v2.6.1",
+        "prerelease": false,
+        "publishedAt": "2026-12-29T19:16:04Z",
+        "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v2.6.1",
+        "assets": [
+          {
+            "id": 966985839,
+            "name": "delta-manifest.json",
+            "size": 5688,
+            "downloadCount": 2,
+            "contentType": "application/json",
+            "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v2.6.1/delta-manifest.json",
+            "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/966985839",
+            "platform": "other",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 966985842,
+            "name": "ember-player-hot-patch.zip",
+            "size": 2139693,
+            "downloadCount": 2,
+            "contentType": "application/zip",
+            "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v2.6.1/ember-player-hot-patch.zip",
+            "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/966985842",
+            "platform": "archive",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 966985844,
+            "name": "EmberPlayer-setup.exe",
+            "size": 198919038,
+            "downloadCount": 1,
+            "contentType": "application/x-msdos-program",
+            "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v2.6.1/EmberPlayer-setup.exe",
+            "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/966985844",
+            "platform": "windows",
+            "isPrimaryCandidate": true
+          }
+        ]
+      },
+      "releases": [
+        {
+          "id": 502895130,
+          "tagName": "v2.6.1",
+          "name": "v2.6.1",
+          "body": "**Full Changelog**: https://github.com/DALI951/ember-player/compare/v2.6.0...v2.6.1",
+          "prerelease": false,
+          "publishedAt": "2026-12-29T19:16:04Z",
+          "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v2.6.1",
+          "assets": [
+            {
+              "id": 966985839,
+              "name": "delta-manifest.json",
+              "size": 5688,
+              "downloadCount": 2,
+              "contentType": "application/json",
+              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v2.6.1/delta-manifest.json",
+              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/966985839",
+              "platform": "other",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 966985842,
+              "name": "ember-player-hot-patch.zip",
+              "size": 2139693,
+              "downloadCount": 2,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v2.6.1/ember-player-hot-patch.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/966985842",
+              "platform": "archive",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 966985844,
+              "name": "EmberPlayer-setup.exe",
+              "size": 198919038,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v2.6.1/EmberPlayer-setup.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/966985844",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 502863447,
+          "tagName": "v2.6.0",
+          "name": "v2.6.0",
+          "body": "**Full Changelog**: https://github.com/DALI951/ember-player/compare/v2.5.0...v2.6.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-29T18:51:23Z",
+          "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v2.6.0",
+          "assets": [
+            {
+              "id": 966868217,
+              "name": "delta-manifest.json",
+              "size": 5688,
+              "downloadCount": 2,
+              "contentType": "application/json",
+              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v2.6.0/delta-manifest.json",
+              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/966868217",
+              "platform": "other",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 966868218,
+              "name": "ember-player-hot-patch.zip",
+              "size": 2139210,
+              "downloadCount": 2,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v2.6.0/ember-player-hot-patch.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/966868218",
+              "platform": "archive",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 966868214,
+              "name": "EmberPlayer-setup.exe",
+              "size": 198919935,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v2.6.0/EmberPlayer-setup.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/966868214",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 502804253,
+          "tagName": "v2.5.0",
+          "name": "v2.5.0",
+          "body": "**Full Changelog**: https://github.com/DALI951/ember-player/compare/v2.4.0...v2.5.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-29T18:02:48Z",
+          "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v2.5.0",
+          "assets": [
+            {
+              "id": 966635967,
+              "name": "delta-manifest.json",
+              "size": 3673,
+              "downloadCount": 1,
+              "contentType": "application/json",
+              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v2.5.0/delta-manifest.json",
+              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/966635967",
+              "platform": "other",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 966635972,
+              "name": "ember-player-hot-patch.zip",
+              "size": 671113,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v2.5.0/ember-player-hot-patch.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/966635972",
+              "platform": "archive",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 966635973,
+              "name": "EmberPlayer-setup.exe",
+              "size": 197738577,
+              "downloadCount": 2,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v2.5.0/EmberPlayer-setup.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/966635973",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 502737876,
+          "tagName": "v2.4.0",
+          "name": "v2.4.0",
+          "body": "**Full Changelog**: https://github.com/DALI951/ember-player/compare/v2.3.0...v2.4.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-29T17:12:02Z",
+          "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v2.4.0",
+          "assets": [
+            {
+              "id": 966385527,
+              "name": "EmberPlayer-setup.exe",
+              "size": 197724210,
+              "downloadCount": 2,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v2.4.0/EmberPlayer-setup.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/966385527",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 502661140,
+          "tagName": "v2.3.0",
+          "name": "v2.3.0",
+          "body": "**Full Changelog**: https://github.com/DALI951/ember-player/compare/v2.2.0...v2.3.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-29T16:16:00Z",
+          "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v2.3.0",
+          "assets": [
+            {
+              "id": 966113224,
+              "name": "EmberPlayer-setup.exe",
+              "size": 197718016,
+              "downloadCount": 2,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v2.3.0/EmberPlayer-setup.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/966113224",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": 1515552463,
       "name": "argon-user",
@@ -110,169 +362,6 @@
               "apiUrl": "https://api.github.com/repos/DALI951/argon-user/releases/assets/960234371",
               "platform": "other",
               "isPrimaryCandidate": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1506339531,
-      "name": "ember-player",
-      "fullName": "DALI951/ember-player",
-      "displayName": "Ember Player",
-      "description": "Ember Player - Dark-orange Windows media player with AI watermark removal and automatic anime/series intro skipping",
-      "rawDescription": "Ember Player - Dark-orange Windows media player with AI watermark removal and automatic anime/series intro skipping",
-      "isPrivate": false,
-      "isArchived": false,
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "htmlUrl": "https://github.com/DALI951/ember-player",
-      "homepage": "",
-      "hasPages": false,
-      "pushedAt": "2026-12-28T17:41:30Z",
-      "updatedAt": "2026-12-21T23:48:01Z",
-      "createdAt": "2026-12-21T23:47:51Z",
-      "category": "AI & Voice",
-      "accent": "#a78bfa",
-      "featured": false,
-      "priority": 0,
-      "platforms": [
-        "windows"
-      ],
-      "totalDownloads": 9,
-      "hasRelease": true,
-      "latestRelease": {
-        "id": 501241342,
-        "tagName": "v2.2.0",
-        "name": "v2.2.0",
-        "body": "**Full Changelog**: https://github.com/DALI951/ember-player/compare/v2.1.0...v2.2.0",
-        "prerelease": false,
-        "publishedAt": "2026-12-28T17:46:19Z",
-        "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v2.2.0",
-        "assets": [
-          {
-            "id": 959938306,
-            "name": "EmberPlayer-setup.exe",
-            "size": 197707972,
-            "downloadCount": 1,
-            "contentType": "application/x-msdos-program",
-            "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v2.2.0/EmberPlayer-setup.exe",
-            "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/959938306",
-            "platform": "windows",
-            "isPrimaryCandidate": true
-          }
-        ]
-      },
-      "releases": [
-        {
-          "id": 501241342,
-          "tagName": "v2.2.0",
-          "name": "v2.2.0",
-          "body": "**Full Changelog**: https://github.com/DALI951/ember-player/compare/v2.1.0...v2.2.0",
-          "prerelease": false,
-          "publishedAt": "2026-12-28T17:46:19Z",
-          "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v2.2.0",
-          "assets": [
-            {
-              "id": 959938306,
-              "name": "EmberPlayer-setup.exe",
-              "size": 197707972,
-              "downloadCount": 1,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v2.2.0/EmberPlayer-setup.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/959938306",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 501101669,
-          "tagName": "v2.1.0",
-          "name": "v2.1.0",
-          "body": "**Full Changelog**: https://github.com/DALI951/ember-player/compare/v2.0.0...v2.1.0",
-          "prerelease": false,
-          "publishedAt": "2026-12-28T15:52:11Z",
-          "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v2.1.0",
-          "assets": [
-            {
-              "id": 959384240,
-              "name": "EmberPlayer-setup.exe",
-              "size": 197694358,
-              "downloadCount": 2,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v2.1.0/EmberPlayer-setup.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/959384240",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 498723134,
-          "tagName": "v2.0.0",
-          "name": "v2.0.0",
-          "body": "**Full Changelog**: https://github.com/DALI951/ember-player/compare/v1.2.4...v2.0.0",
-          "prerelease": false,
-          "publishedAt": "2026-12-26T18:24:33Z",
-          "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v2.0.0",
-          "assets": [
-            {
-              "id": 947951864,
-              "name": "EmberPlayer-setup.exe",
-              "size": 197681945,
-              "downloadCount": 3,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v2.0.0/EmberPlayer-setup.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/947951864",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 494075112,
-          "tagName": "v1.2.4",
-          "name": "v1.2.4",
-          "body": "**Full Changelog**: https://github.com/DALI951/ember-player/compare/v1.2.3...v1.2.4",
-          "prerelease": false,
-          "publishedAt": "2026-12-23T05:45:11Z",
-          "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v1.2.4",
-          "assets": [
-            {
-              "id": 926055292,
-              "name": "EmberPlayer-setup.exe",
-              "size": 196857322,
-              "downloadCount": 2,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v1.2.4/EmberPlayer-setup.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/926055292",
-              "platform": "windows",
-              "isPrimaryCandidate": true
-            }
-          ]
-        },
-        {
-          "id": 494072069,
-          "tagName": "v1.2.3",
-          "name": "v1.2.3",
-          "body": "**Full Changelog**: https://github.com/DALI951/ember-player/compare/v1.2.2...v1.2.3",
-          "prerelease": false,
-          "publishedAt": "2026-12-23T05:41:52Z",
-          "htmlUrl": "https://github.com/DALI951/ember-player/releases/tag/v1.2.3",
-          "assets": [
-            {
-              "id": 926043119,
-              "name": "EmberPlayer-setup.exe",
-              "size": 196857177,
-              "downloadCount": 1,
-              "contentType": "application/x-msdos-program",
-              "downloadUrl": "https://github.com/DALI951/ember-player/releases/download/v1.2.3/EmberPlayer-setup.exe",
-              "apiUrl": "https://api.github.com/repos/DALI951/ember-player/releases/assets/926043119",
-              "platform": "windows",
-              "isPrimaryCandidate": true
             }
           ]
         }
@@ -1896,7 +1985,7 @@
       "platforms": [
         "android"
       ],
-      "totalDownloads": 44,
+      "totalDownloads": 50,
       "hasRelease": true,
       "latestRelease": {
         "id": 500073192,
@@ -1911,7 +2000,7 @@
             "id": 954781167,
             "name": "DayMark-v1.8.1.apk",
             "size": 16685495,
-            "downloadCount": 12,
+            "downloadCount": 18,
             "contentType": "application/vnd.android.package-archive",
             "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.8.1/DayMark-v1.8.1.apk",
             "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/954781167",
@@ -1934,7 +2023,7 @@
               "id": 954781167,
               "name": "DayMark-v1.8.1.apk",
               "size": 16685495,
-              "downloadCount": 12,
+              "downloadCount": 18,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.8.1/DayMark-v1.8.1.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/954781167",
@@ -2686,7 +2775,7 @@
       "platforms": [
         "android"
       ],
-      "totalDownloads": 21,
+      "totalDownloads": 22,
       "hasRelease": true,
       "latestRelease": {
         "id": 498716411,
@@ -2701,7 +2790,7 @@
             "id": 947951244,
             "name": "SoloSystem-v2.0.0-android.apk",
             "size": 73759893,
-            "downloadCount": 5,
+            "downloadCount": 6,
             "contentType": "application/vnd.android.package-archive",
             "downloadUrl": "https://github.com/DALI951/solo-system/releases/download/v2.0.0/SoloSystem-v2.0.0-android.apk",
             "apiUrl": "https://api.github.com/repos/DALI951/solo-system/releases/assets/947951244",
@@ -2724,7 +2813,7 @@
               "id": 947951244,
               "name": "SoloSystem-v2.0.0-android.apk",
               "size": 73759893,
-              "downloadCount": 5,
+              "downloadCount": 6,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/solo-system/releases/download/v2.0.0/SoloSystem-v2.0.0-android.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/solo-system/releases/assets/947951244",
@@ -3068,7 +3157,7 @@
       "htmlUrl": "https://github.com/DALI951/dalihub",
       "homepage": "https://dali951.github.io/dalihub/",
       "hasPages": true,
-      "pushedAt": "2026-12-29T01:20:07Z",
+      "pushedAt": "2026-12-29T14:06:56Z",
       "updatedAt": "2026-12-06T16:14:38Z",
       "createdAt": "2026-12-06T16:14:27Z",
       "category": "Utilities",
