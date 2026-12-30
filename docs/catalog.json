@@ -1,23 +1,187 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T03:56:18.199Z",
+  "generatedAt": "2026-12-30T13:17:45.108Z",
   "owner": {
     "login": "DALI951",
     "name": "Mohamed Ali Othman",
     "bio": "Builder of local-first, privacy-respecting, BYOK AI apps, mobile tools, karaoke engines & focused software.",
     "avatarUrl": "https://avatars.githubusercontent.com/u/111344274?v=4",
     "htmlUrl": "https://github.com/DALI951",
-    "publicRepos": 85
+    "publicRepos": 86
   },
   "stats": {
-    "publicRepos": 85,
-    "releasedApps": 48,
-    "latestBinaryAssets": 112,
-    "totalDownloads": 911,
+    "publicRepos": 86,
+    "releasedApps": 49,
+    "latestBinaryAssets": 115,
+    "totalDownloads": 921,
     "androidApps": 39,
-    "windowsApps": 15
+    "windowsApps": 16
   },
   "apps": [
+    {
+      "id": 1517978207,
+      "name": "lanforge",
+      "fullName": "DALI951/lanforge",
+      "displayName": "Lanforge",
+      "description": "Open-source TypeScript release by DALI951.",
+      "rawDescription": "",
+      "isPrivate": false,
+      "isArchived": false,
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "htmlUrl": "https://github.com/DALI951/lanforge",
+      "homepage": "",
+      "hasPages": false,
+      "pushedAt": "2026-12-30T12:36:14Z",
+      "updatedAt": "2026-12-30T11:11:35Z",
+      "createdAt": "2026-12-30T11:11:25Z",
+      "category": "Utilities",
+      "accent": "#f43f5e",
+      "featured": false,
+      "priority": 0,
+      "platforms": [
+        "windows",
+        "archive"
+      ],
+      "totalDownloads": 8,
+      "hasRelease": true,
+      "latestRelease": {
+        "id": 503910253,
+        "tagName": "v2.0.3",
+        "name": "LANForge v2.0.3 (Standalone)",
+        "body": "**Full Changelog**: https://github.com/DALI951/lanforge/compare/v2.0.2...v2.0.3",
+        "prerelease": false,
+        "publishedAt": "2026-12-30T12:39:14Z",
+        "htmlUrl": "https://github.com/DALI951/lanforge/releases/tag/v2.0.3",
+        "assets": [
+          {
+            "id": 971617146,
+            "name": "delta-manifest.json",
+            "size": 2872,
+            "downloadCount": 1,
+            "contentType": "application/json",
+            "downloadUrl": "https://github.com/DALI951/lanforge/releases/download/v2.0.3/delta-manifest.json",
+            "apiUrl": "https://api.github.com/repos/DALI951/lanforge/releases/assets/971617146",
+            "platform": "other",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 971617145,
+            "name": "LANForge-2.0.3.exe",
+            "size": 79021584,
+            "downloadCount": 1,
+            "contentType": "application/x-msdos-program",
+            "downloadUrl": "https://github.com/DALI951/lanforge/releases/download/v2.0.3/LANForge-2.0.3.exe",
+            "apiUrl": "https://api.github.com/repos/DALI951/lanforge/releases/assets/971617145",
+            "platform": "windows",
+            "isPrimaryCandidate": true
+          },
+          {
+            "id": 971617144,
+            "name": "lanforge-hot-patch.zip",
+            "size": 641197,
+            "downloadCount": 1,
+            "contentType": "application/zip",
+            "downloadUrl": "https://github.com/DALI951/lanforge/releases/download/v2.0.3/lanforge-hot-patch.zip",
+            "apiUrl": "https://api.github.com/repos/DALI951/lanforge/releases/assets/971617144",
+            "platform": "archive",
+            "isPrimaryCandidate": true
+          }
+        ]
+      },
+      "releases": [
+        {
+          "id": 503910253,
+          "tagName": "v2.0.3",
+          "name": "LANForge v2.0.3 (Standalone)",
+          "body": "**Full Changelog**: https://github.com/DALI951/lanforge/compare/v2.0.2...v2.0.3",
+          "prerelease": false,
+          "publishedAt": "2026-12-30T12:39:14Z",
+          "htmlUrl": "https://github.com/DALI951/lanforge/releases/tag/v2.0.3",
+          "assets": [
+            {
+              "id": 971617146,
+              "name": "delta-manifest.json",
+              "size": 2872,
+              "downloadCount": 1,
+              "contentType": "application/json",
+              "downloadUrl": "https://github.com/DALI951/lanforge/releases/download/v2.0.3/delta-manifest.json",
+              "apiUrl": "https://api.github.com/repos/DALI951/lanforge/releases/assets/971617146",
+              "platform": "other",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 971617145,
+              "name": "LANForge-2.0.3.exe",
+              "size": 79021584,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lanforge/releases/download/v2.0.3/LANForge-2.0.3.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lanforge/releases/assets/971617145",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 971617144,
+              "name": "lanforge-hot-patch.zip",
+              "size": 641197,
+              "downloadCount": 1,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lanforge/releases/download/v2.0.3/lanforge-hot-patch.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lanforge/releases/assets/971617144",
+              "platform": "archive",
+              "isPrimaryCandidate": true
+            }
+          ]
+        },
+        {
+          "id": 503874606,
+          "tagName": "v2.0.2",
+          "name": "LANForge v2.0.2 (Standalone)",
+          "body": "**Full Changelog**: https://github.com/DALI951/lanforge/compare/v2.0.1...v2.0.2",
+          "prerelease": false,
+          "publishedAt": "2026-12-30T12:08:41Z",
+          "htmlUrl": "https://github.com/DALI951/lanforge/releases/tag/v2.0.2",
+          "assets": [
+            {
+              "id": 971467600,
+              "name": "delta-manifest.json",
+              "size": 2872,
+              "downloadCount": 2,
+              "contentType": "application/json",
+              "downloadUrl": "https://github.com/DALI951/lanforge/releases/download/v2.0.2/delta-manifest.json",
+              "apiUrl": "https://api.github.com/repos/DALI951/lanforge/releases/assets/971467600",
+              "platform": "other",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 971467599,
+              "name": "LANForge-2.0.2.exe",
+              "size": 79020600,
+              "downloadCount": 1,
+              "contentType": "application/x-msdos-program",
+              "downloadUrl": "https://github.com/DALI951/lanforge/releases/download/v2.0.2/LANForge-2.0.2.exe",
+              "apiUrl": "https://api.github.com/repos/DALI951/lanforge/releases/assets/971467599",
+              "platform": "windows",
+              "isPrimaryCandidate": true
+            },
+            {
+              "id": 971467598,
+              "name": "lanforge-hot-patch.zip",
+              "size": 640775,
+              "downloadCount": 2,
+              "contentType": "application/zip",
+              "downloadUrl": "https://github.com/DALI951/lanforge/releases/download/v2.0.2/lanforge-hot-patch.zip",
+              "apiUrl": "https://api.github.com/repos/DALI951/lanforge/releases/assets/971467598",
+              "platform": "archive",
+              "isPrimaryCandidate": true
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": 1506339531,
       "name": "ember-player",
@@ -1985,7 +2149,7 @@
       "platforms": [
         "android"
       ],
-      "totalDownloads": 53,
+      "totalDownloads": 54,
       "hasRelease": true,
       "latestRelease": {
         "id": 500073192,
@@ -2000,7 +2164,7 @@
             "id": 954781167,
             "name": "DayMark-v1.8.1.apk",
             "size": 16685495,
-            "downloadCount": 21,
+            "downloadCount": 22,
             "contentType": "application/vnd.android.package-archive",
             "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.8.1/DayMark-v1.8.1.apk",
             "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/954781167",
@@ -2023,7 +2187,7 @@
               "id": 954781167,
               "name": "DayMark-v1.8.1.apk",
               "size": 16685495,
-              "downloadCount": 21,
+              "downloadCount": 22,
               "contentType": "application/vnd.android.package-archive",
               "downloadUrl": "https://github.com/DALI951/daymark/releases/download/v1.8.1/DayMark-v1.8.1.apk",
               "apiUrl": "https://api.github.com/repos/DALI951/daymark/releases/assets/954781167",
@@ -3157,7 +3321,7 @@
       "htmlUrl": "https://github.com/DALI951/dalihub",
       "homepage": "https://dali951.github.io/dalihub/",
       "hasPages": true,
-      "pushedAt": "2026-12-29T22:54:57Z",
+      "pushedAt": "2026-12-30T03:56:19Z",
       "updatedAt": "2026-12-06T16:14:38Z",
       "createdAt": "2026-12-06T16:14:27Z",
       "category": "Utilities",
@@ -5907,7 +6071,7 @@
         "android",
         "windows"
       ],
-      "totalDownloads": 87,
+      "totalDownloads": 88,
       "hasRelease": true,
       "latestRelease": {
         "id": 470284311,
@@ -5955,7 +6119,7 @@
             "id": 836515573,
             "name": "version.json",
             "size": 1552,
-            "downloadCount": 33,
+            "downloadCount": 34,
             "contentType": "application/json",
             "downloadUrl": "https://github.com/DALI951/aoe3-assistant/releases/download/v2.1.1/version.json",
             "apiUrl": "https://api.github.com/repos/DALI951/aoe3-assistant/releases/assets/836515573",
@@ -6011,7 +6175,7 @@
               "id": 836515573,
               "name": "version.json",
               "size": 1552,
-              "downloadCount": 33,
+              "downloadCount": 34,
               "contentType": "application/json",
               "downloadUrl": "https://github.com/DALI951/aoe3-assistant/releases/download/v2.1.1/version.json",
               "apiUrl": "https://api.github.com/repos/DALI951/aoe3-assistant/releases/assets/836515573",
